@@ -414,3 +414,21 @@ html[lang="ar"] .lb figcaption{font-family:var(--ar);letter-spacing:0;text-trans
    which left the page scrolled off-screen. Keep it off-screen vertically instead. */
 .skip{left:auto;right:auto;inset-inline-start:0;transform:translateY(-160%)}
 .skip:focus{transform:translateY(0)}
+
+/* ---------- demos ---------- */
+.demo-block{margin-top:38px}
+.demo-bhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin-bottom:16px;border-bottom:1px solid rgba(217,188,130,.18);padding-bottom:10px}
+.demo-bhead h3{font-family:var(--serif,inherit);font-size:22px;font-weight:500;color:var(--cream,#F3EEE3);margin:0}
+.demo-bhead p{margin:0;flex:1 1 320px;font-size:13.5px;line-height:1.6;color:rgba(243,238,227,.62)}
+.demo-count{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold,#D9BC82);white-space:nowrap}
+.demo-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:760px){.demo-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1120px){.demo-grid{grid-template-columns:repeat(3,1fr)}}
+.demo-card{display:flex;flex-direction:column;gap:8px;padding:16px 16px 14px;border:1px solid rgba(243,238,227,.10);border-radius:14px;background:linear-gradient(180deg,rgba(243,238,227,.045),rgba(243,238,227,.015));transition:border-color .25s ease,transform .25s ease}
+.demo-card:hover{border-color:rgba(217,188,130,.42);transform:translateY(-2px)}
+.demo-card h4{margin:0;font-size:15px;font-weight:600;line-height:1.35;color:var(--cream,#F3EEE3)}
+.demo-card p{margin:0;font-size:13px;line-height:1.65;color:rgba(243,238,227,.66)}
+.demo-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:6px}
+.demo-stack{font-size:11px;letter-spacing:.06em;color:rgba(243,238,227,.45);font-family:var(--mono,ui-monospace,monospace)}
+.demo-live{font-size:12px;color:var(--gold,#D9BC82);border-bottom:1px solid rgba(217,188,130,.4);padding-bottom:1px;white-space:nowrap}
+.demo-nolive{font-size:11.5px;color:rgba(243,238,227,.34);white-space:nowrap}
