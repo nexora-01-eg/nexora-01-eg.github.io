@@ -318,6 +318,7 @@ html[dir="rtl"] .eyebrow::before{background:linear-gradient(270deg,transparent,v
   *{transition-duration:.01ms !important}
 }
 
+
 /* ---------- graphics ---------- */
 .gfx-group{margin-top:clamp(30px,4.4vw,52px)}
 .gfx-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:clamp(14px,2vw,22px);padding-bottom:12px;border-bottom:1px solid var(--line-soft)}
@@ -345,6 +346,8 @@ html[dir="rtl"] .eyebrow::before{background:linear-gradient(270deg,transparent,v
 .gfx-narrow{max-width:600px}
 .gfx-mid{max-width:560px}
 .gfx-small{max-width:289px}
+/* a group with a single item centres it instead of leaving a dead column */
+.gfx-grid>.gfx-item:only-child{margin-inline:auto;width:100%}
 .gfx-open{display:block;width:100%;padding:0;margin:0;line-height:0;cursor:zoom-in;background:#000;position:relative}
 .gfx-open img{width:100%;height:auto;display:block;transition:opacity .3s,transform .5s}
 .gfx-open:hover img{opacity:.92}
