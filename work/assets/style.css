@@ -402,3 +402,8 @@ html[lang="ar"] .lb figcaption{font-family:var(--ar);letter-spacing:0;text-trans
   .gfx-projgrid>.gfx-proj-wide{grid-column:1/-1}
   .gfx-projgrid>.gfx-proj-center{grid-column:1/-1;max-width:620px;margin-inline:auto}
 }
+
+/* RTL fix: the skip link's left:-9999px created ~10000px of horizontal overflow in Arabic,
+   which left the page scrolled off-screen. Keep it off-screen vertically instead. */
+.skip{left:auto;right:auto;inset-inline-start:0;transform:translateY(-160%)}
+.skip:focus{transform:translateY(0)}
