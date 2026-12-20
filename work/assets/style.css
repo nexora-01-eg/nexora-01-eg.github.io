@@ -128,7 +128,7 @@ p{margin:0}
 @keyframes slide{to{transform:translateX(-50%)}}
 
 /* ---------- sections ---------- */
-section{padding:clamp(56px,8vw,104px) 0}
+section{padding:clamp(56px,8vw,104px) 0;scroll-margin-top:76px}
 .sec-head{display:grid;gap:14px;margin-bottom:clamp(26px,4vw,44px)}
 .sec-num{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px}
 .sec-num::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line-strong),transparent)}
