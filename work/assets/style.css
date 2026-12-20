@@ -326,8 +326,10 @@ html[dir="rtl"] .eyebrow::before{background:linear-gradient(270deg,transparent,v
 .gfx-count{font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
 .gfx-grid{display:grid;gap:clamp(10px,1.5vw,18px)}
 .gfx-posters{grid-template-columns:repeat(2,1fr)}
-.gfx-boards{grid-template-columns:1fr}
+.gfx-boards,.gfx-stack{grid-template-columns:1fr}
+.gfx-pairs{grid-template-columns:1fr}
 @media(min-width:600px){.gfx-posters{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:760px){.gfx-pairs{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:900px){.gfx-posters{grid-template-columns:repeat(5,1fr)}.gfx-boards{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1180px){.gfx-boards{grid-template-columns:repeat(3,1fr)}}
 .gfx-item{display:flex;flex-direction:column;margin:0;border:1px solid var(--line-soft);border-radius:var(--r-sm);overflow:hidden;background:rgba(255,255,255,.02);transition:transform .35s,border-color .35s,box-shadow .35s}
@@ -340,6 +342,7 @@ html[dir="rtl"] .eyebrow::before{background:linear-gradient(270deg,transparent,v
 .gfx-open::after{content:"\2197";position:absolute;top:8px;right:8px;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:rgba(6,6,10,.72);border:1px solid var(--line);color:var(--gold-lt);font-size:.72rem;opacity:0;transition:opacity .25s}
 .gfx-open:hover::after,.gfx-open:focus-visible::after{opacity:1}
 .gfx-item figcaption{display:flex;flex-direction:column;gap:3px;padding:9px 11px 11px;border-top:1px solid var(--line-soft)}
+.gfx-item.cap-top figcaption{border-top:0;border-bottom:1px solid var(--line-soft);padding:9px 11px 10px}
 .gfx-item figcaption .t{font-size:.8rem;color:var(--ink);line-height:1.35}
 .gfx-item figcaption .s{font-family:var(--mono);font-size:.56rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2)}
 html[lang="ar"] .gfx-item figcaption .s{letter-spacing:0;font-family:var(--ar);text-transform:none;font-size:.68rem}
