@@ -321,6 +321,7 @@ html[dir="rtl"] .eyebrow::before{background:linear-gradient(270deg,transparent,v
 
 
 
+
 /* ---------- graphics ---------- */
 .gfx-group{margin-top:clamp(30px,4.4vw,52px)}
 .gfx-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:clamp(14px,2vw,22px);padding-bottom:12px;border-bottom:1px solid var(--line-soft)}
