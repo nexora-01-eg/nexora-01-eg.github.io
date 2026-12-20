@@ -111,7 +111,11 @@
 /* ---------- captions ---------- */
 .ui-cap{display:block;margin:14px auto 0;text-align:center;font-family:'Inter',sans-serif;font-size:.72rem;
   letter-spacing:.16em;text-transform:uppercase;color:var(--muted,#8a8a8a)}
+.ui-scroll{width:100%}
 @media (max-width:640px){
+  .ui-scroll{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;
+    margin:0 -18px;padding:0 18px}
+  .ui-scroll>.ui-web{min-width:720px}
   .bn-in{padding:5.2cqw 5.4cqw}
   .bn-h{font-size:7.4cqw}
   .bn-ar{font-size:4.2cqw}
