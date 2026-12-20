@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد صادق — ريل · Mohamed Sadek</title>
+<meta name="description" content="ريل تعريفي — مصمم ويب وواجهات. Mohamed Sadek, web &amp; UI designer.">
+<meta property="og:title" content="محمد صادق — مصمم ويب وواجهات">
+<meta property="og:description" content="ريل ٣٠ ثانية — ويب وواجهات، هويات بصرية، فيديو وموشن، تطبيقات وSaaS.">
+<meta property="og:image" content="https://nexora-01-eg.github.io/reel/poster.jpg">
+<meta property="og:type" content="video.other">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0b0b0c;--cream:#f2e8d5;--gold:#c6a03a;--gold-l:#e6cb84;--muted:#8d8779}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--ink);color:var(--cream);font-family:Inter,system-ui,sans-serif}
+  body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 20px 48px;gap:26px}
+  .stage{position:relative;width:min(420px,92vw);aspect-ratio:9/16;border:1px solid rgba(230,203,132,.28);background:#000;box-shadow:0 30px 80px rgba(0,0,0,.65)}
+  .stage::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 90px rgba(0,0,0,.55)}
+  video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+  .cap{text-align:center;max-width:620px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);margin:0 auto 16px;box-shadow:0 0 14px rgba(198,160,58,.8)}
+  h1{font-family:Almarai,sans-serif;font-weight:800;font-size:clamp(26px,6vw,38px);margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--gold-l);font-family:Almarai,sans-serif;font-size:clamp(15px,3.4vw,18px);margin:0 0 14px}
+  .rule{width:120px;height:1px;background:rgba(198,160,58,.5);margin:0 auto 16px}
+  .nums{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:clamp(15px,3.6vw,18px);letter-spacing:.06em;direction:ltr;color:var(--cream)}
+  .nums a{color:var(--cream);text-decoration:none;border-bottom:1px solid rgba(198,160,58,.35);padding-bottom:2px}
+  .foot{margin-top:26px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .foot a{color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(141,135,121,.35);padding-bottom:2px}
+  .foot a:hover,.nums a:hover{color:var(--gold-l);border-color:var(--gold)}
+  .grain{position:fixed;inset:0;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+</style>
+</head>
+<body>
+  <div class="stage">
+    <video src="mohamed-sadek-reel.mp4" poster="poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
+  </div>
+  <div class="cap">
+    <div class="dot"></div>
+    <h1>محمد صادق</h1>
+    <p class="sub">مصمم ويب وواجهات</p>
+    <div class="rule"></div>
+    <div class="nums">
+      <a href="tel:+201000025168">0100 002 5168</a>
+      <a href="tel:+201062264302">0106 226 4302</a>
+    </div>
+  </div>
+  <div class="foot">
+    <a href="/work/">الأعمال · Work</a>
+    <span>MOHAMED SADEK — WEB &amp; UI DESIGNER</span>
+  </div>
+  <div class="grain"></div>
+</body>
+</html>
