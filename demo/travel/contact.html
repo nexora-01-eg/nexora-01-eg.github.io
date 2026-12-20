@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-ar-title="اتصل بنا — ميريت" data-ar-desc="استفسر عن رحلة مع ميريت: أرسل تواريخك وتصلك خلال يوم عمل رحلة كاملة وسعر نهائي باليورو واسم مرشدك.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{if(localStorage.getItem('meret-lang')==='ar'){var r=document.documentElement;r.lang='ar';r.dir='rtl';}}catch(e){}</script>
+<title>Contact — Meret Journeys</title>
+<meta name="description" content="Enquire about a Meret Journeys departure: send your dates and receive a full itinerary, a firm price in euros and a named guide within one working day.">
+<meta name="theme-color" content="#070709">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23070709'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23D8BA7E' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="wordmark" href="index.html" aria-label="Meret Journeys, home"><span class="wordmark__name">Meret</span><span class="wordmark__sub" data-ar="مصر، على طريقتك">Egypt, privately</span></a>
+    <nav class="nav__links" aria-label="Main"><a href="journeys.html" class="nav__link" data-ar="الرحلات">Journeys</a><a href="luxor.html" class="nav__link" data-ar="الأقصر">Luxor</a><a href="aswan.html" class="nav__link" data-ar="أسوان">Aswan</a><a href="about.html" class="nav__link" data-ar="من نحن">About</a><a href="contact.html" class="nav__link is-current" aria-current="page" data-ar="اتصل بنا">Contact</a></nav>
+    <div class="nav__tools">
+      <button class="lang" type="button" data-lang-toggle aria-label="Switch to Arabic" data-ar-aria="التبديل إلى الإنجليزية"><span data-lang-label>العربية</span></button>
+      <a class="btn btn--nav" href="contact.html" data-ar="استفسار">Enquire</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-ar-aria="فتح القائمة"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <a href="index.html" data-ar="الرئيسية">Home</a><a href="journeys.html" data-ar="كل الرحلات">All journeys</a><a href="seven-nights.html" data-ar="مصر في سبع ليالٍ">Egypt in Seven Nights</a><a href="luxor-aswan.html" data-ar="الأقصر وأسوان، أربع ليالٍ">Luxor & Aswan, Four Nights</a><a href="cairo-nile.html" data-ar="القاهرة والنيل، خمس ليالٍ">Cairo & the Nile, Five Nights</a><a href="luxor.html" data-ar="الأقصر">Luxor</a><a href="aswan.html" data-ar="أسوان">Aswan</a><a href="about.html" data-ar="من نحن">About us</a><a href="contact.html" data-ar="اتصل بنا">Contact</a>
+  <p class="menu__foot">Cairo · +20 100 000 0000</p>
+</div>
+
+<main>
+
+  <section class="hero hero--short">
+    <div class="hero__media"><img src="assets/img/aswan-pano.webp" fetchpriority="high" alt="The Nile at Aswan, with the desert hills behind" data-ar-alt="النيل في أسوان، والتلال الصحراوية خلفه" width="1800" height="1013"></div>
+    <div class="hero__inner">
+      <p class="eyebrow" data-ar="الاستفسارات · تُجاب خلال يوم عمل">Enquiries · answered within one working day</p>
+      <h1 data-ar="أخبرنا بالتاريخ، ونخبرك بما هو ممكن.">Tell us when, and we will tell you what is possible.</h1>
+      <p class="hero__promise" data-ar="شخص واحد يقرأ كل رسالة. سيصلك برنامج كامل وسعر نهائي ومرشد بالاسم، دون التزام ودون متابعة آلية.">One person reads every message. You will have a full plan, a firm price and a named guide, with no obligation and no automated follow-up.</p>
+      <div class="hero__actions"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="grid split-contact">
+        <div>
+          <div class="section__head" style="margin-bottom:28px">
+            <p class="eyebrow" data-ar="نموذج الاستفسار">Enquiry form</p>
+            <h2 data-ar="ما نحتاج أن نعرفه">What we need to know</h2>
+            <p class="lede" data-ar="الحقول المعلّمة مطلوبة. الباقي يساعدنا على أن نكون مفيدين من أول رد.">The marked fields are required. The rest helps us be useful in the first reply.</p>
+          </div>
+          <form class="form" data-enquiry data-email="hello@meretjourneys.com" data-whatsapp="201000000000" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="name" data-ar="الاسم">Name</label>
+                <input class="input" id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email" data-ar="البريد الإلكتروني">Email</label>
+                <input class="input" id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="phone" data-ar="الهاتف أو واتساب <span>اختياري</span>">Phone or WhatsApp <span>optional</span></label>
+                <input class="input" id="phone" name="phone" type="tel" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="travellers" data-ar="عدد المسافرين">Travellers</label>
+                <input class="input" id="travellers" name="travellers" type="text" inputmode="numeric" placeholder="2" data-ar-ph="٢">
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="journey" data-ar="الرحلة أو البرنامج">Journey or programme</label>
+                <select class="select" id="journey" name="journey">
+                  <option value="" data-ar="لم أحدّد بعد">Not sure yet</option>
+                  <option value="seven" data-ar="مصر في سبع ليالٍ">Egypt in Seven Nights</option>
+                  <option value="four" data-ar="الأقصر وأسوان، أربع ليالٍ">Luxor &amp; Aswan, Four Nights</option>
+                  <option value="five" data-ar="القاهرة والنيل، خمس ليالٍ">Cairo &amp; the Nile, Five Nights</option>
+                  <option value="luxor" data-ar="برنامج في الأقصر">A programme in Luxor</option>
+                  <option value="aswan" data-ar="برنامج في أسوان أو رحلة نيلية">A programme in Aswan or a cruise</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="month" data-ar="الشهر أو التواريخ">Month or dates</label>
+                <input class="input" id="month" name="month" type="text" placeholder="October 2027" data-ar-ph="أكتوبر ٢٠٢٧">
+              </div>
+            </div>
+            <div class="field">
+              <label for="message" data-ar="رسالتك">Your message</label>
+              <textarea class="textarea" id="message" name="message" required placeholder="Who is travelling, what you would like to see, and anything we should know." data-ar-ph="من يسافر، وما تودّ رؤيته، وأي شيء يجب أن نعرفه."></textarea>
+            </div>
+            <div class="form__actions">
+              <button class="btn btn--solid" type="submit" data-send="email" data-ar="أرسل بالبريد">Send by email</button>
+              <button class="btn btn--ghost" type="button" data-send="whatsapp" data-ar="أرسل على واتساب">Send on WhatsApp</button>
+            </div>
+            <p class="form__status" data-status role="status" aria-live="polite"></p>
+            <p class="form__note" data-ar="هذا نموذج عرض توضيحي: لا يُرسل شيئاً إلى خادم. زر البريد يفتح تطبيق بريدك، وواتساب يفتح محادثة، والرسالة مكتوبة بالكامل في كلتا الحالتين.">This is a demonstration form: nothing is sent to a server. The email button opens your mail app, WhatsApp opens a chat, and the message is written out in full either way.</p>
+          </form>
+        </div>
+
+        <div>
+          <p class="eyebrow" data-ar="مباشرة">Direct</p>
+          <ul class="contact-list">
+            <li><span class="label" data-ar="واتساب">WhatsApp</span><a href="https://wa.me/201000000000">+20 100 000 0000</a></li>
+            <li><span class="label" data-ar="المكتب">Office</span><a href="tel:+20200000000">+20 2 0000 0000</a></li>
+            <li><span class="label" data-ar="البريد">Email</span><a href="mailto:hello@meretjourneys.com">hello@meretjourneys.com</a></li>
+            <li><span class="label" data-ar="العنوان">Address</span><span class="value" data-ar="١٤ شارع البرازيل، الزمالك، القاهرة">14 Sharia Brazil, Zamalek, Cairo</span></li>
+            <li><span class="label" data-ar="المواعيد">Hours</span><span class="value" data-ar="الأحد إلى الخميس، ٩ صباحاً – ٦ مساءً بتوقيت القاهرة">Sunday to Thursday, 9am–6pm Cairo</span></li>
+          </ul>
+          <p class="note" style="margin-top:22px" data-ar="خارج هذه المواعيد نقرأ الرسائل صباح اليوم التالي. وإن كنت في مصر بالفعل وتحتاج شيئاً اليوم، اتّصل بالواتساب.">Outside those hours we read messages the next morning. If you are already in Egypt and need something today, use WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--panel">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow" data-ar="ما يحدث بعد ذلك">What happens next</p>
+        <h2 data-ar="ثلاث خطوات، بلا مفاجآت">Three steps, no surprises</h2>
+      </div>
+      <div class="grid grid--3">
+        <div class="step">
+          <b data-ar="١ — نقرأ ونفهم">1 — We read it</b>
+          <p data-ar="هدى أو مريم تقرأ رسالتك بنفسها. إن كان شيء ناقصاً، سؤال واحد فقط، لا استبيان.">Hoda or Mariam reads your message herself. If something is missing, one question, not a questionnaire.</p>
+        </div>
+        <div class="step">
+          <b data-ar="٢ — برنامج وسعر">2 — A plan and a price</b>
+          <p data-ar="خلال يوم عمل يصلك برنامج مكتوب بالتفصيل، وسعر نهائي باليورو، واسم مرشدك إن حجزت.">Within one working day you get a written itinerary in detail, a firm price in euros, and your guide's name if you book.</p>
+        </div>
+        <div class="step">
+          <b data-ar="٣ — عربون وتأكيد">3 — Deposit, then confirmation</b>
+          <p data-ar="٤٠٠ يورو تحفظ مكانك، ونرسل تأكيد كل فندق وكل رحلة داخلية بالاسم والتاريخ.">€400 holds your place, and we send confirmation of every hotel and internal flight by name and date.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" id="credits">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div class="footer__brand">
+        <a class="wordmark" href="index.html" aria-label="Meret Journeys, home"><span class="wordmark__name">Meret</span><span class="wordmark__sub" data-ar="مصر، على طريقتك">Egypt, privately</span></a>
+        <p data-ar="شركة مصرية صغيرة تدير رحلاتها بنفسها بين القاهرة والأقصر وأسوان منذ ٢٠٠٩. مرخّصة من وزارة السياحة المصرية، رقم ٢٠٢٤/١١٨٧.">A small Egyptian operator running its own journeys between Cairo, Luxor and Aswan since 2009. Licensed by the Egyptian Ministry of Tourism, No. 2024/1187.</p>
+      </div>
+      <div>
+        <h4 data-ar="الرحلات">Journeys</h4>
+        <ul><li><a href="seven-nights.html" data-ar="مصر في سبع ليالٍ">Egypt in Seven Nights</a></li><li><a href="luxor-aswan.html" data-ar="الأقصر وأسوان، أربع ليالٍ">Luxor &amp; Aswan, Four Nights</a></li><li><a href="cairo-nile.html" data-ar="القاهرة والنيل، خمس ليالٍ">Cairo &amp; the Nile, Five Nights</a></li><li><a href="journeys.html" data-ar="كل الرحلات">All journeys</a></li></ul>
+      </div>
+      <div>
+        <h4 data-ar="الشركة">Company</h4>
+        <ul><li><a href="luxor.html" data-ar="برامج الأقصر">Luxor programmes</a></li><li><a href="aswan.html" data-ar="برامج أسوان">Aswan programmes</a></li><li><a href="about.html" data-ar="مرشدونا">Our guides</a></li><li><a href="about.html#photography" data-ar="حقوق الصور">Photography credits</a></li></ul>
+      </div>
+      <div>
+        <h4 data-ar="تحدّث إلينا">Talk to us</h4>
+        <ul>
+          <li><a href="https://wa.me/201000000000">WhatsApp +20 100 000 0000</a></li>
+          <li><a href="tel:+20200000000">Office +20 2 0000 0000</a></li>
+          <li><a href="mailto:hello@meretjourneys.com">hello@meretjourneys.com</a></li>
+          <li data-ar="١٤ شارع البرازيل، الزمالك، القاهرة">14 Sharia Brazil, Zamalek, Cairo</li>
+          <li data-ar="الأحد إلى الخميس، ٩ صباحاً – ٦ مساءً (توقيت القاهرة)">Sunday to Thursday, 9am–6pm (Cairo)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Meret Journeys</span>
+      <span data-ar="القاهرة · الأقصر · أسوان">Cairo · Luxor · Aswan</span>
+      <span><a href="about.html#photography" data-ar="حقوق الصور">Photography</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/lang.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
