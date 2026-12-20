@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<base href="/work/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Systems — Mohamed Sadek</title>
+<meta name="description" content="The systems and the tooling behind the sites.">
+<meta property="og:title" content="Systems — Mohamed Sadek">
+<meta property="og:description" content="The systems and the tooling behind the sites.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nexora-01-eg.github.io/work/systems/">
+<link rel="canonical" href="https://nexora-01-eg.github.io/work/systems/">
+<link rel="icon" type="image/png" href="assets/ms-mark.png">
+<link rel="apple-touch-icon" href="assets/ms-mark.png">
+<meta property="og:image" content="https://nexora-01-eg.github.io/work/assets/ms-mark.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#06060A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="./"><img class="mark" src="assets/ms-mark.png" alt="" width="34" height="34"><span class="name">Mohamed Sadek</span></a>
+    <nav>
+      <a href="identities/" data-ar="الهويات">Identities</a>
+      <a href="graphics/" data-ar="جرافيك">Graphics</a>
+      <a href="work/" data-ar="شغل">Work</a>
+      <a href="demos/" data-ar="ديمو">Demos</a>
+      <a href="systems/" data-ar="أنظمة">Systems</a>
+      <a href="design/" data-ar="تصميم">Design</a>
+      <a href="about/" data-ar="عني">About</a>
+      <a href="/cv/" data-ar="السيرة">CV</a>
+    </nav>
+    <div class="nav-tools">
+      <span class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ar" aria-pressed="false">ع</button>
+      </span>
+      <a class="cv" href="/cv/" data-ar="السيرة">CV</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+<section id="systems">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-ar-html="أنظمة و<em>أتمتة</em>">Systems &amp; <em>automation</em></h2>
+      <span class="sec-num" data-ar="٠٥ · اللي ورا المواقع">05 &middot; Behind the sites</span>
+      <p class="sec-sub" data-ar="منتجات ليها API وقاعدة بيانات واختبارات، والأدوات اللي بستخدمها عشان أشتغل أسرع وأتحقق من كل حاجة قبل ما تخرج.">Products with their own API, database and tests, plus the tooling I run to produce work faster and keep it honest.</p>
+    <span class="sec-count" data-ar="٣ نظام">3 systems</span></div>
+    <div class="rows">
+      <article class="row reveal">
+        <span class="n">01</span>
+        <div><h3>Rollz restaurant system</h3><p class="tag">React &middot; Express &middot; Drizzle &middot; Vitest</p></div>
+        <p data-ar="نظام full-stack متكامل: كلاينت React وVite، API بـExpress وDrizzle ORM، رفع صور على S3، تحويل الطلب لواتساب، وسويت Vitest على السلة والمكافآت والتحقق.">A typed full-stack system: React and Vite client, Express API with Drizzle ORM, S3 uploads, WhatsApp order handoff, and a Vitest suite over the cart, rewards and auth.</p>
+        <a class="link" href="https://github.com/nexora-01-eg/rollz-restaurant" target="_blank" rel="noopener">Repo <span class="arw">&#8599;</span></a>
+      </article>
+      <article class="row reveal">
+        <span class="n">02</span>
+        <div><h3>El-Hamama news agent</h3><p class="tag">Python &middot; stdlib only &middot; SQLite</p></div>
+        <p data-ar="خط إنتاج ذكاء بيشتغل كل ٤ ساعات: يجمع من ٧ مصادر، يشيل التكرار في SQLite، يتحقق من كل خبر على الدومين الرسمي، وبعدين ينشر تقارير Markdown وداشبورد HTML من غير تدخل.">An autonomous pipeline on a four-hour schedule: collects from seven sources, de-duplicates in SQLite, verifies each item against official domains, then publishes Markdown reports and an HTML dashboard with no manual work.</p>
+        <a class="link" href="https://github.com/nexora-01-eg/news-intelligence-agent" target="_blank" rel="noopener">Repo <span class="arw">&#8599;</span></a>
+      </article>
+      <article class="row reveal">
+        <span class="n">03</span>
+        <div><h3>AI coding supervisor</h3><p class="tag">Python &middot; multi-agent</p></div>
+        <p data-ar="مشرف على أربع وكلاء برمجة: يخطط ويوزّع الشغل، يعمل فحص لكل وكيل قبل المهمة، يمسح الأسرار، ياخد نقط استرجاع git، ويقفل على البناء والاختبارات قبل ما يقول إن حاجة خلصت.">A supervisor over four coding CLIs. It plans and routes the work, health-checks every agent before a task, scans for secrets, takes git checkpoints, and gates on build and tests before calling anything verified.</p>
+        <a class="link" href="https://github.com/nexora-01-eg/ai-agent-orchestrator" target="_blank" rel="noopener">Repo <span class="arw">&#8599;</span></a>
+      </article>
+    </div>
+
+    <div class="repo-block">
+      <h3 class="repo-title" data-ar="مكتبات وتجارب على جيت هاب">Libraries &amp; experiments on GitHub</h3>
+      <ul class="repo-list">
+<li><a href="https://github.com/nexora-01-eg/skills-arsenal" target="_blank" rel="noopener"><b>Skills Arsenal</b><span>A curated library of 200 design, motion and build skills, indexed in Arabic, with 187 packs vendored under their own licences.</span><em>200 skills · Arabic index</em></a></li>
+<li><a href="https://github.com/nexora-01-eg/vexoria-app" target="_blank" rel="noopener"><b>Vexoria System 01</b><span>A mobile-first anti-procrastination system: five lessons, a quiz, and progress kept on the device.</span><em>PWA · JavaScript</em></a></li>
+<li><a href="https://github.com/nexora-01-eg/vexoria-identity" target="_blank" rel="noopener"><b>Vexoria — Citizen X</b><span>A complete visual identity guide for a digital product: character, room, caption system and frames.</span><em>Identity system · HTML</em></a></li>
+<li><a href="https://github.com/nexora-01-eg/rouh-yaso" target="_blank" rel="noopener"><b>Rouh &amp; Yaso</b><span>Egyptian proverbs turned into a two-character animated series, written, voiced and cut in-house.</span><em>Animated series</em></a></li>
+<li><a href="https://github.com/nexora-01-eg/3d-masks" target="_blank" rel="noopener"><b>3D masks</b><span>Three standalone 3D mask viewers built for the Rollz project.</span><em>three.js · Python</em></a></li>
+<li><a href="https://github.com/nexora-01-eg/motion-lab" target="_blank" rel="noopener"><b>Motion lab</b><span>Scroll and 3D interaction experiments, one study per page.</span><em>three.js · JS</em></a></li>
+<li><a href="https://github.com/nexora-01-eg/site-lab" target="_blank" rel="noopener"><b>Site lab</b><span>The workshop: design experiments and site versions that did not ship to a client.</span><em>Experiments</em></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="eyebrow" data-ar="٠٧ · تواصل">07 &middot; Contact</p>
+    <h2 data-ar-html="نبني <em>حاجة</em>.">Let's build <em>something</em>.</h2>
+    <p data-ar="متاح للشغل الحر وللوظائف الكاملة. القاهرة، المنوفية، أو ريموت.">Available for freelance work and full-time roles. Cairo, Menoufia, or remote.</p>
+    <div class="contact-grid">
+      <div><span class="k">Email</span><a href="mailto:mohamed_sadek07@outlook.com">mohamed_sadek07@outlook.com</a></div>
+      <div><span class="k" data-ar="تليفون">Phone</span><a href="tel:+201000025168">01000025168</a></div>
+      <div><span class="k">GitHub</span><a href="https://github.com/nexora-01-eg" target="_blank" rel="noopener">github.com/nexora-01-eg</a></div>
+      <div><span class="k" data-ar="السيرة">CV</span><a href="/cv/">nexora-01-eg.github.io/cv</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Mohamed Sadek</span>
+    <span><a href="/" data-ar="الموقع الأساسي">Main site</a> &middot; <a href="/cv/">CV</a> &middot; <a href="identities/" data-ar="الهويات">Identities</a> &middot; <a href="https://github.com/nexora-01-eg" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var EN = new Map();
+  var root = document.documentElement;
+  function setLang(lang){
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-ar],[data-ar-html]').forEach(function(el){
+      if(!EN.has(el)) EN.set(el, el.innerHTML);
+      if(lang === 'ar'){
+        var a = el.getAttribute('data-ar-html');
+        if(a) el.innerHTML = a; else el.textContent = el.getAttribute('data-ar') || '';
+      } else {
+        el.innerHTML = EN.get(el);
+      }
+    });
+    document.querySelectorAll('.lang button').forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false');
+    });
+    try{ localStorage.setItem('ms-lang', lang); }catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang')); });
+  });
+  var saved = null;
+  try{ saved = localStorage.getItem('ms-lang'); }catch(e){}
+  if(saved === 'ar') setLang('ar');
+
+  var items = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ items.forEach(function(el){ el.classList.add('in'); }); }
+  else{
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:.06});
+    items.forEach(function(el){ io.observe(el); });
+    setTimeout(function(){ document.querySelectorAll('.reveal:not(.in)').forEach(function(el){ el.classList.add('in'); }); }, 1800);
+  }
+
+  var navLinks = [].slice.call(document.querySelectorAll('.nav nav a[href^="#"]'));
+  var targets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if(targets.length && 'IntersectionObserver' in window){
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    targets.forEach(function(t){ spy.observe(t); });
+  }
+})();
+</script>
+
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-x" type="button" aria-label="Close">&times;</button>
+  <button class="lb-p" type="button" aria-label="Previous image">&#8592;</button>
+  <button class="lb-n" type="button" aria-label="Next image">&#8594;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+<script>
+(function(){
+  var lb = document.getElementById('lb');
+  if(!lb) return;
+  var img = lb.querySelector('img'), cap = lb.querySelector('figcaption');
+  var btns = [].slice.call(document.querySelectorAll('.gfx-open'));
+  var i = 0;
+  function show(n){
+    i = (n + btns.length) % btns.length;
+    var b = btns[i];
+    img.src = b.getAttribute('data-full');
+    img.alt = b.getAttribute('data-alt') || '';
+    cap.textContent = b.getAttribute('data-cap') || '';
+    lb.classList.toggle('lb-scroll', b.getAttribute('data-tall') === '1');
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden','false');
+    document.body.classList.add('lb-on');
+    lb.querySelector('.lb-x').focus();
+  }
+  function hide(){
+    lb.classList.remove('open');
+    lb.classList.remove('lb-scroll');
+    lb.setAttribute('aria-hidden','true');
+    document.body.classList.remove('lb-on');
+    img.removeAttribute('src');
+  }
+  btns.forEach(function(b, n){ b.addEventListener('click', function(){ show(n); }); });
+  lb.querySelector('.lb-x').addEventListener('click', hide);
+  lb.querySelector('.lb-p').addEventListener('click', function(e){ e.stopPropagation(); show(i - 1); });
+  lb.querySelector('.lb-n').addEventListener('click', function(e){ e.stopPropagation(); show(i + 1); });
+  lb.addEventListener('click', function(e){ if(e.target === lb) hide(); });
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key === 'Escape') hide();
+    else if(e.key === 'ArrowRight') show(i + 1);
+    else if(e.key === 'ArrowLeft') show(i - 1);
+  });
+})();
+</script>
+
+</body>
+</html>
