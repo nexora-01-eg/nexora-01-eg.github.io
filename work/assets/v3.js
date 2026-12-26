@@ -21,6 +21,7 @@
       bar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
     }
     if (nav) nav.classList.toggle('is-stuck', y > 12);
+    updateCurrent();
     lastY = y;
     ticking = false;
   }
@@ -29,6 +30,11 @@
     ticking = true;
     window.requestAnimationFrame(onScrollFrame);
   }
+  function setNavH() {
+    if (nav) root.style.setProperty('--navh', nav.offsetHeight + 'px');
+  }
+  setNavH();
+  window.addEventListener('load', setNavH);
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll, { passive: true });
   onScrollFrame();
@@ -193,23 +199,34 @@
     img.addEventListener('error', function () { img.classList.add('is-loaded'); }, { once: true });
   });
 
-  /* ---------- 6. section index + rail active state ---------- */
+  /* ---------- 6. section index active state ---------- */
   var indexLinks = [].slice.call(document.querySelectorAll('.idx a, .rail a'));
-  if (indexLinks.length && 'IntersectionObserver' in window) {
+  var secList = [];
+  if (indexLinks.length) {
     var map = {};
     indexLinks.forEach(function (a) {
       var id = (a.getAttribute('href') || '').replace('#', '');
       if (id) { (map[id] = map[id] || []).push(a); }
     });
-    var secs = Object.keys(map).map(function (id) { return document.getElementById(id); }).filter(Boolean);
-    var sio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        indexLinks.forEach(function (a) { a.classList.remove('is-current'); });
-        (map[e.target.id] || []).forEach(function (a) { a.classList.add('is-current'); });
-      });
-    }, { rootMargin: '-46% 0px -50% 0px' });
-    secs.forEach(function (s) { sio.observe(s); });
+    secList = Object.keys(map).map(function (id) {
+      var el = document.getElementById(id);
+      return el ? { el: el, links: map[id] } : null;
+    }).filter(Boolean);
+  }
+
+  var lastCurrent = null;
+  function updateCurrent() {
+    if (!secList || !secList.length) return;
+    var mark = (window.pageYOffset || root.scrollTop) + window.innerHeight * 0.32;
+    var current = null;
+    for (var i = 0; i < secList.length; i++) {
+      var top = secList[i].el.getBoundingClientRect().top + (window.pageYOffset || root.scrollTop);
+      if (top - 110 <= mark) current = secList[i];
+    }
+    if (current === lastCurrent) return;
+    lastCurrent = current;
+    indexLinks.forEach(function (a) { a.classList.remove('is-current'); });
+    if (current) current.links.forEach(function (a) { a.classList.add('is-current'); });
   }
 
   /* ---------- 7. subtle pointer tilt on the portrait ---------- */
