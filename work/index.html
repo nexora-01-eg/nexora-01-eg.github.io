@@ -4,6 +4,7 @@
 <base href="/work/">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
 <title>Mohamed Sadek — work, identities, demos and builds</title>
 <meta name="description" content="Mohamed Sadek: brand identities, live builds, demos, systems and graphics. Every section on its own page.">
 <meta property="og:title" content="Mohamed Sadek — work, identities, demos and builds">
@@ -18,10 +19,16 @@
 <meta name="theme-color" content="#06060A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Space+Grotesk:wght@400;500;600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600&family=Space+Grotesk:wght@500;600&family=Archivo:wght@600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/portrait.webp" fetchpriority="high">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/v3.css">
+<script>document.documentElement.className+=' js';</script>
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="prog" aria-hidden="true"><i></i></div>
+
 <header class="nav">
   <div class="nav-in">
     <a class="brand" href="./"><img class="mark" src="assets/ms-mark.png" alt="" width="34" height="34"><span class="name">Mohamed Sadek</span></a>
@@ -47,28 +54,32 @@
 
 <main id="main">
 <span id="top"></span>
+
 <section class="hero">
-  <div class="wrap hero-wrap">
-    <div class="hero-main">
+  <div class="aurora" aria-hidden="true"><i></i><i></i></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
       <p class="eyebrow" data-ar="بورتفوليو ٢٠٢٦ · مختارات">Portfolio 2026 &middot; Selected work</p>
-      <h1 class="display" data-ar-html="محمد<br><span class='it'>صادق</span>">Mohamed<br><span class="it">Sadek</span></h1>
+      <h1 class="display">
+        <span class="ln"><span data-ar-html="محمد">Mohamed</span></span>
+        <span class="ln"><span class="it" data-ar-html="صادق">Sadek</span></span>
+      </h1>
+      <p class="role"><b data-ar="مطوّر ويب">Web developer</b><s>&middot;</s><span data-ar="مصمم">Designer</span><s>&middot;</s><span data-ar="عربي أولًا">Arabic-first front end</span></p>
       <p class="lede" data-ar="بصمّم وبابني مواقع من أولها لآخرها: الهوية، الواجهة، الفرونت إند، البيانات اللي وراها، والمتابعة بعد النشر. تحت: ١٢ هوية بصرية و١٨٥ قطعة جرافيك و١٤١ صفحة شغالة.">I design and build websites end to end: the identity, the interface, the front end, the data behind it, and the support after launch. Below: <strong>twelve brand identities</strong>, <strong>185 graphics pieces</strong> and <strong>141 live pages</strong>.</p>
-      <ul class="chips">
-        <li data-ar="هوية بصرية">Brand identity</li>
+      <ul class="chips"><li data-ar="هوية بصرية">Brand identity</li>
         <li data-ar="واجهات وتجربة">UI &amp; UX</li>
         <li data-ar="عربي أولًا">Arabic-first front end</li>
         <li data-ar="موشن">Motion</li>
-        <li data-ar="أتمتة بالذكاء">AI automation</li>
-      </ul>
+        <li data-ar="أتمتة بالذكاء">AI automation</li></ul>
       <div class="cta">
-        <a class="btn primary" href="#identities"><span data-ar="افتح الهويات">Open the identities</span> <span class="arw">&#8599;</span></a>
-        <a class="btn ghost" href="#work"><span data-ar="شغل شغّال">Live work</span></a>
+        <a class="btn primary" href="#p-identities"><span data-ar="افتح الهويات">Open the identities</span> <span class="arw">&#8599;</span></a>
+        <a class="btn ghost" href="#p-work"><span data-ar="شغل شغّال">Live work</span></a>
         <a class="btn ghost" href="/cv/" data-ar="السيرة الذاتية">CV</a>
       </div>
     </div>
     <aside class="hero-side">
-      <figure class="portrait">
-        <img src="assets/portrait.webp" alt="Mohamed Sadek" width="900" height="1125" fetchpriority="high">
+      <figure class="portrait" data-tilt>
+        <img src="assets/portrait.webp" alt="Mohamed Sadek" width="900" height="1125" fetchpriority="high" decoding="async">
         <figcaption><span data-ar="شبين الكوم · مصر">Shebin El-Kom &middot; Egypt</span><span>2026</span></figcaption>
       </figure>
       <dl class="spec">
@@ -79,165 +90,192 @@
       </dl>
     </aside>
   </div>
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
+  <div class="wrap">
+    <div class="stats" data-stagger>
+      <div><b data-count="12">12</b><span data-ar="هوية بصرية">Brand identities</span></div>
+      <div><b data-count="185">185</b><span data-ar="قطعة جرافيك">Graphics pieces</span></div>
+      <div><b data-count="141">141</b><span data-ar="صفحة شغالة">Live pages</span></div>
+      <div><b data-count="113">113</b><span data-ar="ريبو عام">Public repos</span></div>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
       <span>Brand identity</span><span>UI &amp; UX</span><span>Arabic-first RTL</span><span>Front end</span><span>Motion</span><span>Design systems</span><span>AI automation</span><span>Client sites</span>
       <span>Brand identity</span><span>UI &amp; UX</span><span>Arabic-first RTL</span><span>Front end</span><span>Motion</span><span>Design systems</span><span>AI automation</span><span>Client sites</span>
     </div>
   </div>
 </section>
 
+<nav class="idx" aria-label="Jump to a section">
+  <a href="#p-identities"><b>01</b><span data-ar="الهويات">Identities</span></a>
+  <a href="#p-graphics"><b>02</b><span data-ar="جرافيك">Graphics</span></a>
+  <a href="#p-work"><b>03</b><span data-ar="شغل">Work</span></a>
+  <a href="#p-demos"><b>04</b><span data-ar="ديمو">Demos</span></a>
+  <a href="#p-systems"><b>05</b><span data-ar="أنظمة">Systems</span></a>
+  <a href="#p-design"><b>06</b><span data-ar="تصميم">Design</span></a>
+  <a href="#p-about"><b>07</b><span data-ar="عني">About</span></a>
+  <a href="#p-cv"><b>08</b><span data-ar="السيرة">CV</span></a>
+</nav>
+
 <section class="home-intro">
   <div class="wrap">
-    <p class="lede" data-ar="الصفحة دي مختصرة: كل قسم له صفحته الكاملة. اللي هنا أقوى ٣ أو ٤ حاجات من كل قسم، والأرقام محسوبة من القسم نفسه.">This page is short on purpose. Every section has its own page, and each block below shows only its strongest few pieces. The numbers are counted from those pages, not written by hand.</p>
+    <p class="lede rv" data-ar="الصفحة دي مختصرة: كل قسم له صفحته الكاملة. اللي هنا أقوى ٣ أو ٤ حاجات من كل قسم، والأرقام محسوبة من القسم نفسه.">This page is short on purpose. Every section has its own page, and each block below shows only its strongest few pieces. The numbers are counted from those pages, not written by hand.</p>
   </div>
 </section>
 
 <section class="sect-preview" id="p-identities">
+  <span id="identities" class="alias" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head">
-      <h2 data-ar-html="هويات <em>بصرية</em>">Brand <em>identities</em></h2>
+    <div class="sec-head rv">
       <span class="sec-num" data-ar="٠١ &middot; هويات بصرية">01 &middot; Brand identities</span>
+      <h2 data-ar-html="هويات <em>بصرية</em>">Brand <em>identities</em></h2>
       <p class="sec-sub" data-ar="١٢ هوية، كل واحدة ماشية من العلامة لقطعة واحدة في العالم.">Twelve identities, each carried from the mark into one piece in the world.</p>
       <span class="sec-count" data-ar="١٢ هوية">12 identities</span>
     </div>
-    <div class="pv-grid">
-<a class="id-tile reveal" href="identities/zayt/" style="--brand-grad:linear-gradient(160deg,#241a13 0%,#0d0b09 72%)" aria-label="ZAYT identity — by Mohamed Sadek"><span class="id-face"><span class="id-field" data-ar="مطعم">Restaurant</span><span class="lock"><span class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c7.5 6.6 11.5 12.4 11.5 18.3A11.5 11.5 0 0 1 24 34.8a11.5 11.5 0 0 1-11.5-11.5C12.5 17.4 16.5 11.6 24 5z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 34.8V43" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 15c-4 3.4-6 6.4-6 9.6a6 6 0 0 0 12 0c0-3.2-2-6.2-6-9.6z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span><span class="wm" style="font-family:'Cormorant Garamond',serif;letter-spacing:.34em;font-size:1.5rem;font-weight:600">ZAYT</span></span></span><span class="id-body"><span class="id-name"><b>ZAYT</b><span class="ar">زيت</span></span><span class="pal"><i style="background:#0E0C0A"></i><i style="background:#1C1713"></i><i style="background:#B4551F"></i><i style="background:#D9BC82"></i><i style="background:#6B7A4B"></i><i style="background:#F4EADA"></i><em data-ar="٦ ألوان">6 colours</em></span><span class="credit" data-ar-html="بواسطة <b>محمد صادق</b>">by <b>Mohamed Sadek</b></span></span><span class="go">&#8599;</span></a>
-<a class="id-tile reveal" href="identities/nabd/" style="--brand-grad:linear-gradient(160deg,#0b3a3f 0%,#061e22 72%)" aria-label="NABD identity — by Mohamed Sadek"><span class="id-face"><span class="id-field" data-ar="عيادة">Clinic</span><span class="lock"><span class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="5" width="38" height="38" rx="12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M9 25h6.5l3.5-8 5 15 3.5-7H39" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span><span class="wm" style="font-family:'Space Grotesk',sans-serif;letter-spacing:.22em;font-size:1.42rem;font-weight:500">NABD</span></span></span><span class="id-body"><span class="id-name"><b>NABD</b><span class="ar">نبض</span></span><span class="pal"><i style="background:#07262A"></i><i style="background:#0E4A4F"></i><i style="background:#7FD3C3"></i><i style="background:#D9F0EA"></i><i style="background:#0B1418"></i><i style="background:#F6FAF8"></i><em data-ar="٦ ألوان">6 colours</em></span><span class="credit" data-ar-html="بواسطة <b>محمد صادق</b>">by <b>Mohamed Sadek</b></span></span><span class="go">&#8599;</span></a>
-<a class="id-tile reveal" href="identities/mirra/" style="--brand-grad:linear-gradient(160deg,#3b1a35 0%,#180d16 72%)" aria-label="MIRRA identity — by Mohamed Sadek"><span class="id-face"><span class="id-field" data-ar="متجر">Store</span><span class="lock"><span class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 36V15l16 15 16-15v21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M8 12h32" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".45"/></svg></span><span class="wm" style="font-family:'Instrument Serif',serif;letter-spacing:.30em;font-size:1.5rem;font-style:italic">MIRRA</span></span></span><span class="id-body"><span class="id-name"><b>MIRRA</b><span class="ar">مِرّة</span></span><span class="pal"><i style="background:#2A1226"></i><i style="background:#4B2342"></i><i style="background:#C9A6A0"></i><i style="background:#EFE6DA"></i><i style="background:#8E7A55"></i><i style="background:#161014"></i><em data-ar="٦ ألوان">6 colours</em></span><span class="credit" data-ar-html="بواسطة <b>محمد صادق</b>">by <b>Mohamed Sadek</b></span></span><span class="go">&#8599;</span></a>
-<a class="id-tile reveal" href="identities/sanad/" style="--brand-grad:linear-gradient(160deg,#152c47 0%,#080f1a 72%)" aria-label="SANAD identity — by Mohamed Sadek"><span class="id-face"><span class="id-field" data-ar="شركة">Company</span><span class="lock"><span class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40V16l8-6 8 6v24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 40V22l8-6 8 6v18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M4 40h40" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span><span class="wm" style="font-family:'Archivo',sans-serif;letter-spacing:.26em;font-size:1.34rem;font-weight:600">SANAD</span></span></span><span class="id-body"><span class="id-name"><b>SANAD</b><span class="ar">سند</span></span><span class="pal"><i style="background:#0A1626"></i><i style="background:#132B45"></i><i style="background:#A8874C"></i><i style="background:#E8DFC9"></i><i style="background:#5C6B7A"></i><i style="background:#F7F4EC"></i><em data-ar="٦ ألوان">6 colours</em></span><span class="credit" data-ar-html="بواسطة <b>محمد صادق</b>">by <b>Mohamed Sadek</b></span></span><span class="go">&#8599;</span></a>
+    <div class="pv-grid" data-stagger>
+<a class="id-tile rv" href="identities/zayt/" style="--brand-grad:linear-gradient(160deg,#241a13 0%,#0d0b09 72%)" aria-label="ZAYT identity — by Mohamed Sadek"><span class="id-face"><span class="id-field" data-ar="مطعم">Restaurant</span><span class="lock"><span class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c7.5 6.6 11.5 12.4 11.5 18.3A11.5 11.5 0 0 1 24 34.8a11.5 11.5 0 0 1-11.5-11.5C12.5 17.4 16.5 11.6 24 5z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 34.8V43" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 15c-4 3.4-6 6.4-6 9.6a6 6 0 0 0 12 0c0-3.2-2-6.2-6-9.6z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span><span class="wm" style="font-family:'Cormorant Garamond',serif;letter-spacing:.34em;font-size:1.5rem;font-weight:600">ZAYT</span></span></span><span class="id-body"><span class="id-name"><b>ZAYT</b><span class="ar">زيت</span></span><span class="pal"><i style="background:#0E0C0A"></i><i style="background:#1C1713"></i><i style="background:#B4551F"></i><i style="background:#D9BC82"></i><i style="background:#6B7A4B"></i><i style="background:#F4EADA"></i><em data-ar="٦ ألوان">6 colours</em></span><span class="credit" data-ar-html="بواسطة <b>محمد صادق</b>">by <b>Mohamed Sadek</b></span></span><span class="go">&#8599;</span></a>
+<a class="id-tile rv" href="identities/nabd/" style="--brand-grad:linear-gradient(160deg,#0b3a3f 0%,#061e22 72%)" aria-label="NABD identity — by Mohamed Sadek"><span class="id-face"><span class="id-field" data-ar="عيادة">Clinic</span><span class="lock"><span class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="5" width="38" height="38" rx="12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M9 25h6.5l3.5-8 5 15 3.5-7H39" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span><span class="wm" style="font-family:'Space Grotesk',sans-serif;letter-spacing:.22em;font-size:1.42rem;font-weight:500">NABD</span></span></span><span class="id-body"><span class="id-name"><b>NABD</b><span class="ar">نبض</span></span><span class="pal"><i style="background:#07262A"></i><i style="background:#0E4A4F"></i><i style="background:#7FD3C3"></i><i style="background:#D9F0EA"></i><i style="background:#0B1418"></i><i style="background:#F6FAF8"></i><em data-ar="٦ ألوان">6 colours</em></span><span class="credit" data-ar-html="بواسطة <b>محمد صادق</b>">by <b>Mohamed Sadek</b></span></span><span class="go">&#8599;</span></a>
+<a class="id-tile rv" href="identities/mirra/" style="--brand-grad:linear-gradient(160deg,#3b1a35 0%,#180d16 72%)" aria-label="MIRRA identity — by Mohamed Sadek"><span class="id-face"><span class="id-field" data-ar="متجر">Store</span><span class="lock"><span class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 36V15l16 15 16-15v21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M8 12h32" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".45"/></svg></span><span class="wm" style="font-family:'Instrument Serif',serif;letter-spacing:.30em;font-size:1.5rem;font-style:italic">MIRRA</span></span></span><span class="id-body"><span class="id-name"><b>MIRRA</b><span class="ar">مِرّة</span></span><span class="pal"><i style="background:#2A1226"></i><i style="background:#4B2342"></i><i style="background:#C9A6A0"></i><i style="background:#EFE6DA"></i><i style="background:#8E7A55"></i><i style="background:#161014"></i><em data-ar="٦ ألوان">6 colours</em></span><span class="credit" data-ar-html="بواسطة <b>محمد صادق</b>">by <b>Mohamed Sadek</b></span></span><span class="go">&#8599;</span></a>
+<a class="id-tile rv" href="identities/sanad/" style="--brand-grad:linear-gradient(160deg,#152c47 0%,#080f1a 72%)" aria-label="SANAD identity — by Mohamed Sadek"><span class="id-face"><span class="id-field" data-ar="شركة">Company</span><span class="lock"><span class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40V16l8-6 8 6v24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 40V22l8-6 8 6v18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M4 40h40" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span><span class="wm" style="font-family:'Archivo',sans-serif;letter-spacing:.26em;font-size:1.34rem;font-weight:600">SANAD</span></span></span><span class="id-body"><span class="id-name"><b>SANAD</b><span class="ar">سند</span></span><span class="pal"><i style="background:#0A1626"></i><i style="background:#132B45"></i><i style="background:#A8874C"></i><i style="background:#E8DFC9"></i><i style="background:#5C6B7A"></i><i style="background:#F7F4EC"></i><em data-ar="٦ ألوان">6 colours</em></span><span class="credit" data-ar-html="بواسطة <b>محمد صادق</b>">by <b>Mohamed Sadek</b></span></span><span class="go">&#8599;</span></a>
     </div>
-    <div class="pv-more"><a class="btn ghost" href="identities/"><span data-ar="شوف الـ١٢ هوية">See all 12 identities</span> <span class="arw">&#8599;</span></a></div>
+    <div class="pv-more rv"><a class="btn ghost" href="identities/"><span data-ar="شوف الـ١٢ هوية">See all 12 identities</span> <span class="arw">&#8599;</span></a></div>
   </div>
 </section>
 
 <section class="sect-preview" id="p-graphics">
+  <span id="graphics" class="alias" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head">
-      <h2 data-ar-html="جرافيك <em>وبوسترات</em>">Graphics <em>&amp; posters</em></h2>
+    <div class="sec-head rv">
       <span class="sec-num" data-ar="٠٢ &middot; جرافيك">02 &middot; Graphics</span>
+      <h2 data-ar-html="جرافيك <em>وبوسترات</em>">Graphics <em>&amp; posters</em></h2>
       <p class="sec-sub" data-ar="مشاريع كاملة، شيتات هوية للعرض، شاشات واجهات، وبوسترات.">Full projects, identity showcase sheets, interface screens and posters.</p>
       <span class="sec-count" data-ar="١٨٥ قطعة">185 pieces</span>
     </div>
-    <div class="pv-grid">
-<a class="pv-card" href="graphics/"><img src="assets/graphics/plat-dashboard.jpg" alt="A Nexora Business Growth Platform visual in violet and black: the gold N mark over Business Growth Platform and the Arabic line We craft smart solutions that grow with your vision, a laptop showing the platform overview with $98,540 total revenue, 12,875 active customers and 34.6% growth, revenue growth and traffic sources charts, recent sales, conversion rate 6.38% and average order value $189.6, a tablet with project management across to do, in progress, review and done, a phone with the account balance and quick actions, floating cards for AI assistant, marketing campaign at +35.6%, automation with 12 workflows, sales overview, integrations, customer satisfaction 4.8/5 and real-time sync, and six capability chips." width="1024" height="1536" loading="lazy"><span class="pv-cap"><b>Platform overview &mdash; analytics</b><em>violet and black</em></span></a>
-<a class="pv-card" href="graphics/"><img src="assets/graphics/sheet-auris.jpg" alt="A thirty-two panel identity sheet for AURIS Interiors on warm neutrals: the cover with the AN monogram and the line Spaces that inspire. Designed to last., the brand story, an interior moodboard, the logo design, its construction grid and safe area, Playfair Display and Montserrat in the type panel, a five-swatch palette from charcoal to warm white, a set of line icons for furniture and decor, the graphic language, the monogram pattern, stationery, business cards, letterhead, envelope, project folder, shopping bag, packaging box, material samples, uniform, signage, the website, the phone app, the social grid, the campaign board, an outdoor billboard, brand applications, UI components, a project timeline dashboard, the guidelines cover and the closing panel, with Crafted by NEXORA in the footer." width="1536" height="1024" loading="lazy"><span class="pv-cap"><b>AURIS Interiors</b><em>Complete identity sheet &middot; 32 panels</em></span></a>
-<a class="pv-card" href="graphics/"><img src="assets/graphics/board-aurixa.jpg" alt="A fifteen panel identity board for AURIXA, an AI company, in deep navy with a blue to violet gradient: the cover with the A mark over a data wave and the line AI solutions for the future, then Intelligent solutions. Real impact. Limitless future.; the brand story beside a portrait with a neural network, three notes for intelligence, innovation and impact; the logo and its construction, Sora and Space Grotesk in the type panel, a six-swatch palette, a visual language panel of data waves and dashboards, the website under AI powered solutions for real impact with 120+ clients, 98% accuracy, 24/7 support and 10x growth, the phone app, a packaging box, a shopping bag, a business card for the chief technology officer, three social posts, the guidelines book and the premium mockups, a box, a bottle, a notebook, a mug, a pouch and a wall sign, with Crafted by NEXORA in the footer." width="1024" height="1536" loading="lazy"><span class="pv-cap"><b>AURIXA &mdash; AI solutions</b><em>Identity board &middot; 15 panels</em></span></a>
-<a class="pv-card" href="graphics/"><img src="assets/graphics/proj-nordic-paws.jpg" alt="A composite board inside the Nordic Paws clinic: the paw mark on a wood wall above the reception desk, a laptop showing the clinic website, a tablet with the practice dashboard, a phone app open on a dog named Cooper, kibble bags and tins, a collar, a paper bag, a pet passport, and the open brand guidelines book with the mark, palette and type." width="1290" height="2293" loading="lazy"><span class="pv-cap"><b>Full project board</b><em>Created by NEXORA</em></span></a>
+    <div class="pv-grid" data-stagger>
+<a class="pv-card rv" href="graphics/"><img class="shot" src="assets/graphics/plat-dashboard.jpg" alt="A Nexora Business Growth Platform visual in violet and black: the gold N mark over Business Growth Platform and the Arabic line We craft smart solutions that grow with your vision, a laptop showing the platform overview with $98,540 total revenue, 12,875 active customers and 34.6% growth, revenue growth and traffic sources charts, recent sales, conversion rate 6.38% and average order value $189.6, a tablet with project management across to do, in progress, review and done, a phone with the account balance and quick actions, floating cards for AI assistant, marketing campaign at +35.6%, automation with 12 workflows, sales overview, integrations, customer satisfaction 4.8/5 and real-time sync, and six capability chips." width="1024" height="1536" loading="lazy"><span class="pv-cap"><b>Platform overview &mdash; analytics</b><em>violet and black</em></span></a>
+<a class="pv-card rv" href="graphics/"><img class="shot" src="assets/graphics/sheet-auris.jpg" alt="A thirty-two panel identity sheet for AURIS Interiors on warm neutrals: the cover with the AN monogram and the line Spaces that inspire. Designed to last., the brand story, an interior moodboard, the logo design, its construction grid and safe area, Playfair Display and Montserrat in the type panel, a five-swatch palette from charcoal to warm white, a set of line icons for furniture and decor, the graphic language, the monogram pattern, stationery, business cards, letterhead, envelope, project folder, shopping bag, packaging box, material samples, uniform, signage, the website, the phone app, the social grid, the campaign board, an outdoor billboard, brand applications, UI components, a project timeline dashboard, the guidelines cover and the closing panel, with Crafted by NEXORA in the footer." width="1536" height="1024" loading="lazy"><span class="pv-cap"><b>AURIS Interiors</b><em>Complete identity sheet &middot; 32 panels</em></span></a>
+<a class="pv-card rv" href="graphics/"><img class="shot" src="assets/graphics/board-aurixa.jpg" alt="A fifteen panel identity board for AURIXA, an AI company, in deep navy with a blue to violet gradient: the cover with the A mark over a data wave and the line AI solutions for the future, then Intelligent solutions. Real impact. Limitless future.; the brand story beside a portrait with a neural network, three notes for intelligence, innovation and impact; the logo and its construction, Sora and Space Grotesk in the type panel, a six-swatch palette, a visual language panel of data waves and dashboards, the website under AI powered solutions for real impact with 120+ clients, 98% accuracy, 24/7 support and 10x growth, the phone app, a packaging box, a shopping bag, a business card for the chief technology officer, three social posts, the guidelines book and the premium mockups, a box, a bottle, a notebook, a mug, a pouch and a wall sign, with Crafted by NEXORA in the footer." width="1024" height="1536" loading="lazy"><span class="pv-cap"><b>AURIXA &mdash; AI solutions</b><em>Identity board &middot; 15 panels</em></span></a>
+<a class="pv-card rv" href="graphics/"><img class="shot" src="assets/graphics/proj-nordic-paws.jpg" alt="A composite board inside the Nordic Paws clinic: the paw mark on a wood wall above the reception desk, a laptop showing the clinic website, a tablet with the practice dashboard, a phone app open on a dog named Cooper, kibble bags and tins, a collar, a paper bag, a pet passport, and the open brand guidelines book with the mark, palette and type." width="1290" height="2293" loading="lazy"><span class="pv-cap"><b>Full project board</b><em>Created by NEXORA</em></span></a>
     </div>
-    <div class="pv-more"><a class="btn ghost" href="graphics/"><span data-ar="شوف الـ١٨٥ قطعة">See all 185 pieces</span> <span class="arw">&#8599;</span></a></div>
+    <div class="pv-more rv"><a class="btn ghost" href="graphics/"><span data-ar="شوف الـ١٨٥ قطعة">See all 185 pieces</span> <span class="arw">&#8599;</span></a></div>
   </div>
 </section>
 
 <section class="sect-preview" id="p-work">
+  <span id="work" class="alias" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head">
-      <h2 data-ar-html="شغل <em>شغّال</em>">Live <em>work</em></h2>
+    <div class="sec-head rv">
       <span class="sec-num" data-ar="٠٣ &middot; مواقع على النت">03 &middot; Live work</span>
+      <h2 data-ar-html="شغل <em>شغّال</em>">Live <em>work</em></h2>
       <p class="sec-sub" data-ar="مواقع مفتوحة دلوقتي، كل واحد بلينكه وريپوه.">Sites that are open right now, each with its link and repository.</p>
       <span class="sec-count" data-ar="٨ بناء شغال">8 live builds</span>
     </div>
-    <div class="pv-grid">
-<a class="pv-card" href="work/"><img src="assets/she-live-hero.webp" alt="she.shoes homepage: the SHE butterfly hero over a black ground, with the promotions bar and the Arabic category navigation" width="1440" height="810" loading="lazy"><span class="pv-cap"><b>SHE &middot; she.shoes</b><em>Storefront on its own domain &middot; Live</em></span></a>
-<a class="pv-card" href="work/"><img src="assets/atlas-store.webp" alt="ATLAS store catalogue: Arabic product cards with prices in EGP" width="1440" height="810" loading="lazy"><span class="pv-cap"><b>ATLAS &middot; أطلس</b><em>E-commerce store &amp; admin &middot; Live demo</em></span></a>
-<a class="pv-card" href="work/"><img src="assets/rollz-hero.webp" alt="Rollz homepage: Arabic headline over a 3D burger and fries bucket" width="1440" height="900" loading="lazy"><span class="pv-cap"><b>Rollz</b><em>Restaurant &amp; live menu &middot; Live</em></span></a>
-<a class="pv-card" href="work/"><img src="assets/dewan-hero.webp" alt="AL-DEWAN Coffee homepage: 3D hero with a coffee cup on a gold tray" width="1440" height="900" loading="lazy"><span class="pv-cap"><b>AL-DEWAN Coffee</b><em>Brand site &amp; ordering &middot; Live</em></span></a>
+    <div class="pv-grid" data-stagger>
+<a class="pv-card rv" href="work/"><img class="shot" src="assets/she-live-hero.webp" alt="she.shoes homepage: the SHE butterfly hero over a black ground, with the promotions bar and the Arabic category navigation" width="1440" height="810" loading="lazy"><span class="pv-cap"><b>SHE &middot; she.shoes</b><em>Storefront on its own domain &middot; Live</em></span></a>
+<a class="pv-card rv" href="work/"><img class="shot" src="assets/atlas-store.webp" alt="ATLAS store catalogue: Arabic product cards with prices in EGP" width="1440" height="810" loading="lazy"><span class="pv-cap"><b>ATLAS &middot; أطلس</b><em>E-commerce store &amp; admin &middot; Live demo</em></span></a>
+<a class="pv-card rv" href="work/"><img class="shot" src="assets/rollz-hero.webp" alt="Rollz homepage: Arabic headline over a 3D burger and fries bucket" width="1440" height="900" loading="lazy"><span class="pv-cap"><b>Rollz</b><em>Restaurant &amp; live menu &middot; Live</em></span></a>
+<a class="pv-card rv" href="work/"><img class="shot" src="assets/dewan-hero.webp" alt="AL-DEWAN Coffee homepage: 3D hero with a coffee cup on a gold tray" width="1440" height="900" loading="lazy"><span class="pv-cap"><b>AL-DEWAN Coffee</b><em>Brand site &amp; ordering &middot; Live</em></span></a>
     </div>
-    <div class="pv-more"><a class="btn ghost" href="work/"><span data-ar="شوف الـ٨ بناء">See all 8 builds</span> <span class="arw">&#8599;</span></a></div>
+    <div class="pv-more rv"><a class="btn ghost" href="work/"><span data-ar="شوف الـ٨ بناء">See all 8 builds</span> <span class="arw">&#8599;</span></a></div>
   </div>
 </section>
 
 <section class="sect-preview" id="p-demos">
+  <span id="demos" class="alias" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head">
-      <h2 data-ar-html="ديمو <em>وشغل مبني</em>">Demos <em>&amp; builds</em></h2>
+    <div class="sec-head rv">
       <span class="sec-num" data-ar="٠٤ &middot; ديمو">04 &middot; Demos</span>
+      <h2 data-ar-html="ديمو <em>وشغل مبني</em>">Demos <em>&amp; builds</em></h2>
       <p class="sec-sub" data-ar="كل الريبوهات العامة، و١٠٥ ديمو في الجاليري، والأنظمة اللي وراها.">Every public repo, the 105 demos in the gallery, and the systems behind them.</p>
       <span class="sec-count" data-ar="١٤١ صفحة شغالة &middot; ١١٣ ريبو">141 live pages &middot; 113 repos</span>
     </div>
-    <div class="pv-grid">
-<a class="pv-card pv-text" href="demos/"><span class="pv-kicker"></span><b>Al-Dewan Coffee &mdash; بُن الديوان</b><span class="pv-meta">JavaScript · HTML &middot; live</span></a>
-<a class="pv-card pv-text" href="demos/"><span class="pv-kicker"></span><b>FLUXA &mdash; Motion &amp; 3D Studio</b><span class="pv-meta">HTML · CSS · JS &middot; live</span></a>
-<a class="pv-card pv-text" href="demos/"><span class="pv-kicker"></span><b>HIGH LIFE</b><span class="pv-meta">HTML · CSS · JS &middot; live</span></a>
-<a class="pv-card pv-text" href="demos/"><span class="pv-kicker"></span><b>ATLAS &mdash; أطلس</b><span class="pv-meta">TypeScript · HTML &middot; live</span></a>
+    <div class="pv-grid" data-stagger>
+<a class="pv-card pv-text rv" href="demos/"><span class="pv-kicker"></span><b>Al-Dewan Coffee &mdash; بُن الديوان</b><span class="pv-meta">JavaScript · HTML &middot; live</span></a>
+<a class="pv-card pv-text rv" href="demos/"><span class="pv-kicker"></span><b>FLUXA &mdash; Motion &amp; 3D Studio</b><span class="pv-meta">HTML · CSS · JS &middot; live</span></a>
+<a class="pv-card pv-text rv" href="demos/"><span class="pv-kicker"></span><b>HIGH LIFE</b><span class="pv-meta">HTML · CSS · JS &middot; live</span></a>
+<a class="pv-card pv-text rv" href="demos/"><span class="pv-kicker"></span><b>ATLAS &mdash; أطلس</b><span class="pv-meta">TypeScript · HTML &middot; live</span></a>
     </div>
-    <div class="pv-more"><a class="btn ghost" href="demos/"><span data-ar="افتح الديمو">Open the demos</span> <span class="arw">&#8599;</span></a></div>
+    <div class="pv-more rv"><a class="btn ghost" href="demos/"><span data-ar="افتح الديمو">Open the demos</span> <span class="arw">&#8599;</span></a></div>
   </div>
 </section>
 
 <section class="sect-preview" id="p-systems">
+  <span id="systems" class="alias" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head">
-      <h2 data-ar-html="أنظمة <em>وأتمتة</em>">Systems <em>&amp; automation</em></h2>
+    <div class="sec-head rv">
       <span class="sec-num" data-ar="٠٥ &middot; أنظمة">05 &middot; Systems</span>
+      <h2 data-ar-html="أنظمة <em>وأتمتة</em>">Systems <em>&amp; automation</em></h2>
       <p class="sec-sub" data-ar="منتجات ليها API وقاعدة بيانات واختبارات، والأدوات اللي وراها.">Products with their own API, database and tests, and the tooling behind them.</p>
       <span class="sec-count" data-ar="٣ نظام">3 systems</span>
     </div>
-    <div class="pv-grid">
-<a class="pv-card pv-text" href="systems/"><span class="pv-kicker"></span><b>Rollz restaurant system</b><span class="pv-meta">React &middot; Express &middot; Drizzle &middot; Vitest</span></a>
-<a class="pv-card pv-text" href="systems/"><span class="pv-kicker"></span><b>El-Hamama news agent</b><span class="pv-meta">Python &middot; stdlib only &middot; SQLite</span></a>
-<a class="pv-card pv-text" href="systems/"><span class="pv-kicker"></span><b>AI coding supervisor</b><span class="pv-meta">Python &middot; multi-agent</span></a>
+    <div class="pv-grid" data-stagger data-cols="3">
+<a class="pv-card pv-text rv" href="systems/"><span class="pv-kicker"></span><b>Rollz restaurant system</b><span class="pv-meta">React &middot; Express &middot; Drizzle &middot; Vitest</span></a>
+<a class="pv-card pv-text rv" href="systems/"><span class="pv-kicker"></span><b>El-Hamama news agent</b><span class="pv-meta">Python &middot; stdlib only &middot; SQLite</span></a>
+<a class="pv-card pv-text rv" href="systems/"><span class="pv-kicker"></span><b>AI coding supervisor</b><span class="pv-meta">Python &middot; multi-agent</span></a>
     </div>
-    <div class="pv-more"><a class="btn ghost" href="systems/"><span data-ar="شوف الأنظمة">See the systems</span> <span class="arw">&#8599;</span></a></div>
+    <div class="pv-more rv"><a class="btn ghost" href="systems/"><span data-ar="شوف الأنظمة">See the systems</span> <span class="arw">&#8599;</span></a></div>
   </div>
 </section>
 
 <section class="sect-preview" id="p-design">
+  <span id="design" class="alias" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head">
-      <h2 data-ar-html="تصميم <em>وموشن</em>">Design <em>&amp; motion</em></h2>
+    <div class="sec-head rv">
       <span class="sec-num" data-ar="٠٦ &middot; تصميم">06 &middot; Design</span>
+      <h2 data-ar-html="تصميم <em>وموشن</em>">Design <em>&amp; motion</em></h2>
       <p class="sec-sub" data-ar="سوشيال وموشن وأصول براند، محفوظة كحزم قابلة لإعادة الاستخدام.">Social sets, motion pieces and brand assets, kept as reusable packs.</p>
       <span class="sec-count" data-ar="٤ قطعة">4 pieces</span>
     </div>
-    <div class="pv-grid">
-<a class="pv-card" href="design/"><img src="assets/social-1.webp" alt="Arabic social post: gold anniversary layout on a dark background" width="900" height="583" loading="lazy"><span class="pv-cap"><b>Social set &middot; Anniversary</b><em>Design</em></span></a>
-<a class="pv-card" href="design/"><img src="assets/social-2.webp" alt="Arabic social post: gold coffee hospitality layout" width="900" height="583" loading="lazy"><span class="pv-cap"><b>Social set &middot; Hospitality</b><em>Design</em></span></a>
-<a class="pv-card" href="design/"><img src="assets/social-3.webp" alt="Arabic social post: gold offer layout with a circled price" width="900" height="583" loading="lazy"><span class="pv-cap"><b>Social set &middot; Offer</b><em>Design</em></span></a>
+    <div class="pv-grid" data-stagger data-cols="3">
+<a class="pv-card rv" href="design/"><img class="shot" src="assets/social-1.webp" alt="Arabic social post: gold anniversary layout on a dark background" width="900" height="583" loading="lazy"><span class="pv-cap"><b>Social set &middot; Anniversary</b><em>Design</em></span></a>
+<a class="pv-card rv" href="design/"><img class="shot" src="assets/social-2.webp" alt="Arabic social post: gold coffee hospitality layout" width="900" height="583" loading="lazy"><span class="pv-cap"><b>Social set &middot; Hospitality</b><em>Design</em></span></a>
+<a class="pv-card rv" href="design/"><img class="shot" src="assets/social-3.webp" alt="Arabic social post: gold offer layout with a circled price" width="900" height="583" loading="lazy"><span class="pv-cap"><b>Social set &middot; Offer</b><em>Design</em></span></a>
     </div>
-    <div class="pv-more"><a class="btn ghost" href="design/"><span data-ar="شوف التصميم">See design work</span> <span class="arw">&#8599;</span></a></div>
+    <div class="pv-more rv"><a class="btn ghost" href="design/"><span data-ar="شوف التصميم">See design work</span> <span class="arw">&#8599;</span></a></div>
   </div>
 </section>
 
 <section class="sect-preview" id="p-about">
+  <span id="about" class="alias" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head">
-      <h2 data-ar-html="عني">About</h2>
+    <div class="sec-head rv">
       <span class="sec-num" data-ar="٠٧ &middot; عني">07 &middot; About</span>
+      <h2 data-ar-html="عني">About</h2>
       <p class="sec-sub" data-ar="مين عمل ده، وإزاي الشغل بيتم، وإيه الحقيقي.">Who made this, how the work is done, and what is real.</p>
       <span class="sec-count" data-ar=""></span>
     </div>
-    <div class="pv-grid">
-<a class="pv-card pv-text" href="about/"><span class="pv-kicker">Where</span><b>Based in Shebin El-Kom, Egypt</b><span class="pv-meta">Available for work</span></a>
-<a class="pv-card pv-text" href="about/"><span class="pv-kicker">How</span><b>Identity, interface, front end, support</b><span class="pv-meta">One hand, end to end</span></a>
-<a class="pv-card pv-text" href="about/"><span class="pv-kicker">Stack</span><b>React &middot; Next &middot; Workers &middot; Supabase</b><span class="pv-meta">The stack behind the builds</span></a>
+    <div class="pv-grid" data-stagger data-cols="3">
+<a class="pv-card pv-text rv" href="about/"><span class="pv-kicker">Where</span><b>Based in Shebin El-Kom, Egypt</b><span class="pv-meta">Available for work</span></a>
+<a class="pv-card pv-text rv" href="about/"><span class="pv-kicker">How</span><b>Identity, interface, front end, support</b><span class="pv-meta">One hand, end to end</span></a>
+<a class="pv-card pv-text rv" href="about/"><span class="pv-kicker">Stack</span><b>React &middot; Next &middot; Workers &middot; Supabase</b><span class="pv-meta">The stack behind the builds</span></a>
     </div>
-    <div class="pv-more"><a class="btn ghost" href="about/"><span data-ar="اقرا عن الشغل">Read about the work</span> <span class="arw">&#8599;</span></a></div>
+    <div class="pv-more rv"><a class="btn ghost" href="about/"><span data-ar="اقرا عن الشغل">Read about the work</span> <span class="arw">&#8599;</span></a></div>
   </div>
 </section>
 
 <section class="sect-preview" id="p-cv">
+  <span id="cv" class="alias" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head">
-      <h2 data-ar-html="السيرة">CV</h2>
+    <div class="sec-head rv">
       <span class="sec-num" data-ar="٠٨ &middot; السيرة">08 &middot; CV</span>
+      <h2 data-ar-html="السيرة">CV</h2>
       <p class="sec-sub" data-ar="السيرة والشهادات، كل واحدة في صفحتها.">The CV and the certificates, each on its own page.</p>
       <span class="sec-count" data-ar=""></span>
     </div>
-    <div class="pv-grid">
-<a class="pv-card pv-text" href="/cv/"><span class="pv-kicker">CV</span><b>Curriculum vitae</b><span class="pv-meta">The full CV page</span></a>
-<a class="pv-card pv-text" href="/certs-x7k2/"><span class="pv-kicker">Proof</span><b>Certificates</b><span class="pv-meta">The certificates page</span></a>
+    <div class="pv-grid" data-stagger data-cols="2">
+<a class="pv-card pv-text rv" href="/cv/"><span class="pv-kicker">CV</span><b>Curriculum vitae</b><span class="pv-meta">The full CV page</span></a>
+<a class="pv-card pv-text rv" href="/certs-x7k2/"><span class="pv-kicker">Proof</span><b>Certificates</b><span class="pv-meta">The certificates page</span></a>
     </div>
-    <div class="pv-more"><a class="btn ghost" href="/cv/"><span data-ar="افتح السيرة">Open the CV</span> <span class="arw">&#8599;</span></a></div>
+    <div class="pv-more rv"><a class="btn ghost" href="/cv/"><span data-ar="افتح السيرة">Open the CV</span> <span class="arw">&#8599;</span></a></div>
   </div>
 </section>
 
 <section id="contact" class="contact">
   <div class="wrap">
-    <p class="eyebrow" data-ar="٠٧ · تواصل">07 &middot; Contact</p>
-    <h2 data-ar-html="نبني <em>حاجة</em>.">Let's build <em>something</em>.</h2>
-    <p data-ar="متاح للشغل الحر وللوظائف الكاملة. القاهرة، المنوفية، أو ريموت.">Available for freelance work and full-time roles. Cairo, Menoufia, or remote.</p>
-    <div class="contact-grid">
+    <p class="eyebrow rv" data-ar="٠٩ · تواصل">09 &middot; Contact</p>
+    <h2 class="rv" data-ar-html="نبني <em>حاجة</em>.">Let's build <em>something</em>.</h2>
+    <p class="rv" data-ar="متاح للشغل الحر وللوظائف الكاملة. القاهرة، المنوفية، أو ريموت.">Available for freelance work and full-time roles. Cairo, Menoufia, or remote.</p>
+    <div class="contact-grid rv" data-stagger>
       <div><span class="k">Email</span><a href="mailto:mohamed_sadek07@outlook.com">mohamed_sadek07@outlook.com</a></div>
       <div><span class="k" data-ar="تليفون">Phone</span><a href="tel:+201000025168">01000025168</a></div>
       <div><span class="k">GitHub</span><a href="https://github.com/nexora-01-eg" target="_blank" rel="noopener">github.com/nexora-01-eg</a></div>
@@ -248,15 +286,45 @@
 
 </main>
 
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <span>&copy; 2026 Mohamed Sadek</span>
-    <span><a href="/" data-ar="الموقع الأساسي">Main site</a> &middot; <a href="/cv/">CV</a> &middot; <a href="identities/" data-ar="الهويات">Identities</a> &middot; <a href="https://github.com/nexora-01-eg" target="_blank" rel="noopener">GitHub</a></span>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="mark" src="assets/ms-mark.png" alt="" width="44" height="44" loading="lazy">
+        <p data-ar="محمد صادق — ببني مواقع من أول الهوية لآخر النشر. شبين الكوم، مصر.">Mohamed Sadek &mdash; I build websites from the identity to the launch. Shebin El-Kom, Egypt.</p>
+      </div>
+      <div class="foot-col">
+        <h3 data-ar="الأقسام">Sections</h3>
+        <a href="identities/" data-ar="الهويات">Identities</a>
+        <a href="graphics/" data-ar="جرافيك">Graphics</a>
+        <a href="work/" data-ar="شغل">Work</a>
+        <a href="demos/" data-ar="ديمو">Demos</a>
+        <a href="systems/" data-ar="أنظمة">Systems</a>
+        <a href="design/" data-ar="تصميم">Design</a>
+        <a href="about/" data-ar="عني">About</a>
+      </div>
+      <div class="foot-col">
+        <h3 data-ar="مكان تاني">Elsewhere</h3>
+        <a href="https://github.com/nexora-01-eg" target="_blank" rel="noopener">GitHub</a>
+        <a href="/cv/" data-ar="السيرة">CV</a>
+        <a href="/certs-x7k2/" data-ar="الشهادات">Certificates</a>
+        <a href="/" data-ar="الموقع الأساسي">Main site</a>
+      </div>
+      <div class="foot-col">
+        <h3 data-ar="تواصل">Contact</h3>
+        <a href="mailto:mohamed_sadek07@outlook.com">Email</a>
+        <a href="tel:+201000025168" data-ar="تليفون">Phone</a>
+        <a href="#top" data-ar="فوق">Back to top</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Mohamed Sadek</span>
+      <span data-ar="مبني بالإيد · بلاك وكريمي وجولد">Built by hand &middot; black, cream and gold</span>
+    </div>
   </div>
 </footer>
 
 <script>
-document.documentElement.classList.add('js');
 (function(){
   var EN = new Map();
   var root = document.documentElement;
@@ -283,28 +351,6 @@ document.documentElement.classList.add('js');
   var saved = null;
   try{ saved = localStorage.getItem('ms-lang'); }catch(e){}
   if(saved === 'ar') setLang('ar');
-
-  var items = document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){ items.forEach(function(el){ el.classList.add('in'); }); }
-  else{
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, {rootMargin:'0px 0px -8% 0px', threshold:.06});
-    items.forEach(function(el){ io.observe(el); });
-    setTimeout(function(){ document.querySelectorAll('.reveal:not(.in)').forEach(function(el){ el.classList.add('in'); }); }, 1800);
-  }
-
-  var navLinks = [].slice.call(document.querySelectorAll('.nav nav a[href^="#"]'));
-  var targets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
-  if(targets.length && 'IntersectionObserver' in window){
-    var spy = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(!e.isIntersecting) return;
-        navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
-      });
-    }, {rootMargin:'-45% 0px -50% 0px'});
-    targets.forEach(function(t){ spy.observe(t); });
-  }
 })();
 </script>
 
@@ -320,6 +366,7 @@ document.documentElement.classList.add('js');
   if(!lb) return;
   var img = lb.querySelector('img'), cap = lb.querySelector('figcaption');
   var btns = [].slice.call(document.querySelectorAll('.gfx-open'));
+  if(!btns.length) return;
   var i = 0;
   function show(n){
     i = (n + btns.length) % btns.length;
@@ -353,6 +400,6 @@ document.documentElement.classList.add('js');
   });
 })();
 </script>
-
+<script src="assets/v3.js" defer></script>
 </body>
 </html>
