@@ -139,10 +139,9 @@ img[loading="lazy"]{background:linear-gradient(100deg,#0b0b11,#101017 50%,#0b0b1
 /* headline: masked line reveal */
 .home .display{font-size:clamp(3rem,11.4vw,6.5rem);line-height:.92}
 .home .display .ln{display:block;overflow:hidden;padding-bottom:.06em}
-.home .display .ln>span{display:block;transform:translateY(102%);transition:transform 1.05s var(--ease-out)}
-.is-ready .home .display .ln>span,
-.home .is-ready .display .ln>span{transform:none}
-.home .display .ln:nth-child(2)>span{transition-delay:.09s}
+.js .home .display .ln>span{display:block;animation:lineRise 1.05s var(--ease-out) both}
+.js .home .display .ln:nth-child(2)>span{animation-delay:.09s}
+@keyframes lineRise{from{transform:translateY(104%)}to{transform:none}}
 .home .display .it{background:linear-gradient(100deg,var(--gold-lt) 0%,var(--gold) 40%,#8f6f39 88%);-webkit-background-clip:text;background-clip:text}
 
 .home .eyebrow{margin-bottom:18px}

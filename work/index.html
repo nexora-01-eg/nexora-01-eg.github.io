@@ -23,7 +23,10 @@
 <link rel="preload" as="image" href="assets/portrait.webp" fetchpriority="high">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/v3.css">
-<script>document.documentElement.className+=' js';</script>
+<script>
+(function(){var r=document.documentElement;r.className+=' js';
+setTimeout(function(){if(!r.hasAttribute('data-v3'))r.classList.remove('js');},3200);})();
+</script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>

@@ -4,6 +4,7 @@
   'use strict';
   var root = document.documentElement;
   root.classList.add('js');
+  root.setAttribute('data-v3','1');
 
   var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
   var reduce = mq.matches;
