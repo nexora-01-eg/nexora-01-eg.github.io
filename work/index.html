@@ -412,5 +412,41 @@ setTimeout(function(){if(!r.hasAttribute('data-v3'))r.classList.remove('js');},3
 })();
 </script>
 <script src="assets/v3.js" defer></script>
+<script>
+(function(){
+  var root=document.documentElement;
+  function syncDrawerLanguage(){
+    var drawer=document.querySelector('.drawer');
+    var sourceLinks=document.querySelectorAll('.nav nav a');
+    var drawerLinks=drawer ? drawer.querySelectorAll(':scope > a') : [];
+    if(!drawer || !sourceLinks.length) return;
+    sourceLinks.forEach(function(source,i){
+      var target=drawerLinks[i];
+      if(!target) return;
+      var number=target.querySelector('b');
+      target.textContent='';
+      if(number) target.appendChild(number);
+      target.appendChild(document.createTextNode(source.textContent.trim()));
+    });
+    var isArabic=root.lang==='ar';
+    drawer.setAttribute('aria-label',isArabic?'القائمة':'Menu');
+    var burger=document.querySelector('.burger');
+    if(burger){
+      var open=burger.getAttribute('aria-expanded')==='true';
+      burger.setAttribute('aria-label',isArabic?(open?'إغلاق القائمة':'فتح القائمة'):(open?'Close menu':'Open menu'));
+    }
+    var footLabels=isArabic?['السيرة','البريد','جيت هاب']:['CV','EMAIL','GITHUB'];
+    drawer.querySelectorAll('.drawer-foot a').forEach(function(link,i){
+      if(footLabels[i]) link.textContent=footLabels[i];
+    });
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    syncDrawerLanguage();
+    new MutationObserver(syncDrawerLanguage).observe(root,{attributes:true,attributeFilter:['lang']});
+    var burger=document.querySelector('.burger');
+    if(burger) new MutationObserver(syncDrawerLanguage).observe(burger,{attributes:true,attributeFilter:['aria-expanded']});
+  });
+})();
+</script>
 </body>
 </html>
