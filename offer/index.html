@@ -111,6 +111,8 @@ h1 em{font-style:normal;color:var(--gold-2);position:relative;white-space:nowrap
 .hero-note{margin-top:18px;font-size:13px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
 .hero-note span{display:inline-flex;align-items:center;gap:7px}
 .hero-note svg{flex-shrink:0}
+.international-offer-link{display:inline-flex;align-items:center;gap:7px;margin-top:13px;padding-bottom:2px;border-bottom:1px solid var(--gold-dim);color:var(--gold-2);font-size:13px;line-height:1.4}
+.international-offer-link:hover{color:var(--cream);border-bottom-color:var(--gold-2)}
 
 /* price card */
 .price-card{
@@ -316,6 +318,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:34px 0 48px;margin-top
         </a>
         <a class="btn btn-ghost" href="#work">شوف شغل حقيقي</a>
       </div>
+      <a class="international-offer-link" href="#international-offer" dir="ltr">Outside Egypt? See the English offer <span aria-hidden="true">↓</span></a>
       <div class="hero-note">
         <span>١٩ موقع لشركات صغيرة</span>
         <span>عربي + إنجليزي</span>
@@ -468,7 +471,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:34px 0 48px;margin-top
       </div>
     </div>
     <div class="pack-note">الأسعار بالجنيه المصري للمشاريع جوه مصر · للخليج: ١٠٤$ / ٣٤٩$ / ٦٩٩$ · الدومين والاستضافة على العميل</div>
-    <div class="gulf reveal" style="margin-top:26px">
+    <div class="gulf reveal" id="international-offer" style="margin-top:26px;scroll-margin-top:86px">
       <p><b>Outside Egypt?</b> Same scope, same promise: a 5-page bilingual site in 48 hours for <b>$349</b> — you see the first version live before you pay anything. English, Arabic, or both.</p>
       <a class="btn btn-ghost" href="https://wa.me/201000025168" data-wa="Hi Mohamed — I'd like the 5-page website offer ($349)">WhatsApp me</a>
     </div>
