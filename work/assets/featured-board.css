@@ -1,0 +1,36 @@
+.home .featured-board{padding:clamp(18px,3vw,40px) 0 clamp(30px,4.8vw,58px)}
+.featured-board-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.55fr);gap:clamp(14px,2vw,24px);align-items:stretch}
+.featured-board-art{position:relative;display:block;min-height:420px;height:min(68vh,700px);overflow:hidden;border:1px solid var(--line);border-radius:24px;background:#151116;box-shadow:var(--shadow);isolation:isolate}
+.featured-board-art img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:50% 0;filter:saturate(.97);transition:transform .85s cubic-bezier(.22,1,.36,1),filter .5s}
+.featured-board-art:hover img{transform:scale(1.025);filter:saturate(1.04)}
+.featured-board-art:focus-visible{outline:2px solid var(--gold-lt);outline-offset:3px}
+.featured-board-art::after{content:"";position:absolute;inset:38% 0 0;z-index:0;pointer-events:none;background:linear-gradient(0deg,rgba(6,6,10,.88),rgba(6,6,10,.02))}
+.featured-board-stamp{position:absolute;top:16px;left:16px;z-index:1;padding:8px 11px;border:1px solid rgba(217,188,130,.42);border-radius:99px;background:rgba(6,6,10,.68);backdrop-filter:blur(12px);font-family:var(--mono);font-size:.56rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-lt)}
+.featured-board-caption{position:absolute;left:clamp(17px,2.1vw,28px);right:clamp(17px,2.1vw,28px);bottom:clamp(17px,2vw,26px);z-index:1;display:flex;align-items:end;justify-content:space-between;gap:14px;color:var(--cream)}
+.featured-board-name{font-family:var(--serif);font-size:clamp(2.6rem,6vw,5.5rem);line-height:.84;letter-spacing:.04em;text-transform:uppercase;text-shadow:0 4px 28px rgba(0,0,0,.45)}
+.featured-board-name em{display:block;margin-top:10px;font-family:var(--ar-display);font-size:clamp(1rem,2vw,1.35rem);font-style:normal;letter-spacing:0;color:var(--gold-lt)}
+.featured-board-open{flex:none;padding:10px 12px;border:1px solid rgba(217,188,130,.38);border-radius:99px;background:rgba(6,6,10,.54);backdrop-filter:blur(10px);font-family:var(--mono);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-lt);transition:background .25s,border-color .25s}
+.featured-board-art:hover .featured-board-open{background:rgba(217,188,130,.14);border-color:var(--gold)}
+.featured-board-copy{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:clamp(20px,2.4vw,34px);border:1px solid var(--line-soft);border-radius:24px;background:linear-gradient(155deg,rgba(217,188,130,.09),rgba(255,255,255,.018))}
+.featured-board-copy .eyebrow{margin-bottom:14px;font-size:.59rem;letter-spacing:.15em}
+.featured-board-headline{font-family:var(--serif);font-size:clamp(2rem,3.4vw,3rem);line-height:1.02;color:var(--ink-strong)}
+.featured-board-headline em{font-style:italic;color:var(--gold-lt)}
+.featured-board-text{max-width:38ch;margin-top:14px;color:var(--muted);font-size:.88rem;line-height:1.7}
+.featured-board-cta{margin-top:22px}
+.featured-board-note{margin-top:16px;font-family:var(--mono);font-size:.55rem;line-height:1.65;letter-spacing:.08em;color:var(--muted-2);text-transform:uppercase}
+@media(max-width:899px){
+  .home .featured-board{padding-top:14px}
+  .featured-board-grid{grid-template-columns:1fr;gap:0}
+  .featured-board-art{height:clamp(360px,58vh,560px);height:clamp(360px,58svh,560px);min-height:360px;border-radius:18px}
+  .featured-board-copy{padding:20px 4px 0;border:0;border-radius:0;background:transparent}
+  .featured-board-copy .eyebrow{font-size:.56rem;margin-bottom:10px}
+  .featured-board-headline{font-size:2.15rem}
+  .featured-board-text{font-size:.88rem}
+}
+@media(max-width:420px){
+  .featured-board-caption{left:14px;right:14px;bottom:14px;gap:8px}
+  .featured-board-name{font-size:2.55rem}
+  .featured-board-open{padding:8px 9px;font-size:.52rem;letter-spacing:.07em}
+  .featured-board-stamp{top:12px;left:12px;font-size:.52rem}
+}
+@media(prefers-reduced-motion:reduce){.featured-board-art img,.featured-board-open{transition:none}.featured-board-art:hover img{transform:none}}
