@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600&family=Space+Grotesk:wght@500;600&family=Archivo:wght@600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/identities/kharif-board.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/portrait.webp" fetchpriority="high">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/v3.css">
 <link rel="stylesheet" href="assets/featured-board.css">
@@ -60,34 +60,32 @@ setTimeout(function(){if(!r.hasAttribute('data-v3'))r.classList.remove('js');},3
 <main id="main">
 <span id="top"></span>
 
-<section class="featured-board" aria-labelledby="featured-board-kicker">
-  <div class="wrap featured-board-grid">
-    <a class="featured-board-art" href="identities/kharif/" aria-label="Open the KHARIF 15-panel demo identity board">
-      <img src="assets/identities/kharif-board.webp" alt="KHARIF demo identity board with a fashion campaign scene, logo, palette, website, mobile app, packaging, social posts, brand guide and photo mockups." width="2400" height="4336" fetchpriority="high" decoding="async">
-      <span class="featured-board-stamp" data-ar="بوورد هوية · ١٥ بانل · ديمو">Identity board · 15 panels · Demo</span>
-      <span class="featured-board-caption"><span class="featured-board-name">KHARIF<em>خريف</em></span><span class="featured-board-open" data-ar="افتح البوورد كاملة">Open full board ↗</span></span>
-    </a>
-    <div class="featured-board-copy">
-      <p class="eyebrow" id="featured-board-kicker" data-ar="أول نظرة · هوية مصوّرة">First look · Photo-led identity</p>
-      <p class="featured-board-headline" data-ar-html="هوية كاملة <em>من أولها لآخرها</em>">One brand, <em>the full system</em></p>
-      <p class="featured-board-text" data-ar="هوية تجريبية من ١٥ بانل، من مشهد العلامة والقصة لحد الموقع والتطبيق والباكدج والموك أبس.">A 15-panel sample, from the brand scene and story through the website, app, packaging and mockups.</p>
-      <a class="btn primary featured-board-cta" href="identities/kharif/" data-ar="افتح الهوية كاملة">Explore the full board <span class="arw">&#8599;</span></a>
-      <p class="featured-board-note" data-ar="ديمو — معمول علشان أوضح اللي أقدر أبنيه لأي براند">Demo — made to show what I can build for any brand</p>
-    </div>
-  </div>
-</section>
+
 
 <section class="hero">
   <div class="aurora" aria-hidden="true"><i></i><i></i></div>
   <div class="wrap hero-grid">
+    <aside class="hero-side">
+      <figure class="portrait" data-tilt>
+        <img src="assets/portrait.webp" alt="Mohamed Sadek" width="900" height="1125" fetchpriority="high" decoding="async">
+        <figcaption><span data-ar="صورة شخصية">Portrait</span><span>2026</span></figcaption>
+      </figure>
+    </aside>
     <div class="hero-copy">
-      <p class="eyebrow" data-ar="بورتفوليو ٢٠٢٦ · مختارات">Portfolio 2026 &middot; Selected work</p>
       <h1 class="display">
         <span class="ln"><span data-ar-html="محمد">Mohamed</span></span>
         <span class="ln"><span class="it" data-ar-html="صادق">Sadek</span></span>
       </h1>
+      <p class="positioning" data-ar="مواقع عربي أولًا للمشروعات الصغيرة، وباقة ٥ صفحات بالعربي والإنجليزي جاهزة خلال ٤٨ ساعة من استلام المحتوى والصور.">Arabic-first websites for small businesses, with a five-page bilingual package ready within 48 hours of receiving your content and images.</p>
+      <p class="eyebrow" data-ar="بورتفوليو ٢٠٢٦ · مختارات">Portfolio 2026 &middot; Selected work</p>
       <p class="role"><b data-ar="مطوّر ويب">Web developer</b><s>&middot;</s><span data-ar="مصمم">Designer</span><s>&middot;</s><span data-ar="عربي أولًا">Arabic-first front end</span></p>
       <p class="lede" data-ar="بصمّم وبابني مواقع من أولها لآخرها: الهوية، الواجهة، الفرونت إند، البيانات اللي وراها، والمتابعة بعد النشر. تحت: ٢٠ هوية بصرية و١٨٥ قطعة جرافيك و١٤١ صفحة شغالة.">I design and build websites end to end: the identity, the interface, the front end, the data behind it, and the support after launch. Below: <strong>twenty brand identities</strong>, <strong>185 graphics pieces</strong> and <strong>141 live pages</strong>.</p>
+      <dl class="spec">
+        <div><dt data-ar="المكان">Based</dt><dd data-ar="شبين الكوم، المنوفية، مصر">Shebin El-Kom, Menoufia, Egypt</dd></div>
+        <div><dt data-ar="الشغل">Focus</dt><dd data-ar="هوية · واجهات · بناء">Identity, interface, build</dd></div>
+        <div><dt data-ar="الأدوات">Stack</dt><dd>React &middot; Next &middot; Workers &middot; Supabase</dd></div>
+        <div><dt data-ar="الحالة">Status</dt><dd data-ar="متاح للشغل">Available for work</dd></div>
+      </dl>
       <ul class="chips"><li data-ar="هوية بصرية">Brand identity</li>
         <li data-ar="واجهات وتجربة">UI &amp; UX</li>
         <li data-ar="عربي أولًا">Arabic-first front end</li>
@@ -99,18 +97,6 @@ setTimeout(function(){if(!r.hasAttribute('data-v3'))r.classList.remove('js');},3
         <a class="btn ghost" href="/cv/" data-ar="السيرة الذاتية">CV</a>
       </div>
     </div>
-    <aside class="hero-side">
-      <figure class="portrait" data-tilt>
-        <img src="assets/portrait.webp" alt="Mohamed Sadek" width="900" height="1125" loading="lazy" fetchpriority="low" decoding="async">
-        <figcaption><span data-ar="شبين الكوم · مصر">Shebin El-Kom &middot; Egypt</span><span>2026</span></figcaption>
-      </figure>
-      <dl class="spec">
-        <div><dt data-ar="المكان">Based</dt><dd data-ar="شبين الكوم، المنوفية">Shebin El-Kom, Menoufia</dd></div>
-        <div><dt data-ar="الشغل">Focus</dt><dd data-ar="هوية · واجهات · بناء">Identity, interface, build</dd></div>
-        <div><dt data-ar="الأدوات">Stack</dt><dd>React &middot; Next &middot; Workers &middot; Supabase</dd></div>
-        <div><dt data-ar="الحالة">Status</dt><dd data-ar="متاح للشغل">Available for work</dd></div>
-      </dl>
-    </aside>
   </div>
   <div class="wrap">
     <div class="stats" data-stagger>
@@ -124,6 +110,23 @@ setTimeout(function(){if(!r.hasAttribute('data-v3'))r.classList.remove('js');},3
     <div class="ticker-track">
       <span>Brand identity</span><span>UI &amp; UX</span><span>Arabic-first RTL</span><span>Front end</span><span>Motion</span><span>Design systems</span><span>AI automation</span><span>Client sites</span>
       <span>Brand identity</span><span>UI &amp; UX</span><span>Arabic-first RTL</span><span>Front end</span><span>Motion</span><span>Design systems</span><span>AI automation</span><span>Client sites</span>
+    </div>
+  </div>
+</section>
+
+<section class="featured-board" aria-labelledby="featured-board-kicker">
+  <div class="wrap featured-board-grid">
+    <a class="featured-board-art" href="identities/kharif/" aria-label="Open the KHARIF 15-panel demo identity board">
+      <img src="assets/identities/kharif-board.webp" alt="KHARIF demo identity board with a fashion campaign scene, logo, palette, website, mobile app, packaging, social posts, brand guide and photo mockups." width="2400" height="4336" loading="lazy" fetchpriority="low" decoding="async">
+      <span class="featured-board-stamp" data-ar="بوورد هوية · ١٥ بانل · ديمو">Identity board · 15 panels · Demo</span>
+      <span class="featured-board-caption"><span class="featured-board-name">KHARIF<em>خريف</em></span><span class="featured-board-open" data-ar="افتح البوورد كاملة">Open full board ↗</span></span>
+    </a>
+    <div class="featured-board-copy">
+      <p class="eyebrow" id="featured-board-kicker" data-ar="أول نظرة · هوية مصوّرة">First look · Photo-led identity</p>
+      <p class="featured-board-headline" data-ar-html="هوية كاملة <em>من أولها لآخرها</em>">One brand, <em>the full system</em></p>
+      <p class="featured-board-text" data-ar="هوية تجريبية من ١٥ بانل، من مشهد العلامة والقصة لحد الموقع والتطبيق والباكدج والموك أبس.">A 15-panel sample, from the brand scene and story through the website, app, packaging and mockups.</p>
+      <a class="btn primary featured-board-cta" href="identities/kharif/" data-ar="افتح الهوية كاملة">Explore the full board <span class="arw">&#8599;</span></a>
+      <p class="featured-board-note" data-ar="ديمو — معمول علشان أوضح اللي أقدر أبنيه لأي براند">Demo — made to show what I can build for any brand</p>
     </div>
   </div>
 </section>

@@ -133,7 +133,7 @@ img[loading="lazy"]{background:linear-gradient(100deg,#0b0b11,#101017 50%,#0b0b1
   grid-template-columns:minmax(0,1fr);
 }
 @media(min-width:880px){
-  .home .hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center}
+  .home .hero-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:start}
 }
 
 /* headline: masked line reveal */
@@ -145,6 +145,10 @@ img[loading="lazy"]{background:linear-gradient(100deg,#0b0b11,#101017 50%,#0b0b1
 .home .display .it{background:linear-gradient(100deg,var(--gold-lt) 0%,var(--gold) 40%,#8f6f39 88%);-webkit-background-clip:text;background-clip:text}
 
 .home .eyebrow{margin-bottom:18px}
+.home .positioning{
+  max-width:46ch;margin:14px 0 0;font-family:var(--serif);font-size:clamp(1.12rem,2vw,1.4rem);
+  line-height:1.35;color:var(--gold-lt)
+}
 .home .role{
   margin-top:16px;font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;
   text-transform:uppercase;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;
@@ -162,7 +166,7 @@ img[loading="lazy"]{background:linear-gradient(100deg,#0b0b11,#101017 50%,#0b0b1
 .home .cta{margin-top:26px;gap:9px}
 
 /* hero aside */
-.home .hero-side{display:grid;gap:14px;align-content:end}
+.home .hero-side{display:grid;gap:14px;align-content:start;align-self:start}
 .home .portrait{
   border-radius:22px;position:relative;isolation:isolate;
   box-shadow:0 40px 90px -56px rgba(0,0,0,1),0 0 0 1px var(--line);
@@ -174,7 +178,7 @@ img[loading="lazy"]{background:linear-gradient(100deg,#0b0b11,#101017 50%,#0b0b1
   -webkit-mask-image:linear-gradient(160deg,#000 0%,transparent 58%);mask-image:linear-gradient(160deg,#000 0%,transparent 58%);
   pointer-events:none;
 }
-.home .portrait img{transition:transform 1.2s var(--ease-out),filter .8s;max-height:min(54vh,520px);object-fit:cover}
+.home .portrait img{transition:transform 1.2s var(--ease-out),filter .8s;max-height:min(70vh,680px);object-fit:cover}
 .home .portrait:hover img{transform:scale(1.025)}
 .home .portrait:hover{box-shadow:0 46px 100px -56px rgba(0,0,0,1),0 0 0 1px var(--line-strong)}
 
