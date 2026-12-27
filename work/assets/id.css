@@ -207,4 +207,11 @@ html[lang="ar"] .sheet{font-family:var(--ar);line-height:1.8}
 html[lang="ar"] .sheet h1,html[lang="ar"] .sheet h2{font-family:var(--ar-display);line-height:1.3}
 html[dir="rtl"] .block-head .hint{margin-left:0;margin-right:auto}
 
+
+/* full-sheet link (the 2000px sheet scaled to the reading column) */
+.sheet-link{display:block;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.10);
+  box-shadow:0 50px 100px -60px #000;background:var(--b2)}
+.sheet-link img{display:block;width:100%;height:auto}
+.sheet-link:hover{border-color:color-mix(in srgb,var(--b3) 45%,transparent)}
+
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms !important}}
