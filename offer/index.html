@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>موقعك في ٤٨ ساعة — محمد صادق · Nexora</title>
+<meta name="description" content="موقع ٥ صفحات عربي وإنجليزي، مظبوط على الموبايل، بزرار واتساب، جاهز في ٤٨ ساعة. ٤٩٠٠ جنيه بدل ٧٠٠٠ — وتدفع بعد ما تشوف النسخة الأولى شغالة.">
+<meta property="og:title" content="موقعك في ٤٨ ساعة — محمد صادق · Nexora">
+<meta property="og:description" content="٥ صفحات، عربي وإنجليزي، مظبوط على الموبايل. تشوف النسخة الأولى شغالة قبل ما تدفع.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nexora-01-eg.github.io/offer/">
+<meta property="og:image" content="https://nexora-01-eg.github.io/work/assets/dewan-hero.webp">
+<meta name="theme-color" content="#07070A">
+<link rel="icon" type="image/png" href="https://nexora-01-eg.github.io/work/assets/ms-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#07070A;
+  --ink-2:#0C0C11;
+  --gold:#C9A227;
+  --gold-2:#E6CE8F;
+  --gold-dim:rgba(201,162,39,.28);
+  --cream:#F2E8D5;
+  --muted:#A9A29A;
+  --line:rgba(201,162,39,.18);
+  --glass:rgba(255,255,255,.035);
+  --glass-2:rgba(255,255,255,.055);
+  --ok:#7FB98A;
+  --r:18px;
+  --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);
+  color:var(--cream);
+  font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-weight:300;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(900px 520px at 78% -8%, rgba(201,162,39,.16), transparent 62%),
+    radial-gradient(700px 480px at 6% 12%, rgba(201,162,39,.07), transparent 60%),
+    radial-gradient(1100px 700px at 50% 108%, rgba(201,162,39,.06), transparent 65%);
+}
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px;position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:600;line-height:1.25;letter-spacing:-.01em}
+.lat{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+.gold{color:var(--gold-2)}
+.muted{color:var(--muted)}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(7,7,10,.72);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:18px;height:68px}
+.brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.brand img{width:34px;height:34px;border-radius:8px}
+.brand b{font-weight:600;font-size:15px;letter-spacing:.2px;color:var(--cream)}
+.brand .txt{display:block;line-height:1.25}
+.brand .txt small{font-size:11.5px;color:var(--muted);display:block;font-weight:300}
+.nav nav{display:flex;gap:22px;margin-inline-start:auto;font-size:14px;color:#CFC7BA}
+.nav nav a{padding:4px 0;border-bottom:1px solid transparent;transition:.2s}
+.nav nav a:hover{color:var(--gold-2);border-bottom-color:var(--gold-dim)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:12px 20px;border-radius:999px;font-weight:500;font-size:14.5px;
+  border:1px solid var(--gold-dim);transition:.22s;white-space:nowrap;
+}
+.btn-gold{
+  background:linear-gradient(180deg,#E9D49A,#C9A227);
+  color:#171204;border-color:transparent;
+  box-shadow:0 10px 30px -14px rgba(201,162,39,.85);
+}
+.btn-gold:hover{transform:translateY(-1px);box-shadow:0 16px 36px -14px rgba(201,162,39,.95)}
+.btn-ghost{color:var(--cream);background:var(--glass)}
+.btn-ghost:hover{background:var(--glass-2);border-color:var(--gold)}
+.nav .btn{padding:10px 17px;font-size:13.5px}
+@media(max-width:900px){.nav nav{display:none}}
+
+/* ---------- hero ---------- */
+.hero{padding:74px 0 30px}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:start}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding:44px 0 20px}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;font-size:12.5px;letter-spacing:.6px;
+  color:var(--gold-2);border:1px solid var(--gold-dim);background:rgba(201,162,39,.06);
+  padding:7px 14px;border-radius:999px;margin-bottom:26px;
+}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--gold-2);display:block}
+h1{font-size:clamp(34px,5.4vw,60px);font-weight:600;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--gold-2);position:relative;white-space:nowrap}
+.lead{font-size:clamp(16px,1.9vw,18.5px);color:#DCD4C7;margin-top:22px;max-width:34em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-note{margin-top:18px;font-size:13px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
+.hero-note span{display:inline-flex;align-items:center;gap:7px}
+.hero-note svg{flex-shrink:0}
+
+/* price card */
+.price-card{
+  background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.02));
+  border:1px solid var(--line);border-radius:24px;padding:28px 26px 24px;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:0 30px 70px -40px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.05);
+  position:relative;overflow:hidden;
+}
+.price-card::before{
+  content:"";position:absolute;inset-inline-end:-40px;top:-40px;width:180px;height:180px;
+  background:radial-gradient(circle,rgba(201,162,39,.22),transparent 68%);
+}
+.pc-label{font-size:12px;letter-spacing:1.4px;color:var(--gold-2);margin-bottom:14px}
+.pc-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pc-price b{font-size:clamp(38px,6vw,52px);font-weight:600;letter-spacing:-.02em;line-height:1}
+.pc-price .cur{font-size:20px;color:#D8CFC0}
+.pc-price s{color:#8B847B;font-size:17px;font-weight:300}
+.pc-sub{font-size:13.5px;color:var(--muted);margin-top:10px}
+.pc-list{list-style:none;margin:22px 0 0;display:grid;gap:11px;font-size:14.5px}
+.pc-list li{display:flex;gap:10px;align-items:flex-start;color:#E4DCCC}
+.pc-list svg{flex-shrink:0;margin-top:5px}
+.pc-foot{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07);font-size:13px;color:var(--muted)}
+.pc-foot b{color:var(--gold-2);font-weight:500}
+
+/* ---------- generic section ---------- */
+section{padding:74px 0}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:34px;flex-wrap:wrap}
+.sec-num{font-family:"Instrument Serif",Georgia,serif;font-size:14px;letter-spacing:2px;color:var(--gold)}
+.sec-label{font-size:12px;letter-spacing:2px;color:var(--muted)}
+h2{font-size:clamp(25px,3.4vw,38px);font-weight:600;letter-spacing:-.015em;width:100%;margin-top:2px}
+h2 em{font-style:normal;color:var(--gold-2)}
+.sec-lead{color:#CFC7BA;font-size:16.5px;max-width:44em;margin-top:-14px;margin-bottom:32px}
+
+/* problem cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+.card{
+  background:var(--glass);border:1px solid rgba(255,255,255,.07);border-radius:var(--r);
+  padding:24px 22px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  transition:.25s;
+}
+.card:hover{border-color:var(--gold-dim);background:var(--glass-2);transform:translateY(-2px)}
+.card h3{font-size:17px;margin-bottom:9px;font-weight:500}
+.card p{font-size:14.5px;color:#BDB5A8}
+.card .ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:rgba(201,162,39,.1);border:1px solid var(--gold-dim);margin-bottom:16px}
+
+/* scope */
+.scope{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}
+@media(max-width:900px){.scope{grid-template-columns:1fr}}
+.panel{background:var(--glass);border:1px solid rgba(255,255,255,.07);border-radius:22px;padding:28px 26px}
+.panel.gold-panel{border-color:var(--gold-dim);background:linear-gradient(170deg,rgba(201,162,39,.075),rgba(255,255,255,.02))}
+.panel h3{font-size:16px;letter-spacing:.3px;margin-bottom:18px;display:flex;align-items:center;gap:9px}
+.chk{list-style:none;display:grid;gap:12px;font-size:14.8px}
+.chk li{display:flex;gap:11px;align-items:flex-start;color:#E6DECD}
+.chk li span{flex:1}
+.chk svg{flex-shrink:0;margin-top:4px}
+.chk.no li{color:#9C948A}
+.chk.no svg{opacity:.65}
+.hint{margin-top:18px;font-size:12.8px;color:var(--muted);border-top:1px solid rgba(255,255,255,.06);padding-top:14px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:var(--glass);border:1px solid rgba(255,255,255,.07);border-radius:var(--r);padding:22px 20px;position:relative}
+.step .n{font-family:"Instrument Serif",Georgia,serif;font-size:30px;color:var(--gold);line-height:1;margin-bottom:14px}
+.step h3{font-size:15.5px;font-weight:500;margin-bottom:7px}
+.step p{font-size:13.8px;color:#B6AEA1}
+
+/* packages */
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+@media(max-width:900px){.packs{grid-template-columns:1fr}}
+.pack{
+  background:var(--glass);border:1px solid rgba(255,255,255,.08);border-radius:22px;
+  padding:28px 24px;display:flex;flex-direction:column;gap:16px;position:relative;
+}
+.pack.featured{
+  border-color:var(--gold);background:linear-gradient(175deg,rgba(201,162,39,.12),rgba(255,255,255,.025));
+  box-shadow:0 26px 60px -34px rgba(201,162,39,.55);
+}
+.pack .tag{
+  position:absolute;top:-11px;inset-inline-start:24px;font-size:11px;letter-spacing:.8px;
+  background:linear-gradient(180deg,#E9D49A,#C9A227);color:#171204;padding:4px 12px;border-radius:999px;font-weight:600;
+}
+.pack h3{font-size:16.5px;font-weight:500}
+.pack .amt{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.pack .amt b{font-size:32px;font-weight:600;line-height:1}
+.pack .amt s{color:#8B847B;font-size:14px}
+.pack .amt i{font-style:normal;font-size:12.5px;color:var(--muted)}
+.pack ul{list-style:none;display:grid;gap:9px;font-size:14px;color:#CEC6B8;flex:1}
+.pack ul li{display:flex;gap:9px}
+.pack ul li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);margin-top:9px;flex-shrink:0}
+.pack .btn{width:100%}
+.pack-note{margin-top:18px;font-size:13px;color:var(--muted);text-align:center}
+
+/* work */
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:800px){.work-grid{grid-template-columns:1fr}}
+.work-card{
+  border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;
+  background:var(--glass);display:block;transition:.28s;position:relative;
+}
+.work-card:hover{transform:translateY(-3px);border-color:var(--gold-dim)}
+.work-card .shot{aspect-ratio:16/10;overflow:hidden;background:#111}
+.work-card img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:.5s}
+.work-card:hover img{transform:scale(1.03)}
+.work-card .meta{padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.work-card .meta b{font-weight:500;font-size:15.5px}
+.work-card .meta small{display:block;color:var(--muted);font-size:12.5px;font-weight:300;margin-top:2px}
+.work-card .go{font-size:12.5px;color:var(--gold-2);white-space:nowrap}
+.work-more{display:flex;justify-content:center;margin-top:24px}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:860px}
+details{background:var(--glass);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:0 20px}
+details[open]{border-color:var(--gold-dim);background:var(--glass-2)}
+summary{cursor:pointer;padding:17px 0;font-size:15.5px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold-2);font-size:20px;font-weight:300;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;color:#BDB5A8;font-size:14.5px;max-width:62ch}
+
+/* cta */
+.cta{
+  border:1px solid var(--gold-dim);border-radius:28px;padding:44px 40px;
+  background:
+    radial-gradient(600px 300px at 85% 0%,rgba(201,162,39,.18),transparent 65%),
+    linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.015));
+  display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;
+}
+@media(max-width:860px){.cta{grid-template-columns:1fr;padding:32px 24px}}
+.cta h2{margin:0 0 14px;font-size:clamp(24px,3.2vw,34px)}
+.cta p{color:#CFC7BA;font-size:15.5px;max-width:36em}
+.send{list-style:none;display:grid;gap:10px;margin-top:20px;font-size:14.5px;color:#E0D8C8}
+.send li{display:flex;gap:10px}
+.send b{color:var(--gold-2);font-weight:500}
+.cta-side{background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.07);border-radius:20px;padding:24px}
+.cta-side .btn{width:100%;margin-bottom:10px}
+.cta-side .line{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06);color:#CFC7BA}
+.cta-side .line:last-child{border-bottom:0}
+.cta-side .line b{color:var(--cream);font-weight:500;direction:ltr;unicode-bidi:embed}
+
+/* gulf strip */
+.gulf{border:1px dashed rgba(201,162,39,.3);border-radius:18px;padding:22px 24px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:rgba(201,162,39,.04)}
+.gulf p{font-size:14.5px;color:#D3CBBB;direction:ltr;text-align:left;line-height:1.6}
+.gulf p b{color:var(--gold-2);font-weight:600}
+
+/* footer */
+footer{border-top:1px solid rgba(255,255,255,.07);padding:34px 0 48px;margin-top:40px}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--muted)}
+.foot a:hover{color:var(--gold-2)}
+.foot .sig b{color:var(--cream);font-weight:500}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="https://nexora-01-eg.github.io/work/">
+      <img src="https://nexora-01-eg.github.io/work/assets/ms-mark.png" alt="محمد صادق" width="34" height="34">
+      <span class="txt"><b>محمد صادق</b><small>Nexora · مواقع وصفحات</small></span>
+    </a>
+    <nav>
+      <a href="#why">ليه</a>
+      <a href="#scope">اللي بتاخده</a>
+      <a href="#how">إزاي بنشتغل</a>
+      <a href="#packs">الأسعار</a>
+      <a href="#work">شغل حقيقي</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="btn btn-gold" href="https://wa.me/201000025168" data-wa="عايز موقع ٥ صفحات في ٤٨ ساعة">احجز على واتساب</a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><i></i> عرض واحد · تسليم ٤٨ ساعة · مفيش دفع قبل ما تشوفه</div>
+      <h1>موقعك على النت<br>في <em>٤٨ ساعة</em>.</h1>
+      <p class="lead">
+        ٥ صفحات، عربي وإنجليزي، مظبوط على الموبايل، فيه زرار واتساب واتصال وفورم، وجاهز يظهر في جوجل.
+        أبني النسخة الأولى وأبعتهالك تشوفها شغالة على موبايلك — تدفع بس لو عجبتك.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="https://wa.me/201000025168" data-wa="عايز موقع ٥ صفحات في ٤٨ ساعة — ابعتلي التفاصيل">
+          احجز الـ٤٨ ساعة على واتساب
+        </a>
+        <a class="btn btn-ghost" href="#work">شوف شغل حقيقي</a>
+      </div>
+      <div class="hero-note">
+        <span>١٩ موقع لشركات صغيرة</span>
+        <span>عربي + إنجليزي</span>
+        <span>رد في نفس اليوم</span>
+      </div>
+    </div>
+
+    <aside class="price-card">
+      <div class="pc-label">الموقع الكامل · ٥ صفحات</div>
+      <div class="pc-price">
+        <b class="lat">4,900</b><span class="cur">جنيه</span><s>7,000</s>
+      </div>
+      <div class="pc-sub">خصم ٣٠٪ · للخليج ٣٤٩ دولار</div>
+      <ul class="pc-list">
+        <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>٥ صفحات + نسخة إنجليزية</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>زرار واتساب واتصال في كل صفحة</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>سرعة وأساسيات جوجل</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>٣ تعديلات مجانية بعد التسليم</span></li>
+      </ul>
+      <div class="pc-foot">تسليم <b>٤٨ ساعة</b> من استلام المحتوى والصور · الدفع <b>بعد المعاينة</b></div>
+    </aside>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num lat">01</span><span class="sec-label">المشكلة</span>
+      <h2>موقعك الحالي بيضيّع عليك زباين <em>وإنت مش واخد بالك</em></h2>
+    </div>
+    <div class="grid3">
+      <div class="card reveal">
+        <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#E6CE8F" stroke-width="1.6"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
+        <h3>بطيء على الموبايل</h3>
+        <p>أغلب الناس بتفتح من التليفون. لو الصفحة خدت أكتر من ٣ ثواني، بيسيبوك ويكمّلوا عند غيرك.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#E6CE8F" stroke-width="1.6"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></div>
+        <h3>مش ظاهر في جوجل</h3>
+        <p>عنوان ووصف مش مظبوطين، مفيش خرايط موقع، فبتختفي من نتايج البحث — واللي بيدوّر على خدمتك مش بيلاقيك.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#E6CE8F" stroke-width="1.6"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-3.9-.8L3 21l1.9-4.5A8.3 8.3 0 0 1 3.5 11 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg></div>
+        <h3>مفيش طريق سهل للتواصل</h3>
+        <p>الزائر بيدوّر على رقم أو زرار واتساب وملوش. مش هيبعت إيميل عشان يسأل عن السعر — بيقفل وخلاص.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCOPE -->
+<section id="scope">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num lat">02</span><span class="sec-label">العرض</span>
+      <h2>اللي بتاخده بالظبط — <em>مكتوب ومحدد</em></h2>
+    </div>
+    <p class="sec-lead reveal">مفيش «على حسب» ومفيش مفاجآت في النص. دي القايمة الكاملة، ودي اللي مش داخلة.</p>
+    <div class="scope">
+      <div class="panel gold-panel reveal">
+        <h3><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> داخل في السعر</h3>
+        <ul class="chk">
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>٥ صفحات: الرئيسية · عن النشاط · الخدمات · أعمالنا · تواصل</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>نسخة عربية ونسخة إنجليزية (RTL مظبوط، مش ترجمة ملزوقة)</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>تصميم مظبوط على الموبايل والتابلت واللابتوب</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>زرار واتساب واتصال ثابت في كل صفحة</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>فورم تواصل بيوصل على إيميلك</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>النصوص العربية والإنجليزية — أنا بكتبها</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>سرعة تحميل وضغط الصور</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>أساسيات جوجل: عنوان، وصف، خريطة موقع، وربط بـSearch Console</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ربط الدومين والاستضافة اللي عندك</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>٣ تعديلات مجانية بعد التسليم</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.2 3L13 4.5" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>تسليم ٤٨ ساعة من لحظة استلام المحتوى والصور</span></li>
+        </ul>
+      </div>
+      <div class="panel reveal">
+        <h3><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#9C948A" stroke-width="1.6" stroke-linecap="round"/></svg> مش داخل في السعر</h3>
+        <ul class="chk no">
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#9C948A" stroke-width="1.6" stroke-linecap="round"/></svg><span>الدومين والاستضافة — على العميل، وأنا بختار معاك وبربطهم</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#9C948A" stroke-width="1.6" stroke-linecap="round"/></svg><span>لوجو أو هوية بصرية من الصفر — باقة منفصلة</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#9C948A" stroke-width="1.6" stroke-linecap="round"/></svg><span>إدارة إعلانات أو صفحات سوشيال ميديا</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#9C948A" stroke-width="1.6" stroke-linecap="round"/></svg><span>تصوير فوتوغرافي للمنتجات</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#9C948A" stroke-width="1.6" stroke-linecap="round"/></svg><span>تعديلات زيادة عن ٣ — بحسب الطلب</span></li>
+        </ul>
+        <div class="hint">عايز لوجو أو هوية كمان؟ عندي شغل هويات كامل في البورتفوليو، وبنعمله كباقة لوحدها.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num lat">03</span><span class="sec-label">الطريقة</span>
+      <h2>من رسالة واتساب <em>لما الموقع يبقى شغال</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="n lat">01</div><h3>٥ دقايق على واتساب</h3><p>تقولي نشاطك، اللينك لو عندك، وإيه اللي مضايقك في اللي موجود.</p></div>
+      <div class="step reveal"><div class="n lat">02</div><h3>النسخة الأولى في ٤٨ ساعة</h3><p>أبنيها وأرفعها على لينك تجريبي، تفتحها من موبايلك وتشوفها شغالة.</p></div>
+      <div class="step reveal"><div class="n lat">03</div><h3>تعديلاتك</h3><p>تقولي اللي عايز تغيّره — كلام، صور، ترتيب. ٣ تعديلات مجانية.</p></div>
+      <div class="step reveal"><div class="n lat">04</div><h3>تدفع بعد ما تعجبك</h3><p>لو عجبتك، ننقلها على دومينك وتدفع. لو مش عاجبتك، مفيش حاجة عليك.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKS -->
+<section id="packs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num lat">04</span><span class="sec-label">الأسعار</span>
+      <h2>٣ باقات، <em>وكل واحدة سعرها ثابت</em></h2>
+    </div>
+    <div class="packs">
+      <div class="pack reveal">
+        <h3>صفحة هبوط</h3>
+        <div class="amt"><b class="lat">1,050</b><span class="cur">جنيه</span><s>1,500</s><i>تسليم ٢٤ ساعة</i></div>
+        <ul>
+          <li>صفحة واحدة لخدمة واحدة</li>
+          <li>زرار واتساب واتصال</li>
+          <li>مظبوطة على الموبايل</li>
+          <li>عنوان ووصف لجوجل</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://wa.me/201000025168" data-wa="عايز صفحة هبوط">اطلب الصفحة</a>
+      </div>
+      <div class="pack featured reveal">
+        <span class="tag">الأكثر طلبًا</span>
+        <h3>موقع ٥ صفحات</h3>
+        <div class="amt"><b class="lat">4,900</b><span class="cur">جنيه</span><s>7,000</s><i>تسليم ٤٨ ساعة</i></div>
+        <ul>
+          <li>٥ صفحات كاملة + نسخة إنجليزية</li>
+          <li>فورم تواصل وزرار واتساب</li>
+          <li>أساسيات جوجل + خريطة موقع</li>
+          <li>٣ تعديلات مجانية</li>
+          <li>الدفع بعد المعاينة</li>
+        </ul>
+        <a class="btn btn-gold" href="https://wa.me/201000025168" data-wa="عايز موقع ٥ صفحات في ٤٨ ساعة">احجز الموقع</a>
+      </div>
+      <div class="pack reveal">
+        <h3>متجر إلكتروني</h3>
+        <div class="amt"><b class="lat">10,500</b><span class="cur">جنيه</span><s>15,000</s><i>تسليم أسبوع</i></div>
+        <ul>
+          <li>صفحات منتجات وسلة</li>
+          <li>طلب على واتساب أو دفع عند الاستلام</li>
+          <li>لوحة إدارة تضيف منها منتجاتك</li>
+          <li>تدريب نص ساعة على الاستخدام</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://wa.me/201000025168" data-wa="عايز متجر إلكتروني">اطلب المتجر</a>
+      </div>
+    </div>
+    <div class="pack-note">الأسعار بالجنيه المصري للمشاريع جوه مصر · للخليج: ١٠٤$ / ٣٤٩$ / ٦٩٩$ · الدومين والاستضافة على العميل</div>
+    <div class="gulf reveal" style="margin-top:26px">
+      <p><b>Outside Egypt?</b> Same scope, same promise: a 5-page bilingual site in 48 hours for <b>$349</b> — you see the first version live before you pay anything. English, Arabic, or both.</p>
+      <a class="btn btn-ghost" href="https://wa.me/201000025168" data-wa="Hi Mohamed — I'd like the 5-page website offer ($349)">WhatsApp me</a>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num lat">05</span><span class="sec-label">شغل حقيقي</span>
+      <h2>مواقع شغالة، <em>مش صور في معرض</em></h2>
+    </div>
+    <p class="sec-lead reveal">كل لينك تحت بيفتح موقع حقيقي لشركة صغيرة. نفس اللي هيحصلك.</p>
+    <div class="work-grid">
+      <a class="work-card reveal" href="https://rollzwich.com/" target="_blank" rel="noopener">
+        <div class="shot"><img src="https://nexora-01-eg.github.io/work/assets/rollz-hero.webp" alt="موقع Rollz" loading="lazy" width="800" height="500"></div>
+        <div class="meta"><span><b>Rollz</b><small>مطعم بطاطس وساندويتشات · منيو وطلب على واتساب</small></span><span class="go">rollzwich.com ↗</span></div>
+      </a>
+      <a class="work-card reveal" href="https://nexora-01-eg.github.io/dw-view-kx83fq27/" target="_blank" rel="noopener">
+        <div class="shot"><img src="https://nexora-01-eg.github.io/work/assets/dewan-hero.webp" alt="موقع الديوان للقهوة" loading="lazy" width="800" height="500"></div>
+        <div class="meta"><span><b>الديوان كوفي</b><small>محمصة قهوة · كتالوج وسلة وطلب على واتساب</small></span><span class="go">زيارة ↗</span></div>
+      </a>
+      <a class="work-card reveal" href="https://she.shoes/" target="_blank" rel="noopener">
+        <div class="shot"><img src="https://nexora-01-eg.github.io/work/assets/she-hero.webp" alt="متجر SHE" loading="lazy" width="800" height="500"></div>
+        <div class="meta"><span><b>SHE</b><small>متجر أحذية وشنط · دفع عند الاستلام وتتبّع طلبات</small></span><span class="go">she.shoes ↗</span></div>
+      </a>
+      <a class="work-card reveal" href="https://nexora-01-eg.github.io/work/work/" target="_blank" rel="noopener">
+        <div class="shot"><img src="https://nexora-01-eg.github.io/work/assets/client-elsamah.webp" alt="موقع الصامح للأثاث المكتبي" loading="lazy" width="800" height="500"></div>
+        <div class="meta"><span><b>الصامح للأثاث المكتبي</b><small>١٩ موقع لشركات صغيرة — كلهم من نفس القالب بجودة كاملة</small></span><span class="go">شوف الـ١٩ ↗</span></div>
+      </a>
+    </div>
+    <div class="work-more reveal"><a class="btn btn-ghost" href="https://nexora-01-eg.github.io/work/" target="_blank" rel="noopener">البورتفوليو كامل</a></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num lat">06</span><span class="sec-label">أسئلة</span>
+      <h2>الحاجات اللي بتتسأل <em>قبل ما نبدأ</em></h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>الدومين والاستضافة على مين؟</summary><p>عليك — عشان يبقوا ملكك إنت مش ملكي. أختار معاك الأنسب (التكلفة عادة ١٠٠٠–٢٠٠٠ جنيه في السنة)، وأنا بربط كل حاجة وأظبطها.</p></details>
+      <details class="reveal"><summary>لو النسخة الأولى مش عاجبتني؟</summary><p>مفيش حاجة عليك. مش هتدفع مليم، والشغل بتاعي يفضل عندي. عشان كده بقول «تدفع بعد ما تشوفه» بجد، مش كلام تسويق.</p></details>
+      <details class="reveal"><summary>٤٨ ساعة من إمتى بالظبط؟</summary><p>من لحظة ما أستلم المحتوى كامل: اسم النشاط، الخدمات، الأسعار، الصور. أول ما توافق، ببعتلك قايمة قصيرة بالمطلوب، والعداد يبدأ من ساعتها.</p></details>
+      <details class="reveal"><summary>محتاج أجهّز الصور والكلام؟</summary><p>الكلام العربي والإنجليزي أنا بكتبه. الصور: لو عندك صور حقيقية للنشاط ده أحسن حاجة؛ لو مش عندك، بختار صور مناسبة وبتشوفها في النسخة الأولى.</p></details>
+      <details class="reveal"><summary>بتشتغل إزاي — كله AI؟</summary><p>ببني بمساعدة AI في التنفيذ، وكل حاجة بتتفتح وتتجرّب قبل التسليم: الموبايل، السرعة، الفورم، الزراير. اللي بتشوفه لينك شغال، مش صورة تصميم.</p></details>
+      <details class="reveal"><summary>الدفع إزاي؟</summary><p>فودافون كاش، إنستابي، أو باي بال. وبعد ما تشوف النسخة وتوافق — مش قبلها.</p></details>
+      <details class="reveal"><summary>أنا برّه مصر.</summary><p>عادي. بالإنجليزي، وبالدولار، وعلى واتساب. نفس الشغل ونفس الوعد: تشوف النسخة الأولى قبل أي دفع.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="book">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <h2>ابعت رسالة واحدة، وخلاص.</h2>
+        <p>مش محتاج بريف ولا اجتماع. ابعت التلاتة دول على واتساب وأنا أرد عليك بنفس اليوم:</p>
+        <ul class="send">
+          <li><b>١.</b> اسم النشاط وإيه اللي بيبيعه</li>
+          <li><b>٢.</b> اللينك لو عندك موقع أو صفحة قديمة</li>
+          <li><b>٣.</b> أهم حاجة عايزها في الموقع (مكالمات؟ طلبات؟ حجز؟)</li>
+        </ul>
+      </div>
+      <div class="cta-side">
+        <a class="btn btn-gold" href="https://wa.me/201000025168" data-wa="السلام عليكم — عايز أعرف تفاصيل عرض الموقع ٤٨ ساعة">افتح واتساب</a>
+        <a class="btn btn-ghost" href="mailto:mohamed_sadek07@outlook.com?subject=%D9%85%D9%88%D9%82%D8%B9%205%20%D8%B5%D9%81%D8%AD%D8%A7%D8%AA">ابعت إيميل</a>
+        <div class="line"><span>واتساب</span><b>+20 100 002 5168</b></div>
+        <div class="line"><span>إيميل</span><b>mohamed_sadek07@outlook.com</b></div>
+        <div class="line"><span>الرد</span><span>٩ ص – ١١ م بتوقيت القاهرة</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="sig"><b>محمد صادق</b> · Nexora · القاهرة، مصر</div>
+    <div style="display:flex;gap:18px;flex-wrap:wrap">
+      <a href="https://nexora-01-eg.github.io/work/">الأعمال</a>
+      <a href="https://wa.me/201000025168">واتساب</a>
+      <a href="mailto:mohamed_sadek07@outlook.com">إيميل</a>
+      <a href="https://github.com/nexora-01-eg" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // prefill WhatsApp messages without breaking the plain link for no-JS
+  var t = "عايز موقع ٥ صفحات في ٤٨ ساعة";
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.href = 'https://wa.me/201000025168?text=' + encodeURIComponent(a.getAttribute('data-wa'));
+  });
+  // reveal on scroll
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
