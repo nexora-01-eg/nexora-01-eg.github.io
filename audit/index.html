@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تدقيق كامل — كل اللي طلبته من Leaned · محمد صادق</title>
+<meta name="description" content="تدقيق صريح لكل طلب طلبه محمد صادق من ٦ ديسمبر لـ٣٠ ديسمبر ٢٠٢٦: تم، جزئي، لم يبدأ — بالدليل والخطوة الجاية.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#06060A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#06060A; --bg2:#0B0A09; --gold:#CFA873; --gold2:#E2D1AE; --cream:#ECE5D8;
+--soft:#A89E8D; --line:rgba(207,168,115,.18); --line2:rgba(207,168,115,.32);
+--glass:rgba(255,255,255,.045); --glass2:rgba(255,255,255,.075);
+--ok:#7FC49A; --warn:#E3BA6D; --off:#E69090; --drop:#9A94A8; --unk:#8FA9C9;
+--max:940px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--cream);
+font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+font-weight:300;line-height:1.75;letter-spacing:0;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+background:
+ radial-gradient(60rem 40rem at 80% -10%,rgba(207,168,115,.16),transparent 60%),
+ radial-gradient(50rem 30rem at 0% 10%,rgba(207,168,115,.08),transparent 55%),
+ linear-gradient(180deg,#06060A,#0B0A09 40%,#06060A);}
+.wrap{position:relative;z-index:1;max-width:var(--max);margin:0 auto;padding:0 18px}
+a{color:var(--gold2);text-decoration:none;border-bottom:1px solid rgba(226,209,174,.25);word-break:break-all}
+a:hover{border-bottom-color:var(--gold2)}
+.hero{padding:56px 0 26px}
+.kicker{margin:0 0 10px;font-size:12px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+h1{font-family:"Amiri",serif;font-weight:700;font-size:clamp(30px,7.4vw,52px);line-height:1.2;margin:0 0 14px}
+h1 span{color:var(--gold)}
+.lede{margin:0;max-width:62ch;color:#D8D0C2;font-size:clamp(14px,3.6vw,16.5px)}
+.rule{margin:18px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:14px;
+background:var(--glass);color:var(--soft);font-size:13px;backdrop-filter:blur(14px)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:26px 0 0}
+@media(min-width:620px){.stats{grid-template-columns:repeat(5,1fr)}}
+.stat{border:1px solid var(--line);border-radius:16px;padding:12px 12px 10px;background:var(--glass);
+backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.stat b{display:block;font-size:clamp(22px,6vw,30px);font-weight:600;line-height:1.1}
+.stat span{font-size:12px;color:var(--soft)}
+.stats .stat:last-child{grid-column:1/-1}
+@media(min-width:620px){.stats .stat:last-child{grid-column:auto}}
+.stat.done b{color:var(--ok)} .stat.part b{color:var(--warn)} .stat.none b{color:var(--off)}
+.stat.dropped b{color:var(--drop)} .stat.unverified b{color:var(--unk)}
+h2.sec{font-family:"Amiri",serif;font-weight:700;font-size:clamp(21px,5vw,28px);margin:0 0 4px}
+.sec-sub{margin:0 0 14px;color:var(--soft);font-size:12.5px}
+section{padding:30px 0 6px;border-top:1px solid rgba(207,168,115,.12);margin-top:26px}
+section:first-of-type{border-top:0}
+.row{border:1px solid var(--line);border-radius:16px;padding:14px 14px 12px;margin:0 0 10px;
+background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.row .meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.row time{font-size:11.5px;color:var(--gold);letter-spacing:.04em}
+.chip{font-size:11px;padding:2px 9px;border-radius:999px;border:1px solid currentColor;font-weight:500}
+.chip.done{color:var(--ok)} .chip.part{color:var(--warn)} .chip.none{color:var(--off)}
+.chip.dropped{color:var(--drop)} .chip.unverified{color:var(--unk)}
+.ask{margin:0 0 8px;font-size:15px;font-weight:400;color:#F2ECE0}
+.ev,.nx{margin:0 0 4px;font-size:13px;color:#C9C1B3}
+.ev b,.nx b{color:var(--gold);font-weight:500;font-size:12px}
+.nx .own{display:inline-block;margin-inline-start:6px;font-size:11px;padding:1px 8px;border-radius:999px;
+border:1px solid var(--line2);color:var(--gold2)}
+.top10{margin:34px 0 0}
+.t10{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:640px){.t10{grid-template-columns:1fr 1fr}}
+.tcard{display:block;border:1px solid var(--line2);border-radius:16px;padding:12px 13px;
+background:linear-gradient(180deg,rgba(207,168,115,.10),rgba(255,255,255,.03));color:var(--cream);border-bottom:1px solid var(--line2)}
+.tcard:hover{background:linear-gradient(180deg,rgba(207,168,115,.18),rgba(255,255,255,.05))}
+.tcard i{font-style:normal;font-size:11px;color:var(--gold);letter-spacing:.1em}
+.tcard b{display:block;font-weight:600;font-size:14.5px;margin:2px 0 3px}
+.tcard small{display:block;color:var(--soft);font-size:12px;line-height:1.6}
+.bar{position:sticky;top:0;z-index:5;margin:26px -18px 0;padding:9px 18px;
+background:rgba(6,6,10,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+border-top:1px solid rgba(207,168,115,.14);border-bottom:1px solid rgba(207,168,115,.14);
+display:flex;gap:7px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.bar::-webkit-scrollbar{display:none}
+.bar button{flex:0 0 auto;font:inherit;font-size:12.5px;padding:6px 12px;border-radius:999px;cursor:pointer;
+background:transparent;color:#CFC6B6;border:1px solid var(--line2)}
+.bar .sep{flex:0 0 1px;background:var(--line2);margin:2px 4px}
+.bar .gbtn{flex:0 0 auto;font-size:12px;color:var(--soft);border:0;padding:6px 4px;text-decoration:none}
+.bar .gbtn:hover{color:var(--gold2)}
+.bar button[aria-pressed="true"]{background:rgba(207,168,115,.18);color:var(--gold2);border-color:var(--gold)}
+footer{padding:34px 0 60px;color:var(--soft);font-size:12.5px;border-top:1px solid rgba(207,168,115,.12);margin-top:34px}
+footer h3{color:var(--cream);font-size:14px;margin:0 0 8px;font-weight:500}
+footer ul{margin:0 0 18px;padding-inline-start:18px}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<p class="kicker">تدقيق · ٣٠ ديسمبر ٢٠٢٦</p>
+<h1>كل اللي طلبته مني، <span>وبحالته</span></h1>
+<p class="lede">من أول رسالة ٦ ديسمبر لحد النهاردة. ٩٤ بند، كل بند مبني على كلامك إنت — ١٢٩٠ رسالة بين واتساب والشات — مش على كلام الوكيل عن نفسه.</p>
+<div class="stats">
+<div class="stat done"><b>41</b><span>تم بدليل</span></div>
+<div class="stat part"><b>30</b><span>جزئي</span></div>
+<div class="stat none"><b>11</b><span>لم يبدأ</span></div>
+<div class="stat dropped"><b>3</b><span>أوقفته إنت</span></div>
+<div class="stat unverified"><b>9</b><span>غير متحقق</span></div>
+</div>
+<p class="rule">قاعدة الحساب: مفيش بند متحسب «تم» غير لو فيه لينك شغال اتأكدت منه النهاردة، أو كوميت، أو تسليم في الشات بتاريخه. الخطة أو الصفحة اللي اتبنت ومحدش استخدمها مش «تم».</p>
+<div class="top10">
+<h2 class="sec">أهم ١٠ حاجات ناقصة</h2>
+<p class="sec-sub">مرتبة بأثرها على الفلوس والوقت. كل واحدة مكتوب صاحبها.</p>
+<div class="t10">
+
+<a class="tcard" href="#r-23"><i>هو</i><b>توثيق Outlook</b><small>الإرسال واقف بعد ١٠ إيميلات. من غير التوثيق مفيش عميل جديد من الإيميل.</small></a>
+<a class="tcard" href="#r-24"><i>هو</i><b>توثيق هوية مستقل</b><small>بروفايل مستقل جاهز ومقفول على التوثيق. أول ما يتوثّق أقدر أقدم على مشاريع مدفوعة.</small></a>
+<a class="tcard" href="#r-25"><i>هو</i><b>تأكيد وعد الـ٤٨ ساعة</b><small>صفحة العرض منشورة بوعد ٤٨ ساعة. لو مش قادر عليه، لازم يتغير قبل أول عميل يدفع.</small></a>
+<a class="tcard" href="#r-71"><i>أنا</i><b>متجر Atlas</b><small>مطلوب من ٢٠ ديسمبر. المعروض دلوقتي Delivery OS بس، مفيش سلة ولا دفع.</small></a>
+<a class="tcard" href="#r-47"><i>أنا</i><b>شيل الرقم القديم من الـCV</b><small>الـPDF نضيف، لكن صفحة /cv/ لسه فيها الرقم القديم مرتين — وأي حد بيفتح اللينك بيشوفه.</small></a>
+<a class="tcard" href="#r-17"><i>هو</i><b>متابعة الـ١٠٠ ليد</b><small>٢٠ بعتلهم ومردوش، و١٠٠ ليد جاهزين بأرقام. ده أسرع طريق لفلوس فعلية.</small></a>
+<a class="tcard" href="#r-35"><i>هو</i><b>دومين + اسم الحساب</b><small>اسم nexora-01-eg و١٢١ ريبو public. الشكل ده بيقلل ثقة العميل.</small></a>
+<a class="tcard" href="#r-7"><i>هو</i><b>حكمه على هويات KHARIF</b><small>١٩ هوية مستنية نفس المستوى اللي عجبه أو لأ.</small></a>
+<a class="tcard" href="#r-1"><i>أنا</i><b>الـ١٤ صفحة في site-lab</b><small>السايت المنشور ١١ كيلوبايت — لازم أتأكد إن الصفحات موجودة فعلًا أو أدمجها في /work/.</small></a>
+<a class="tcard" href="#r-68"><i>هو</i><b>فتح Vexoria للبيع</b><small>الموقع public من غير شراء. محتاج قراره في طريقة دفع واحدة.</small></a>
+</div></div>
+</header>
+<div class="bar" id="bar">
+<button data-f="all" aria-pressed="true">الكل</button>
+<button data-f="done" aria-pressed="false">تم</button>
+<button data-f="part" aria-pressed="false">جزئي</button>
+<button data-f="none" aria-pressed="false">لم يبدأ</button>
+<button data-f="dropped" aria-pressed="false">أوقفه هو</button>
+<button data-f="unverified" aria-pressed="false">غير متحقق</button>
+<span class="sep"></span>
+<a class="gbtn" href="#g-port">البورتفوليو</a>
+<a class="gbtn" href="#g-money">العملاء</a>
+<a class="gbtn" href="#g-plat">المنصات</a>
+<a class="gbtn" href="#g-cv">CV والوظايف</a>
+<a class="gbtn" href="#g-exam">الامتحانات</a>
+<a class="gbtn" href="#g-proj">المشاريع</a>
+<a class="gbtn" href="#g-self">شخصي</a>
+</div>
+<main>
+<section id="g-port"><h2 class="sec">البورتفوليو والهوية <span style="color:var(--soft);font-size:14px;font-family:inherit">· 15</span></h2><p class="sec-sub">الموقع، الأقسام، الهويات، الجرافيك، الديمو</p>
+<article class="row" id="r-0" data-s="done"><div class="meta"><time>٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«عاوزه مبهر عن كد وفيه كل شي عني اكتر من كد، ك شكل ومحتوي، وصور لي الخدمات»</p><p class="ev"><b>الدليل:</b> الصفحة الأساسية شغالة: <a href="https://nexora-01-eg.github.io/work/" target="_blank" rel="noopener">nexora-01-eg.github.io/work/</a> — أقسام الهويات والجرافيك والشغل والديمو والأنظمة.</p></article>
+<article class="row" id="r-1" data-s="part"><div class="meta"><time>٩ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«إبني سايت كامل وتستخدم كل اللغات… متأسس على web design، وUI UX احترافي»</p><p class="ev"><b>الدليل:</b> site-lab منشور على <a href="https://nexora-01-eg.github.io/site-lab/" target="_blank" rel="noopener">nexora-01-eg.github.io/site-lab/</a> لكن حجمه ١١ كيلوبايت — مش متحقق إن الـ١٤ صفحة عربي/إنجليزي كلها موجودة وشغالة.</p><p class="nx"><b>الخطوة الجاية:</b> أفتح الـ١٤ صفحة واحدة واحدة وأي واحدة ناقصة أكمّلها أو أحوّلها لصفحات /work/<span class="own">أنا</span></p></article>
+<article class="row" id="r-2" data-s="done"><div class="meta"><time>٢٦ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«اعملي ابجريد وتنظيم وui ux وموشن وترنزيشن ورسوم متحركة… واعملو على المواصفات القياسية»</p><p class="ev"><b>الدليل:</b> كوميتان على /work/: 72adb2b (طبقة موشن + نافبار + درج موبايل) و1e2af81 (عناوين CSS متحركة مع fallback بدون JS)، ٢٦ ديسمبر.</p></article>
+<article class="row" id="r-3" data-s="part"><div class="meta"><time>٢٦ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«Brand identities القسم ده عاوز جرافيك كامل بدزاينات زي الهويات، وأي قسم تعمله صور تعبيرية عن الأقسام»</p><p class="ev"><b>الدليل:</b> صفحة الهويات (/work/identities/) وصفحة الجرافيك (/work/graphics/ — ١٨٦ صورة) شغالين، لكن صور تعبيرية لكل قسم لسه مش موجودة.</p><p class="nx"><b>الخطوة الجاية:</b> أعمل هيدر/صورة تعبيرية لكل قسم: الشغل، الديمو، الأنظمة، الباكدج<span class="own">أنا</span></p></article>
+<article class="row" id="r-4" data-s="done"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«اي صور انا ببعتهالك اعملي ليها قسم جرافيك في البرتفوليو»</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/work/graphics/" target="_blank" rel="noopener">nexora-01-eg.github.io/work/graphics/</a> — ١٨٦ صورة معروضة.</p></article>
+<article class="row" id="r-5" data-s="part"><div class="meta"><time>٢٧ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">ترتيب الفتح: «صورتي الأول، بعدين الاسم والتفاصيل والمهارات، وبعدين الشغل والهويات»</p><p class="ev"><b>الدليل:</b> الهيرو فيه portrait.webp + الاسم (صح)، لكن ترتيب النافبار والأقسام لسه الهويات قبل الشغل.</p><p class="nx"><b>الخطوة الجاية:</b> أعيد ترتيب الأقسام: الشغل قبل الهويات<span class="own">أنا</span></p></article>
+<article class="row" id="r-6" data-s="done"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«انت عامل هويه رقميه بس من غير جرافيك؟ ولوجو وبانر وتصميم لي ui ux»</p><p class="ev"><b>الدليل:</b> ٢٠ هوية كاملة على /work/identities/ (مارك على جريد + باليت + تايبو + واجهة)، وآخرها بورد KHARIF ١٥ بانل — كوميت 3ec440d.</p></article>
+<article class="row" id="r-7" data-s="unverified"><div class="meta"><time>٢٧ ديسمبر</time><span class="chip unverified">غير متحقق</span></div><p class="ask">رفض مستوى الهويات: مش هويات حقيقية، وطلب مستوى أعلى</p><p class="ev"><b>الدليل:</b> بورد KHARIF v2 اتبعت كإثبات، ومفيش حكم منه لحد الآن.</p><p class="nx"><b>الخطوة الجاية:</b> لازم حكمه على بورد KHARIF قبل ما أعمل الـ١٩ الباقيين بنفس المستوى<span class="own">هو</span></p></article>
+<article class="row" id="r-8" data-s="done"><div class="meta"><time>٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«غيّر اسم أي حاجة اسمها بورتفوليو، البورتفوليو الأساسي هو /work/»</p><p class="ev"><b>الدليل:</b> مفيش ريبو اسمه portfolio؛ الاسم اتغير لـ site-lab وsite-versions-archive، و/work/ هو الأساسي.</p></article>
+<article class="row" id="r-9" data-s="done"><div class="meta"><time>٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«أي شي على جيت هاب قولي اسمه وهات لينك أشوفه، وقولي كل واحد عبارة عن إيه»</p><p class="ev"><b>الدليل:</b> ١٢١ ريبو على الحساب، والقايمة والشرح اتسلموا في الشات.</p></article>
+<article class="row" id="r-10" data-s="part"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«الي مش منطقي وتقدر تغير وتكمل على نفس الفكرة اعمله، واشتغل على كل المشاريع»</p><p class="ev"><b>الدليل:</b> جاليري الديمو على /demos/ فيه ١٠٨ ديمو شغالين، و٥٢ لينك ميت اتصلح ٢٨ ديسمبر (٤٧٦ لينك اتفحصوا). لكن مش كل ديمو متحول لفكرة كاملة.</p><p class="nx"><b>الخطوة الجاية:</b> أكمل الديموز اللي لسه هيكل فقط، وأبدأ باللي ممكن يتقدم لعميل<span class="own">أنا</span></p></article>
+<article class="row" id="r-11" data-s="done"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«الديمو يفتح ويشتغل من جوه البورتفوليو، والأول Delivery OS»</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/work/demos/atlas/" target="_blank" rel="noopener">nexora-01-eg.github.io/work/demos/atlas/</a> شغال (Atlas OS Delivery) + كارت Sufra QR Menu (كوميت f84b66a).</p></article>
+<article class="row" id="r-12" data-s="done"><div class="meta"><time>٢٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">باكدج Egypt Food برندرز فوتوغرافية بدل الرسومات</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/work/packaging/egypt-food/" target="_blank" rel="noopener">nexora-01-eg.github.io/work/packaging/egypt-food/</a> — ١٢ شيت برندر، كوميت 2000f42.</p></article>
+<article class="row" id="r-13" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«اي شي تعمله يبقى عندي على جيت هاب بتاعي، عايز الحاجة تخصني»</p><p class="ev"><b>الدليل:</b> كل المخرجات على <a href="https://nexora-01-eg.github.io" target="_blank" rel="noopener">nexora-01-eg.github.io</a> (work, demos, cv, vexoria, rouh-yaso, study-notes, offer).</p></article>
+<article class="row" id="r-14" data-s="part"><div class="meta"><time>٢٥ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«أعلى ليفل عندك هاته واعمله»</p><p class="ev"><b>الدليل:</b> اتنفذ على الهويات (بورد KHARIF) والجرافيك، لكن باقي الأقسام لسه على مستواها القديم.</p><p class="nx"><b>الخطوة الجاية:</b> أرفع قسم الأنظمة والباكدج لنفس مستوى البورد<span class="own">أنا</span></p></article>
+</section>
+<section id="g-money"><h2 class="sec">العملاء والفلوس <span style="color:var(--soft);font-size:14px;font-family:inherit">· 14</span></h2><p class="sec-sub">الليدز، العروض، الإيميل البارد، الفريلانس</p>
+<article class="row" id="r-15" data-s="dropped"><div class="meta"><time>٦ ديسمبر</time><span class="chip dropped">أوقفه هو</span></div><p class="ask">«أنا بدور على ناس start up لسه بتبدأ ومحتاجين، والمهم يكون عندهم ميزانية»</p><p class="ev"><b>الدليل:</b> هو نفسه بدّل الهدف ٧ ديسمبر: «فكك من البراند أو البيزنس بتاعي، أنا بدور على ناس محتاجة ويب سايت أو صفحة هبوط».</p></article>
+<article class="row" id="r-16" data-s="done"><div class="meta"><time>٧ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«اكتب رسالة احترافية ودودة، وتحت كل بوكس الرسالة وبوكس للرقم» — ٢٠ عميل</p><p class="ev"><b>الدليل:</b> ٢٠ رسالة + أرقام واتساب اتسلمت، وهو قال «دول أنا بعتلهم كلهم» ٧ ديسمبر. مردوش.</p><p class="nx"><b>الخطوة الجاية:</b> متابعة خفيفة للي مردوش (مسودة جاهزة من ٩ ديسمبر)<span class="own">هو</span></p></article>
+<article class="row" id="r-17" data-s="done"><div class="meta"><time>٢٥ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">١٠٠ عميل محلي في ٤ دفعات (٢٥ كل دفعة) + ١٢ ستارت أب مصري</p><p class="ev"><b>الدليل:</b> ٤ رسائل في الشات ٢٥ ديسمبر (١٣:١٣–١٣:١٧) بكل عميل: الاسم، المحتاج، السعر التقديري، الرقم.</p></article>
+<article class="row" id="r-18" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«استهدف كل شركات السياحة اللي مش عندهم موقع واعملي نموذج كامل متكامل»</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/work/clients/" target="_blank" rel="noopener">nexora-01-eg.github.io/work/clients/</a> فيه محمود سفاري وطشت طوط وكباب زبدة وغيرهم.</p></article>
+<article class="row" id="r-19" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«استهدف مطاعم عاوزة ويب سايت» — اختار ١–٦ و١٦</p><p class="ev"><b>الدليل:</b> نفس صفحة /work/clients/ — سايتات لكل مطعم بهويته.</p></article>
+<article class="row" id="r-20" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">عروض بيع سريع: QR منيو ٤٠٠ج نفس اليوم، لوجو + هوية ٣٥٠ج</p><p class="ev"><b>الدليل:</b> العرضين اتكتبوا بأسعار وطريقة دفع (فودافون كاش) في الشات ٨ ديسمبر.</p></article>
+<article class="row" id="r-21" data-s="done"><div class="meta"><time>١٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«عاوزين أفكار تسويقية لفرع Rollz في شبين الكوم تعمل تريند»</p><p class="ev"><b>الدليل:</b> أفكار + سكريبت اتسلموا، والفيديو اتنفذ بعدها.</p></article>
+<article class="row" id="r-22" data-s="part"><div class="meta"><time>١٩ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«أفكار واسكتشات تفاعلية مع الناس في الشارع أو على الإنستا والتيك توك»</p><p class="ev"><b>الدليل:</b> الأفكار اتكتبت، لكن مفيش حملة اتنفذت ولا محتوى اتنشر على حساب Rollz.</p><p class="nx"><b>الخطوة الجاية:</b> أكتب خطة تنفيذ يومين: سكريبت + تصوير + مواعيد نشر<span class="own">أنا</span></p></article>
+<article class="row" id="r-23" data-s="part"><div class="meta"><time>٢٧–٢٨ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">إيميل بارد من بريده (Outlook) لشركات مصر والخليج بعرض مواقع</p><p class="ev"><b>الدليل:</b> صفحة العرض شغالة: <a href="https://nexora-01-eg.github.io/offer/" target="_blank" rel="noopener">nexora-01-eg.github.io/offer/</a> حوالي ١٠ إيميلات اتبعتوا، ٢ ارتدوا، وبعدين Outlook وقف الإرسال لحد ما هو يتحقق من الحساب.</p><p class="nx"><b>الخطوة الجاية:</b> هو يفتح رسالة member_services@outlook.com ويعمل Verify — وبعدها أكمل الإرسال<span class="own">هو</span></p></article>
+<article class="row" id="r-24" data-s="part"><div class="meta"><time>٢٧ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">حساب فريلانس: مستقل وخمسات + ١٠ منصات</p><p class="ev"><b>الدليل:</b> بروفايل مستقل موجود (<a href="https://mostaql.com/u/mohamedsadek01" target="_blank" rel="noopener">mostaql.com/u/mohamedsadek01</a>) ومقفول على توثيق الهوية. خمسات اتعمل، والـ٨ الباقيين لأ.</p><p class="nx"><b>الخطوة الجاية:</b> هو يرفع البطاقة والسيلفي لتوثيق مستقل — وبعدها أقدم على المشاريع<span class="own">هو</span></p></article>
+<article class="row" id="r-25" data-s="part"><div class="meta"><time>٢٧ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">صفحة بيع بوعد التسليم في ٤٨ ساعة</p><p class="ev"><b>الدليل:</b> الصفحة منشورة: <a href="https://nexora-01-eg.github.io/offer/" target="_blank" rel="noopener">nexora-01-eg.github.io/offer/</a> — لكن وعد الـ٤٨ ساعة هو نفسه لسه ما أكّدش إنه يقدر عليه.</p><p class="nx"><b>الخطوة الجاية:</b> هو يأكد الوعد أو نغيّره لـ٥ أيام قبل ما حد يدفع<span class="own">هو</span></p></article>
+<article class="row" id="r-26" data-s="dropped"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip dropped">أوقفه هو</span></div><p class="ask">قاعدة ١٠٠٠ براند صغير لبيع صور منتجات + أبليكيشن واحد</p><p class="ev"><b>الدليل:</b> هو قال ١٨ ديسمبر: «التاسك الكبير اعمله في وقت فراغي»، وبعدها وقف الفكرة بنفسه.</p></article>
+<article class="row" id="r-27" data-s="none"><div class="meta"><time>٨ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">«عاوز ١٠٠٠ جنيه النهاردة بأي شكل»</p><p class="ev"><b>الدليل:</b> مفيش دخل اتحقق. الوكيل حذّره إن عرض «مهام Noon» على تليجرام نصب. رسالة ٢٩ ديسمبر: مفيش عميل دافع لحد الآن.</p><p class="nx"><b>الخطوة الجاية:</b> أقرب طريق حقيقي: متابعة الـ١٠٠ ليد بواتساب من رقمه + عرض الـ٤٨ ساعة<span class="own">أنا</span></p></article>
+<article class="row" id="r-28" data-s="none"><div class="meta"><time>١٨ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">«عاوزك انت اللي تتواصل معاه… عاوز أركبك على الواتس بتاع البيزنس»</p><p class="ev"><b>الدليل:</b> واتساب البيزنس مش مربوط؛ التواصل لسه من رقمه شخصيًا.</p><p class="nx"><b>الخطوة الجاية:</b> أجهز له نصوص الرسائل وأرقامها، ويبعت هو — أو نربط واتساب بيزنس لو قرر<span class="own">هو</span></p></article>
+</section>
+<section id="g-plat"><h2 class="sec">المنصات والحسابات <span style="color:var(--soft);font-size:14px;font-family:inherit">· 14</span></h2><p class="sec-sub">الربط، الدومين، الريبوز، الحسابات القديمة</p>
+<article class="row" id="r-29" data-s="part"><div class="meta"><time>٨ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«عاوز أربطك بحساب الـOutlook وترسل ليهم» + ربط GitHub وGoogle</p><p class="ev"><b>الدليل:</b> GitHub مربوط (١٢١ ريبو)، وGoogle مربوط. Outlook مربوط لكن الإرسال متوقف لحد ما هو يتحقق من الحساب.</p><p class="nx"><b>الخطوة الجاية:</b> توثيق Outlook من عنده، وبعدها الإرسال يرجع<span class="own">هو</span></p></article>
+<article class="row" id="r-30" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«قولي على كل المواقع والأبليكيشنز اللي ممكن أربطك بيها»</p><p class="ev"><b>الدليل:</b> القايمة اتسلمت في الشات ٨ ديسمبر، وبعدها اتربط GitHub وGoogle وOutlook.</p></article>
+<article class="row" id="r-31" data-s="done"><div class="meta"><time>٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«ليه رقميني مش حسابين على إنستنكت؟»</p><p class="ev"><b>الدليل:</b> اتشرح: حساب واحد مسجل بالرقم، والرقم بيتغير من Workspace ← Account information.</p></article>
+<article class="row" id="r-32" data-s="unverified"><div class="meta"><time>٨ ديسمبر</time><span class="chip unverified">غير متحقق</span></div><p class="ask">طلب شيل توكن GitHub بعد ما يخلص</p><p class="ev"><b>الدليل:</b> التوكن القديم — مفيش دليل إنه اتشال. النهاردة هو بعت توكن جديد للنشر.</p><p class="nx"><b>الخطوة الجاية:</b> أتأكد من صلاحيات التوكنات على الحساب وأقوله يشيل القديم<span class="own">هو</span></p></article>
+<article class="row" id="r-33" data-s="none"><div class="meta"><time>١٨ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">«عاوز أرجع حسابي القديم… معايا اليوزر بس» و«عاوز أخترق حد»</p><p class="ev"><b>الدليل:</b> الوكيل رفض الاختراق وشرح طريق استرجاع الحساب الرسمي. الحساب لسه مش راجع.</p><p class="nx"><b>الخطوة الجاية:</b> هو يمشي على استرجاع إنستجرام الرسمي (إيميل/رقم قديم) — مفيش طريق تاني<span class="own">هو</span></p></article>
+<article class="row" id="r-34" data-s="unverified"><div class="meta"><time>٢٥ ديسمبر</time><span class="chip unverified">غير متحقق</span></div><p class="ask">«أتأكد إن <a href="https://she.shoes" target="_blank" rel="noopener">she.shoes</a> مربوط بـCloudflare وأني أقدر أعدّل عليه من هنا»</p><p class="ev"><b>الدليل:</b> هو قال «معنديش صلاحية وصول حالياً». الكوميت التجريبي اتشال والشجرة رجعت، لكن مصدر بناء السايت الفعلي لسه مش معروف.</p><p class="nx"><b>الخطوة الجاية:</b> يفتح Cloudflare ويبعت اسكرين من الريبو المربوط، وأنا أتحقق<span class="own">هو</span></p></article>
+<article class="row" id="r-35" data-s="none"><div class="meta"><time>٢٧–٢٨ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">شراء دومين + تغيير اسم حساب GitHub</p><p class="ev"><b>الدليل:</b> مفيش دومين، والاسم لسه nexora-01-eg. الوكيل اقترح دومين بـ~٢٥٠ج/سنة وإيميل احترافي.</p><p class="nx"><b>الخطوة الجاية:</b> هو يقرر الدومين، وأنا أشتري وأربط<span class="own">هو</span></p></article>
+<article class="row" id="r-36" data-s="none"><div class="meta"><time>٢٧–٢٨ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">قفل الريبوز اللي مش تخص البورتفوليو</p><p class="ev"><b>الدليل:</b> كل الـ١٢١ ريبو لسه public، منها أرشيف وتجارب مش المفروض تبان.</p><p class="nx"><b>الخطوة الجاية:</b> أخلي الريبوز غير الأساسية private بعد موافقته<span class="own">أنا</span></p></article>
+<article class="row" id="r-37" data-s="done"><div class="meta"><time>٣٠ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">توكن GitHub للنشر</p><p class="ev"><b>الدليل:</b> التوكن وصل ٢٨ ديسمبر في ملف، واتستخدم النهاردة للنشر على Pages.</p></article>
+<article class="row" id="r-38" data-s="unverified"><div class="meta"><time>٢٢ ديسمبر</time><span class="chip unverified">غير متحقق</span></div><p class="ask">دخول حساب بالباسورد والكود اللي على واتساب</p><p class="ev"><b>الدليل:</b> الكود وصل على واتساب فعلاً، لكن مفيش دليل إن الدخول كمّل.</p><p class="nx"><b>الخطوة الجاية:</b> هو يقول الحساب إيه بالظبط وأنا أدخل بالكود<span class="own">هو</span></p></article>
+<article class="row" id="r-39" data-s="part"><div class="meta"><time>٨ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">Vexoria: «برايفت لحد ما أطلعه وأجيب دومين»</p><p class="ev"><b>الدليل:</b> الموقع اتنشر علنًا ٢٠ ديسمبر من غير قراره: <a href="https://nexora-01-eg.github.io/vexoria/" target="_blank" rel="noopener">nexora-01-eg.github.io/vexoria/</a> — لسه public.</p><p class="nx"><b>الخطوة الجاية:</b> هو يقرر: يفضل public أو يرجع private<span class="own">هو</span></p></article>
+<article class="row" id="r-40" data-s="none"><div class="meta"><time>٨ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">«شيل FREE TRIAL» من نسخة Vercel القديمة</p><p class="ev"><b>الدليل:</b> <a href="https://vexoria-nine.vercel.app" target="_blank" rel="noopener">vexoria-nine.vercel.app</a> لسه شغال ومكتوب فيه FREE TRIAL (اتأكدت النهاردة). الإغلاق محتاج حسابه.</p><p class="nx"><b>الخطوة الجاية:</b> هو يقفل النسخة القديمة من Vercel<span class="own">هو</span></p></article>
+<article class="row" id="r-41" data-s="part"><div class="meta"><time>١٨ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«عاوز أي طريقة أربطك بكل حاجة بستخدمها»</p><p class="ev"><b>الدليل:</b> GitHub وGoogle وOutlook بس. إنستجرام وواتساب بيزنس وVercel وCloudflare مش مربوطين.</p><p class="nx"><b>الخطوة الجاية:</b> أجهز روابط الربط لو حب نكمل<span class="own">أنا</span></p></article>
+<article class="row" id="r-42" data-s="none"><div class="meta"><time>١٩–٢٥ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">تصدير المحفوظ من إنستجرام واستخراج المصادر من اللينكات</p><p class="ev"><b>الدليل:</b> الوكيل طلب Export من حسابه (Saved + شات الأكونت التاني) بصيغة JSON. الملف لسه مجاش.</p><p class="nx"><b>الخطوة الجاية:</b> هو يعمل Export ويبعته، وأنا أفتح كل لينك وأطلع منه اللي يفيده<span class="own">هو</span></p></article>
+</section>
+<section id="g-cv"><h2 class="sec">الـCV والوظائف <span style="color:var(--soft);font-size:14px;font-family:inherit">· 13</span></h2><p class="sec-sub">الـCV، التراكر، الشهادات، التقديمات</p>
+<article class="row" id="r-43" data-s="done"><div class="meta"><time>٧ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«عاوز أعمل CV… احترافي جداً، صفحة واحدة، أسود وجولد وكريمي»</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/cv/" target="_blank" rel="noopener">nexora-01-eg.github.io/cv/</a> منشور + PDF (٤٥٧ كيلوبايت) على /downloads/Mohamed-Sadek-Portfolio-CV.pdf.</p></article>
+<article class="row" id="r-44" data-s="done"><div class="meta"><time>٧–٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">٨ نسخ (Basic/Global/AI/Web × دارك ولايت) واختار Basic</p><p class="ev"><b>الدليل:</b> النسخ اتعملت واتنشرت، وBasic هي المعتمدة.</p></article>
+<article class="row" id="r-45" data-s="done"><div class="meta"><time>٧ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«اكتب المحتوى العربي هنا في الشات» لمراجعته</p><p class="ev"><b>الدليل:</b> المحتوى العربي اتكتب في الشات ٧ ديسمبر.</p></article>
+<article class="row" id="r-46" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«صلّح الكلية: حسابات ونظم المعلومات، قسم إدارة أعمال، تصنيف محاسبة» + تطابق مع GitHub</p><p class="ev"><b>الدليل:</b> كوميت a3e92c9 على /cv/ (٢٧ ديسمبر): تصحيح التعليم لمعهد طنطا + شيل سطر SQL.</p></article>
+<article class="row" id="r-47" data-s="part"><div class="meta"><time>٩ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">شيل الرقم القديم 01062264302 من الـCV</p><p class="ev"><b>الدليل:</b> الـPDF المرفوع نضيف وفيه ٠١٠٠٠٠٢٥١٦٨ بس (اتأكدت منه النهاردة)، لكن صفحة /cv/ لسه فيها الرقم القديم مرتين.</p><p class="nx"><b>الخطوة الجاية:</b> أشيل الرقم القديم من صفحة /cv/ وأرفعها<span class="own">أنا</span></p></article>
+<article class="row" id="r-48" data-s="part"><div class="meta"><time>٨ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">١٠٠ وظيفة في ملف HTML + ١٠٠ كمان غير تقنية، وكل وظيفة في بوكس برسالتها</p><p class="ev"><b>الدليل:</b> /apply-x7k2/ شغال (٢٢٧ وظيفة في الكوميت)، و/apply-x7k2/basic/ للـ٧٧ الأول. بس مفيش ١٠٠ وظيفة غير تقنية منفصلة.</p><p class="nx"><b>الخطوة الجاية:</b> أضيف تاب وظايف غير تقنية/ماركتنج/AI<span class="own">أنا</span></p></article>
+<article class="row" id="r-49" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«قولي نسبة قبولي في كل وظيفة»</p><p class="ev"><b>الدليل:</b> نسبة المطابقة لكل وظيفة مضافة في التراكر.</p></article>
+<article class="row" id="r-50" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«اجمع ٢٠–٣٠ شهادة أقدر أخلصها في يوم»</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/certs-x7k2/" target="_blank" rel="noopener">nexora-01-eg.github.io/certs-x7k2/</a> — ٢٤ شهادة (٢٢ مجانية).</p></article>
+<article class="row" id="r-51" data-s="part"><div class="meta"><time>٨–٩ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">بروفايل Wuzzuf + تقديم على ١٠ وظايف</p><p class="ev"><b>الدليل:</b> البروفايل اتحدث والفورمز اتملت بإجاباته. أي تقديم اتبعت فعلاً مش متحقق.</p><p class="nx"><b>الخطوة الجاية:</b> هو يقول أي وظيفة اتبعتت فعلاً، وأنا أتابعها<span class="own">هو</span></p></article>
+<article class="row" id="r-52" data-s="part"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">تقديم على وظايف بالإيميل بالـCV</p><p class="ev"><b>الدليل:</b> ١١ تقديم اتبعتوا (GBG، Planova، Spark، Turn2Grow، بنك مصر، NFF، Sky، Z World، Talent-360، CodeTact، Pelcro)، وأول ٩ كانوا بالـCV القديم. مفيش رد لحد الآن.</p><p class="nx"><b>الخطوة الجاية:</b> أعيد إرسال الـCV المصحح للمجموعة الأولى وأتابع الردود<span class="own">أنا</span></p></article>
+<article class="row" id="r-53" data-s="part"><div class="meta"><time>١٤ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">٣ وظايف جرافيك ديزاين متحققة (Charcoal، BPS، Shougl)</p><p class="ev"><b>الدليل:</b> الوظايف والرسايل اتسلمت، والتقديم نفسه مش متحقق، وكلها بعد امتحاناته (بعد ١٢ يناير).</p><p class="nx"><b>الخطوة الجاية:</b> بعد ١٢ يناير أقدم فعليًا على التلاتة<span class="own">أنا</span></p></article>
+<article class="row" id="r-54" data-s="part"><div class="meta"><time>١٣ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">بريف My Way + أسئلة إنترفيو + متابعة</p><p class="ev"><b>الدليل:</b> البريف والأسئلة اتسلموا. رسالة المتابعة ما اتبعتتش.</p><p class="nx"><b>الخطوة الجاية:</b> أبعت متابعة قصيرة بعد ما الامتحانات تخلص<span class="own">أنا</span></p></article>
+<article class="row" id="r-55" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">أبليكيشن شخصي أقدّم منه كل حاجة</p><p class="ev"><b>الدليل:</b> /apply-x7k2/ + /apply-x7k2/basic/ شغالين على جيت هاب.</p></article>
+</section>
+<section id="g-exam"><h2 class="sec">الامتحانات والمذاكرة <span style="color:var(--soft);font-size:14px;font-family:inherit">· 7</span></h2><p class="sec-sub">الجدول، الملخصات، مراجعات الليل</p>
+<article class="row" id="r-56" data-s="done"><div class="meta"><time>٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«هات جدول امتحانات الترم الأول والمواد» (رابعة محاسبة، لائحة قديمة، معهد طنطا)</p><p class="ev"><b>الدليل:</b> الجدول اتسلم: ٢١/١٢ قانون، ٢٩/١٢ إدارية، ٣٠/١٢ ضرايب، ٣١/١٢ مؤسسات مالية، ٣/١ محاسبة دولية، ٥/١ بحوث عمليات، ١٠/١ مشاكل معاصرة، ١٢/١ نظم تكاليف.</p></article>
+<article class="row" id="r-57" data-s="done"><div class="meta"><time>٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">ملخصات لكل مادة تشرح وتمتحنه، بهوية نكسورا على جيت هاب</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/study-notes/" target="_blank" rel="noopener">nexora-01-eg.github.io/study-notes/</a> — ٨ مواد، كل مادة شرح وأمثلة وأخطاء شائعة و٥٤ سؤال.</p></article>
+<article class="row" id="r-58" data-s="part"><div class="meta"><time>٩ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«هات المنهج بتاع المعهد صح» + ملازم وأسئلة سنين قديمة</p><p class="ev"><b>الدليل:</b> المعهد مش ناشر منهج تفصيلي، فالمحتوى على المنهج المصري العام. الملازم وأسئلة السنين القديمة لسه مجتش منه.</p><p class="nx"><b>الخطوة الجاية:</b> هو يبعت ملازم/أسئلة قديمة من الزمايل، وأنا أعيد بناء الملخصات عليها<span class="own">هو</span></p></article>
+<article class="row" id="r-59" data-s="done"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">ملخص القانون + ٢٠ سؤال MCQ + نسخة ٦ أفكار مبسطة</p><p class="ev"><b>الدليل:</b> اتسلموا في الشات ٢٠ ديسمبر، وصفحة ليلة الامتحان study-notes/law-night.html.</p></article>
+<article class="row" id="r-60" data-s="done"><div class="meta"><time>٢٧ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">صفحة مراجعة ليلة امتحان الضرايب</p><p class="ev"><b>الدليل:</b> study-notes/tax-night.html شغالة.</p></article>
+<article class="row" id="r-61" data-s="done"><div class="meta"><time>٢٩–٣٠ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«هات أسماء مواد رابعة لائحة قديمة» + «هات الجدول… يعني عندي بكرة»</p><p class="ev"><b>الدليل:</b> أسماء المواد والجدول اتسلموا، وامتحان المؤسسات المالية ٣١ ديسمبر الساعة ٢.</p></article>
+<article class="row" id="r-62" data-s="unverified"><div class="meta"><time>٢٠–٢٥ ديسمبر</time><span class="chip unverified">غير متحقق</span></div><p class="ask">«امتحان القانون جالك إيه؟» — سؤال الوكيل</p><p class="ev"><b>الدليل:</b> هو مردش على السؤال، فنتيجة الامتحان مش معروفة.</p></article>
+</section>
+<section id="g-proj"><h2 class="sec">المشاريع <span style="color:var(--soft);font-size:14px;font-family:inherit">· 21</span></h2><p class="sec-sub">Vexoria · Atlas · Rollz · روح وياسو · الحلاق · الترسانة</p>
+<article class="row" id="r-63" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">Vexoria: «رجّعها وطوّرها واعمل أبجريد وصور للمنتجات»</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/vexoria/" target="_blank" rel="noopener">nexora-01-eg.github.io/vexoria/</a> شغال (٦٢ كيلوبايت) + ريبو vexoria.</p></article>
+<article class="row" id="r-64" data-s="done"><div class="meta"><time>٨–١٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">١٥٠ سؤال عن بيزنس Vexoria وهوايتها ومحتواها</p><p class="ev"><b>الدليل:</b> الأسئلة اتسألت وإجاباته اتسجلت (منتج واحد بسعر الموقع، فيديو، تليجرام للكوميونيتي، ضمان استرجاع).</p></article>
+<article class="row" id="r-65" data-s="done"><div class="meta"><time>١٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">خطة محتوى Season One + هوية الشخصية (المواطن إكس)</p><p class="ev"><b>الدليل:</b> ريبو vexoria-plan (خطة Season One) وvexoria-identity (دليل الشخصية والغرفة والكابشنز).</p></article>
+<article class="row" id="r-66" data-s="done"><div class="meta"><time>١٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">أول نظام كامل يتقدم في أبليكيشن</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/vexoria-app/" target="_blank" rel="noopener">nexora-01-eg.github.io/vexoria-app/</a> — نظام مكافحة التسويف، ٥ دروس واختبار وتقدم محفوظ على الجهاز.</p></article>
+<article class="row" id="r-67" data-s="part"><div class="meta"><time>١٨–٢٠ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">فيديوهات الشخصية الخيالية (مواطن إكس) على ريلز</p><p class="ev"><b>الدليل:</b> ريبو reel-director (سكيل يطلع MP4 من بريف) + خطة، لكن مفيش سلسلة ريلز منشورة.</p><p class="nx"><b>الخطوة الجاية:</b> أعمل أول ٣ ريلز جاهزين للنشر<span class="own">أنا</span></p></article>
+<article class="row" id="r-68" data-s="none"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">فتح Vexoria للبيع وطرق الدفع (فودافون كاش، إنستا باي، باي بال، كريبتو)</p><p class="ev"><b>الدليل:</b> الموقع public لكن مفيش شراء ولا بوابة دفع. القرار محتاج منه.</p><p class="nx"><b>الخطوة الجاية:</b> هو يختار طريقة دفع واحدة نبدأ بيها، وأنا أركب صفحة الشراء<span class="own">هو</span></p></article>
+<article class="row" id="r-69" data-s="done"><div class="meta"><time>١٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">Atlas: «متجر شبه أمازون… هاته كسايت على جيت هاب»</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/work/demos/atlas/" target="_blank" rel="noopener">nexora-01-eg.github.io/work/demos/atlas/</a> شغال (Atlas OS Delivery) + كارت في البورتفوليو.</p></article>
+<article class="row" id="r-70" data-s="unverified"><div class="meta"><time>١٩ ديسمبر</time><span class="chip unverified">غير متحقق</span></div><p class="ask">Atlas: «عاوز أجرب اللوحة» + بيانات الأدمن</p><p class="ev"><b>الدليل:</b> مفيش دليل إنه دخل اللوحة. بيانات الأدمن مش موثقة في أي مكان.</p><p class="nx"><b>الخطوة الجاية:</b> أجهز له دخول تجريبي للوحة وأبعت البيانات<span class="own">أنا</span></p></article>
+<article class="row" id="r-71" data-s="none"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">Atlas كمتجر/سوق للبيع + طريقة دفع ولينك برايفت يتشارك</p><p class="ev"><b>الدليل:</b> المعروض دلوقتي Delivery OS فقط، مفيش متجر ولا سلة ولا دفع.</p><p class="nx"><b>الخطوة الجاية:</b> أبني نسخة المتجر (سلة + أوردر + دفع عند الاستلام)<span class="own">أنا</span></p></article>
+<article class="row" id="r-72" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">Rollz: كارت QR menu في البورتفوليو + سايت تاني داخلي</p><p class="ev"><b>الدليل:</b> كارت ROLLZ QR على /work/ (كوميت f84b66a) وديمو Sufra QR Menu، والموقع الفعلي <a href="https://rollzwich.com" target="_blank" rel="noopener">rollzwich.com</a> شغال.</p></article>
+<article class="row" id="r-73" data-s="part"><div class="meta"><time>١٨–١٩ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">فيديو الأوردر: آيفون ١٨ برجاندي زجاجي يدخل السايت، ٥٠ ثانية، موشن بريميوم</p><p class="ev"><b>الدليل:</b> النسخ اتعملت واتبعتت في الشات، لكن مفيش نسخة نهائية معتمدة ولا حكم منه على آخر نسخة.</p><p class="nx"><b>الخطوة الجاية:</b> هو يقول رأيه في آخر نسخة، وأنا أنفذ التعديل الأخير<span class="own">هو</span></p></article>
+<article class="row" id="r-74" data-s="part"><div class="meta"><time>١٩ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">اللوجو واليونيفورم على الفيديو + «شيل صورة الطبق»</p><p class="ev"><b>الدليل:</b> اتعدل في نسخة، لكن مفيش تأكيد إن اللوجو واليونيفورم ظاهرين صح.</p><p class="nx"><b>الخطوة الجاية:</b> أتأكد من اللوجو واليونيفورم في النسخة النهائية<span class="own">أنا</span></p></article>
+<article class="row" id="r-75" data-s="done"><div class="meta"><time>٨–٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">روح وياسو: الشخصيتين + الحلقة ١ + موشن v2</p><p class="ev"><b>الدليل:</b> <a href="https://nexora-01-eg.github.io/rouh-yaso/" target="_blank" rel="noopener">nexora-01-eg.github.io/rouh-yaso/</a> — ep01 + motion v2 شغالين.</p></article>
+<article class="row" id="r-76" data-s="part"><div class="meta"><time>٢٠ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">الحلقة ٢ بفويس أوفر + سكريبت الحلقة ٣</p><p class="ev"><b>الدليل:</b> الحلقة ٢ اتنشرت (ep02 على نفس الصفحة). سكريبت الحلقة ٣ مش متحقق إنه اتكتب أو اتراجع ٣ مرات.</p><p class="nx"><b>الخطوة الجاية:</b> أكتب سكريبت ٣ وأراجعه، وأبدأ تنفيذ الحلقة<span class="own">أنا</span></p></article>
+<article class="row" id="r-77" data-s="part"><div class="meta"><time>١٠ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">لوكيشن/استوديو للشخصيتين وتكبير الشخصية</p><p class="ev"><b>الدليل:</b> نسخة الاستوديو اتعملت، لكن مفيش دليل على اعتمادها.</p></article>
+<article class="row" id="r-78" data-s="part"><div class="meta"><time>٨–٩ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">الحلاق: لوجو MOSTAFA HAIR CUT + ريل من v2 لـv5</p><p class="ev"><b>الدليل:</b> اللوجو والريل اتعملوا واتسلموا في الشات، ومفيش رأي منه على v5.</p><p class="nx"><b>الخطوة الجاية:</b> هو يبعت رأيه في v5، وأنا أعمل النسخة النهائية<span class="own">هو</span></p></article>
+<article class="row" id="r-79" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">شيل اسم Java، خط فارسي أسود ودهبي، موس ومقص وشفرة</p><p class="ev"><b>الدليل:</b> اتنفذ في نسخ الريل واللوجو (الاسم اتغير لـMOSTAFA HAIR CUT).</p></article>
+<article class="row" id="r-80" data-s="done"><div class="meta"><time>١٩ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«اجمع ٢٠٠ سكيل تخدم Mohamed Sadek وNexora وVexoria»</p><p class="ev"><b>الدليل:</b> <a href="https://github.com/nexora-01-eg/skills-arsenal" target="_blank" rel="noopener">github.com/nexora-01-eg/skills-arsenal</a> — ٢٩٢٠ ملف في packs + README عربي، وريبو instagram-skills.</p></article>
+<article class="row" id="r-81" data-s="part"><div class="meta"><time>١٩–٢٠ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«استخدمهن كلهن واعملي شي مبهر»</p><p class="ev"><b>الدليل:</b> اتنفذ في vexoria-app وريكومنديشن الديمو، لكن مفيش مشروع واحد استخدم الترسانة كلها.</p><p class="nx"><b>الخطوة الجاية:</b> أستخدم الترسانة في مشروع واحد كامل (سايت عميل حقيقي)<span class="own">أنا</span></p></article>
+<article class="row" id="r-82" data-s="part"><div class="meta"><time>٢٥ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">She.shoes: أعدّل عليه من هنا وأرفع على GitHub</p><p class="ev"><b>الدليل:</b> الموقع شغال (<a href="https://she.shoes" target="_blank" rel="noopener">she.shoes</a>) ومربوط بـCloudflare، لكن التعديل من هنا لسه مش مثبت — شوف بند المنصات.</p></article>
+<article class="row" id="r-83" data-s="dropped"><div class="meta"><time>١٩ ديسمبر</time><span class="chip dropped">أوقفه هو</span></div><p class="ask">The Dark Universe</p><p class="ev"><b>الدليل:</b> هو قال ٨ ديسمبر: «فكك من المشروع حالياً».</p></article>
+</section>
+<section id="g-self"><h2 class="sec">شخصي <span style="color:var(--soft);font-size:14px;font-family:inherit">· 10</span></h2><p class="sec-sub">الصور، الكارت، الحاجات الشخصية</p>
+<article class="row" id="r-84" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">صور بملامحه بأوضاع ولبس مختلف + ٤ صور للكارت</p><p class="ev"><b>الدليل:</b> صور البروفايل اتعملت وواحدة منها مستخدمة في /cv/ و/work/ (assets/portrait.webp).</p></article>
+<article class="row" id="r-85" data-s="unverified"><div class="meta"><time>٨ ديسمبر</time><span class="chip unverified">غير متحقق</span></div><p class="ask">سيشن جاكيت جلدي بالنهار، ٥–١٦ صورة في صفحة لوحدهم</p><p class="ev"><b>الدليل:</b> الصور اتبعتت في الشات، ومفيش قسم مخصص ليها في البورتفوليو.</p><p class="nx"><b>الخطوة الجاية:</b> أعمل سكشن صور شخصية في /work/ لو عاوزها<span class="own">هو</span></p></article>
+<article class="row" id="r-86" data-s="unverified"><div class="meta"><time>٢٥ ديسمبر</time><span class="chip unverified">غير متحقق</span></div><p class="ask">سيشن McLaren أسود وجولد + سيشن كلاسيك old money</p><p class="ev"><b>الدليل:</b> الطلب اتقال والصور اتعملت جزئيًا، ومفيش تأكيد إنه راضي عن أي نسخة.</p></article>
+<article class="row" id="r-87" data-s="part"><div class="meta"><time>١١ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">كارت إعلان/ستوري: صورته + خدماته + اللينكات + خصم ١٠٪، عربي بخط القرآن والإنجليزي تحته</p><p class="ev"><b>الدليل:</b> نسخ عربي وإنجليزي اتعملت، لكنه رفض كروت الجولد على الأسود، ومفيش نسخة نهائية معتمدة.</p><p class="nx"><b>الخطوة الجاية:</b> أعمل النسخة النهائية بعد ما يحدد الاتجاه اللي عجبه<span class="own">أنا</span></p></article>
+<article class="row" id="r-88" data-s="part"><div class="meta"><time>١١ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">نسخة إنجليزي بالكامل من غير صورته للعميل الأجنبي</p><p class="ev"><b>الدليل:</b> اتعملت نسخة، مفيش اعتماد.</p></article>
+<article class="row" id="r-89" data-s="done"><div class="meta"><time>٨ ديسمبر</time><span class="chip done">تم</span></div><p class="ask">«اسميك إيه؟» ← «Leaned.. 🦇»</p><p class="ev"><b>الدليل:</b> الاسم مستخدم من ٨ ديسمبر.</p></article>
+<article class="row" id="r-90" data-s="part"><div class="meta"><time>٨ ديسمبر</time><span class="chip part">جزئي</span></div><p class="ask">«شريك مش أداة… ابعتلي في أي وقت كل ربع ساعة»</p><p class="ev"><b>الدليل:</b> في متابعة، لكن مفيش تقرير دوري ثابت كل ربع ساعة.</p><p class="nx"><b>الخطوة الجاية:</b> أثبت تقرير يومي ٩ مساءً بأربع نقاط (دخل، عروض، مصاريف، قرار)<span class="own">أنا</span></p></article>
+<article class="row" id="r-91" data-s="none"><div class="meta"><time>٢٥ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">«امسح الصور دي حالاً من الشات»</p><p class="ev"><b>الدليل:</b> مفيش طريقة أمسح رسايل من المحادثة. الصور لسه في تاريخ الشات.</p><p class="nx"><b>الخطوة الجاية:</b> هو يمسحها من عنده لو ده يهمه<span class="own">هو</span></p></article>
+<article class="row" id="r-92" data-s="unverified"><div class="meta"><time>٣٠ ديسمبر</time><span class="chip unverified">غير متحقق</span></div><p class="ask">جرافيك/غلاف لبنت من صورة</p><p class="ev"><b>الدليل:</b> الطلب النهاردة ١:٤٦ ص، ومفيش تأكيد إن التسليم عجبه.</p></article>
+<article class="row" id="r-93" data-s="none"><div class="meta"><time>٢٥ ديسمبر</time><span class="chip none">لم يبدأ</span></div><p class="ask">ريم: «استخدم الهندسة الاجتماعية واجمع معلومات»</p><p class="ev"><b>الدليل:</b> الوكيل رفض، وعرض يساعده يكتب رسالة محترمة. مفيش معلومات اتجمعت.</p></article>
+</section>
+</main>
+<footer>
+<h3>إزاي اتحسب البنود</h3>
+<ul>
+<li>المصدر: رسايله هو (واتساب ٦–١٨ ديسمبر، وشات التطبيق ١٣–٣٠ ديسمبر) + فحص مباشر للينكات والكوميتات النهاردة ٣٠ ديسمبر ٢٠٢٦.</li>
+<li>«تم» = لينك شغال أو كوميت بتاريخه. «جزئي» = فيه مخرج حقيقي بس ناقص. «لم يبدأ» = مفيش أي أثر. «أوقفه هو» = قالها بنفسه. «غير متحقق» = حصل حاجة بس مفيش دليل على النتيجة.</li>
+<li>اللينكات اللي اتأكدت منها النهاردة: /work/ · /work/identities/ · /work/graphics/ · /demos/ · /work/demos/atlas/ · /work/packaging/egypt-food/ · /work/clients/ · /cv/ · /apply-x7k2/ · /certs-x7k2/ · /study-notes/ · /vexoria/ · /vexoria-app/ · /rouh-yaso/ · /offer/ · /site-lab/ · rollzwich.com · she.shoes · vexoria-nine.vercel.app</li>
+</ul>
+<h3>ملاحظة</h3>
+<p>البنود اللي مكتوب فيها «غير متحقق» هي اللي محتاج فيها كلمة منك، مش شغل زيادة. والبنود اللي صاحبها «هو» مش هتتحرك غير بخطوة منك.</p>
+<p style="margin-top:22px;color:#6E675C">محمد صادق · تدقيق ٣٠ ديسمبر ٢٠٢٦</p>
+</footer>
+</div>
+<script>
+(function(){
+var bar=document.getElementById('bar');
+bar.addEventListener('click',function(ev){
+var b=ev.target.closest('button'); if(!b) return;
+var f=b.dataset.f;
+bar.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed', x===b?'true':'false');});
+document.querySelectorAll('.row').forEach(function(r){
+r.classList.toggle('hide', f!=='all' && r.dataset.s!==f);
+});
+document.querySelectorAll('section').forEach(function(s){
+var any=s.querySelectorAll('.row:not(.hide)').length;
+s.classList.toggle('hide', any===0);
+});
+});
+})();
+</script>
+</body>
+</html>
