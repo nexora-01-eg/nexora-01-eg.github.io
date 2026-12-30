@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>لوحة التحكم · محمد صادق</title>
+<meta name="description" content="كل حاجة في مكان واحد: شغل محمد صادق، منصات الشغل، التواصل، الأدوات، و108 ديمو حي.">
+<meta name="theme-color" content="#07060a">
+<meta property="og:title" content="لوحة التحكم · محمد صادق">
+<meta property="og:description" content="كل حاجة في مكان واحد: شغلك، منصات الشغل، التواصل، الأدوات، والديموهات الحية.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2307060a'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23e6cd97' font-family='sans-serif'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#07060a; --gold:#e6cd97; --gold2:#c9a96a; --cream:#f6efdd;
+  --ink:#efe9dd; --muted:#a29a8e; --line:rgba(230,205,151,.14);
+  --glass:rgba(255,255,255,.04);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);line-height:1.65;
+  font-family:"SF Arabic","Geeza Pro","Segoe UI","Noto Kufi Arabic",Tahoma,system-ui,-apple-system,sans-serif;
+  background-image:
+    radial-gradient(820px 460px at 88% -8%,rgba(230,205,151,.11),transparent 62%),
+    radial-gradient(680px 420px at 2% 2%,rgba(150,120,220,.07),transparent 60%),
+    radial-gradient(600px 400px at 50% 108%,rgba(230,205,151,.05),transparent 60%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px}
+/* header */
+header.top{position:sticky;top:0;z-index:30;backdrop-filter:blur(16px) saturate(130%);-webkit-backdrop-filter:blur(16px) saturate(130%);
+  background:linear-gradient(180deg,rgba(7,6,10,.92),rgba(7,6,10,.72));border-bottom:1px solid var(--line)}
+.topin{max-width:1060px;margin:0 auto;padding:14px 16px 12px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.mark{width:42px;height:42px;flex:0 0 42px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(150deg,rgba(230,205,151,.22),rgba(230,205,151,.05));border:1px solid rgba(230,205,151,.35);
+  color:var(--cream);font-weight:700;font-size:20px;box-shadow:0 6px 22px rgba(230,205,151,.10) inset}
+.brand h1{margin:0;font-size:1.12rem;letter-spacing:.2px;font-weight:700;
+  background:linear-gradient(180deg,var(--cream),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand p{margin:0;font-size:.76rem;color:var(--muted)}
+.search{flex:1 1 260px;position:relative;display:flex;align-items:center;gap:10px}
+.search input{width:100%;padding:12px 16px;border-radius:14px;border:1px solid var(--line);
+  background:rgba(255,255,255,.045);color:var(--ink);font:inherit;font-size:.92rem;outline:none;transition:.2s}
+.search input::placeholder{color:#7d766c}
+.search input:focus{border-color:rgba(230,205,151,.45);background:rgba(255,255,255,.07);box-shadow:0 0 0 3px rgba(230,205,151,.08)}
+#count{font-size:.72rem;color:var(--muted);white-space:nowrap;min-width:0}
+/* hero */
+.hero{padding:26px 0 6px}
+.hero h2{margin:0 0 6px;font-size:clamp(1.35rem,4.4vw,1.9rem);line-height:1.35;font-weight:700;color:var(--cream)}
+.hero p{margin:0;color:var(--muted);font-size:.92rem;max-width:56ch}
+/* actions */
+.actions{margin:18px 0 8px;border-radius:22px;padding:18px 18px 8px;
+  background:linear-gradient(160deg,rgba(230,205,151,.10),rgba(255,255,255,.02) 45%,rgba(255,255,255,.015));
+  border:1px solid rgba(230,205,151,.22);box-shadow:0 18px 50px -30px rgba(230,205,151,.45)}
+.actions h3{margin:0 0 4px;font-size:.95rem;color:var(--gold);letter-spacing:.3px;display:flex;align-items:center;gap:8px}
+.actions h3 .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.actions .lead{margin:0 0 12px;color:var(--muted);font-size:.8rem}
+.actions ol{list-style:none;margin:0;padding:0}
+.actions li{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid rgba(230,205,151,.10);flex-wrap:wrap}
+.actions li:first-child{border-top:0}
+.num{width:24px;height:24px;flex:0 0 24px;border-radius:9px;display:grid;place-items:center;font-size:.74rem;font-weight:700;
+  color:#1a1508;background:linear-gradient(150deg,var(--cream),var(--gold2));margin-top:2px}
+.atxt{flex:1 1 220px;min-width:0;display:block}
+.anm{display:block;font-weight:600;font-size:.92rem;color:var(--cream)}
+.ads{display:block;font-size:.79rem;color:var(--muted);line-height:1.55}
+.ago{display:inline-flex;align-items:center;gap:5px;font-size:.76rem;color:var(--gold);
+  border:1px solid rgba(230,205,151,.28);padding:5px 10px;border-radius:999px;white-space:nowrap;margin-top:2px;transition:.2s}
+.ago:hover{background:rgba(230,205,151,.12)}
+.ago .ar{width:12px;height:12px}
+/* groups */
+.group{padding:24px 0 4px}
+.group.hide{display:none}
+.ghead{display:flex;align-items:baseline;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.ghead h2{margin:0;font-size:1.02rem;font-weight:700;color:var(--cream);letter-spacing:.2px}
+.ghead h2::before{content:"";display:inline-block;width:16px;height:1px;background:var(--gold2);vertical-align:middle;margin-inline-end:9px;opacity:.8}
+.gsub{font-size:.76rem;color:var(--muted)}
+.gcount{font-size:.72rem;color:var(--gold2);opacity:.75;margin-inline-start:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:10px}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
+  border:1px solid var(--line);backdrop-filter:blur(12px) saturate(120%);-webkit-backdrop-filter:blur(12px) saturate(120%);
+  box-shadow:0 12px 34px -26px rgba(0,0,0,.9)}
+.item{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:16px;transition:transform .16s,border-color .16s,background .16s}
+.item:hover{transform:translateY(-2px);border-color:rgba(230,205,151,.42);background:linear-gradient(160deg,rgba(230,205,151,.11),rgba(255,255,255,.03))}
+.item.hide{display:none}
+.tile{width:34px;height:34px;flex:0 0 34px;border-radius:11px;display:grid;place-items:center;font-size:.92rem;font-weight:700;
+  color:var(--gold);background:rgba(230,205,151,.08);border:1px solid rgba(230,205,151,.20)}
+.txt{min-width:0;flex:1}
+.nm{display:block;font-size:.92rem;font-weight:600;color:var(--cream)}
+.ds{display:block;font-size:.77rem;color:var(--muted);line-height:1.5}
+.item .ar{width:14px;height:14px;flex:0 0 14px;color:var(--gold2);opacity:.55;transition:.2s}
+.item:hover .ar{opacity:1;transform:translateX(-2px)}
+.note{margin:12px 0 0;font-size:.78rem;color:var(--muted);line-height:1.7;
+  border-inline-start:2px solid rgba(230,205,151,.3);padding:2px 0 2px 12px;padding-inline-start:12px}
+/* demos */
+.chips{display:flex;gap:7px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none;-webkit-mask-image:linear-gradient(to left,#000 88%,rgba(0,0,0,.25));mask-image:linear-gradient(to left,#000 88%,rgba(0,0,0,.25))}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font:inherit;font-size:.76rem;color:var(--muted);background:rgba(255,255,255,.035);
+  border:1px solid var(--line);padding:6px 11px;border-radius:999px;cursor:pointer;transition:.16s}
+.chip b{font-weight:600;opacity:.65;margin-inline-start:2px}
+.chip:hover{color:var(--cream);border-color:rgba(230,205,151,.35)}
+.chip.on{color:#1a1508;background:linear-gradient(150deg,var(--cream),var(--gold2));border-color:transparent}
+.chip.on b{opacity:.75}
+.dlist{display:grid;gap:7px}
+.drow{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:13px;border:1px solid rgba(255,255,255,.055);
+  background:rgba(255,255,255,.025);transition:.15s}
+.drow:hover{border-color:rgba(230,205,151,.35);background:rgba(230,205,151,.07)}
+.drow.hide{display:none}
+.code{font-size:.68rem;font-weight:700;letter-spacing:.4px;color:var(--gold);background:rgba(230,205,151,.09);
+  border:1px solid rgba(230,205,151,.18);border-radius:7px;padding:3px 7px;flex:0 0 auto;font-variant-numeric:tabular-nums}
+.dtxt{min-width:0;flex:1}
+.dnm{display:block;font-size:.86rem;font-weight:600;color:var(--cream);direction:ltr;text-align:right;unicode-bidi:isolate}
+.dds{display:block;font-size:.75rem;color:var(--muted);line-height:1.5}
+.dcat{font-size:.68rem;color:#8d857a;white-space:nowrap;flex:0 0 auto}
+.more{margin:14px auto 0;display:block;font:inherit;font-size:.82rem;color:var(--gold);background:rgba(230,205,151,.07);
+  border:1px solid rgba(230,205,151,.28);padding:10px 20px;border-radius:999px;cursor:pointer;transition:.2s}
+.more:hover{background:rgba(230,205,151,.14)}
+.more.hide{display:none}
+.empty{display:none;padding:22px 4px;color:var(--muted);font-size:.86rem}
+.empty.on{display:block}
+footer{margin:34px 0 0;padding:20px 0 34px;border-top:1px solid var(--line);color:#7d766c;font-size:.75rem;
+  display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:var(--gold2)}
+section[id]{scroll-margin-top:96px}
+@media (min-width:900px){.search{max-width:430px;margin-inline-start:auto}}
+@media (max-width:560px){
+  .topin{padding:11px 14px 10px;gap:10px}
+  .brand p{font-size:.7rem}
+  .grid{grid-template-columns:1fr}
+  .dcat{display:none}
+  .actions{padding:15px 14px 6px;border-radius:18px}
+  .hero{padding:18px 0 2px}
+  .group{padding:20px 0 2px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="topin">
+    <div class="brand">
+      <div class="mark">م</div>
+      <div><h1>لوحة التحكم</h1><p>محمد صادق · كل حاجة في مكان واحد</p></div>
+    </div>
+    <div class="search">
+      <input id="q" type="search" inputmode="search" placeholder="دوّر: سي في، Fiverr، ملخصات…" aria-label="بحث">
+      <span id="count"></span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <h2>ابدأ من اللي واقف على نار.</h2>
+    <p>فوق أولوياتك دلوقتي، وتحتها كل حاجة بتستخدمها: شغلك، منصات الفلوس، التواصل، الأدوات، و108 ديمو حي.</p>
+  </div>
+
+  <section class="actions" aria-label="أولوياتك">
+    <h3><span class="dot"></span>أولوياتك دلوقتي</h3>
+    <p class="lead">الحاجات اللي مفتوحة على ناحيتك. كل واحدة وراها لينك.</p>
+    <ol>
+        <li data-s="امتحان بكرة الخميس 31/12 محاسبة المؤسسات المالية، من 2 لـ 4 العصر. راجع من صفحة المادة قبل ما تنام.">
+          <span class="num">1</span>
+          <span class="atxt"><span class="anm">امتحان بكرة الخميس 31/12</span><span class="ads">محاسبة المؤسسات المالية، من 2 لـ 4 العصر. راجع من صفحة المادة قبل ما تنام.</span></span>
+          <a class="ago" href="https://nexora-01-eg.github.io/study-notes/fi.html" target="_blank" rel="noopener">راجع المادة<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
+        </li>
+        <li data-s="توثيق Outlook الإرسال من mohamed_sadek07@outlook.com واقف لحد ما توثّق الحساب. من غير التوثيق مفيش إيميل بيطلع.">
+          <span class="num">2</span>
+          <span class="atxt"><span class="anm">توثيق Outlook</span><span class="ads">الإرسال من mohamed_sadek07@outlook.com واقف لحد ما توثّق الحساب. من غير التوثيق مفيش إيميل بيطلع.</span></span>
+          <a class="ago" href="https://outlook.live.com/mail/" target="_blank" rel="noopener">افتح البريد<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
+        </li>
+        <li data-s="توثيق Mostaql التقديم على المشاريع واقف لحد ما ترفع البطاقة والسيلفي. خمس عروض جاهزة مستنية.">
+          <span class="num">3</span>
+          <span class="atxt"><span class="anm">توثيق Mostaql</span><span class="ads">التقديم على المشاريع واقف لحد ما ترفع البطاقة والسيلفي. خمس عروض جاهزة مستنية.</span></span>
+          <a class="ago" href="https://mostaql.com/u/mohamedsadek01" target="_blank" rel="noopener">افتح الحساب<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
+        </li>
+        <li data-s="حذف توكن GitHub القديم التوكن اللي اسمه Repo خلص شغله، احذفه من الإعدادات.">
+          <span class="num">4</span>
+          <span class="atxt"><span class="anm">حذف توكن GitHub القديم</span><span class="ads">التوكن اللي اسمه Repo خلص شغله، احذفه من الإعدادات.</span></span>
+          <a class="ago" href="https://github.com/settings/tokens" target="_blank" rel="noopener">افتح التوكنز<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
+        </li>
+        <li data-s="وعد الـ48 ساعة صفحة العرض بتوعد بتسليم موقع 5 صفحات في 48 ساعة. أكّد إنك تقدر، أو نغيّر الوعد.">
+          <span class="num">5</span>
+          <span class="atxt"><span class="anm">وعد الـ48 ساعة</span><span class="ads">صفحة العرض بتوعد بتسليم موقع 5 صفحات في 48 ساعة. أكّد إنك تقدر، أو نغيّر الوعد.</span></span>
+          <a class="ago" href="https://nexora-01-eg.github.io/offer/" target="_blank" rel="noopener">شوف العرض<svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
+        </li>
+    </ol>
+  </section>
+
+    <section class="group" id="own" data-group>
+      <div class="ghead"><h2>حاجتك</h2><span class="gsub">موقعك وشغلك ودراستك</span><span class="gcount"></span></div>
+      <div class="grid">
+      <a class="item glass " href="https://nexora-01-eg.github.io/work/" target="_blank" rel="noopener" data-s="البرتفوليو شغلك كله: مشاريع، هويات، جرافيك وباكدجينج.">
+        <span class="tile">و</span>
+        <span class="txt"><span class="nm">البرتفوليو</span><span class="ds">شغلك كله: مشاريع، هويات، جرافيك وباكدجينج.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://nexora-01-eg.github.io/cv/" target="_blank" rel="noopener" data-s="السي في نسخة الويب، ومنها ملف PDF جاهز للإرسال.">
+        <span class="tile">س</span>
+        <span class="txt"><span class="nm">السي في</span><span class="ds">نسخة الويب، ومنها ملف PDF جاهز للإرسال.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://nexora-01-eg.github.io/study-notes/" target="_blank" rel="noopener" data-s="ملخصات الدراسة صفحة لكل مادة، ومراجعة ليلة الامتحان.">
+        <span class="tile">م</span>
+        <span class="txt"><span class="nm">ملخصات الدراسة</span><span class="ds">صفحة لكل مادة، ومراجعة ليلة الامتحان.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://nexora-01-eg.github.io/demos/" target="_blank" rel="noopener" data-s="جاليري الديموهات 108 ديمو حي في صفحة واحدة.">
+        <span class="tile">د</span>
+        <span class="txt"><span class="nm">جاليري الديموهات</span><span class="ds">108 ديمو حي في صفحة واحدة.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://nexora-01-eg.github.io/offer/" target="_blank" rel="noopener" data-s="صفحة العرض الباقات والأسعار اللي بتبعت للعملاء.">
+        <span class="tile">ع</span>
+        <span class="txt"><span class="nm">صفحة العرض</span><span class="ds">الباقات والأسعار اللي بتبعت للعملاء.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://nexora-01-eg.github.io/apply-x7k2/" target="_blank" rel="noopener" data-s="تراكر التقديم 226 وظيفة متابعة، ونسبة تطابق لكل واحدة.">
+        <span class="tile">ت</span>
+        <span class="txt"><span class="nm">تراكر التقديم</span><span class="ds">226 وظيفة متابعة، ونسبة تطابق لكل واحدة.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://nexora-01-eg.github.io/certs-x7k2/" target="_blank" rel="noopener" data-s="صفحة الشهادات 24 شهادة، أغلبها مجاني.">
+        <span class="tile">ش</span>
+        <span class="txt"><span class="nm">صفحة الشهادات</span><span class="ds">24 شهادة، أغلبها مجاني.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://nexora-01-eg.github.io/work/clients/" target="_blank" rel="noopener" data-s="مواقع العملاء 16 موقع عميل حي.">
+        <span class="tile">ع</span>
+        <span class="txt"><span class="nm">مواقع العملاء</span><span class="ds">16 موقع عميل حي.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://nexora-01-eg.github.io/site-lab/" target="_blank" rel="noopener" data-s="نسخة الموقع التانية نسخة تانية من الموقع، عربي وإنجليزي، فيها الأعمال والخدمات والمعمل.">
+        <span class="tile">ن</span>
+        <span class="txt"><span class="nm">نسخة الموقع التانية</span><span class="ds">نسخة تانية من الموقع، عربي وإنجليزي، فيها الأعمال والخدمات والمعمل.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      </div>
+    </section>
+
+    <section class="group" id="money" data-group>
+      <div class="ghead"><h2>الشغل والفلوس</h2><span class="gsub">منصات الفريلانس والوظايف</span><span class="gcount"></span></div>
+      <div class="grid">
+      <a class="item glass " href="https://mostaql.com/u/mohamedsadek01" target="_blank" rel="noopener" data-s="Mostaql حسابك موجود، والتقديم واقف لحد التوثيق.">
+        <span class="tile">M</span>
+        <span class="txt"><span class="nm">Mostaql</span><span class="ds">حسابك موجود، والتقديم واقف لحد التوثيق.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://khamsat.com/" target="_blank" rel="noopener" data-s="Khamsat خدمات صغيرة بالعربي.">
+        <span class="tile">K</span>
+        <span class="txt"><span class="nm">Khamsat</span><span class="ds">خدمات صغيرة بالعربي.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://www.freelancer.com/" target="_blank" rel="noopener" data-s="Freelancer مشاريع عالمية بمزاد.">
+        <span class="tile">F</span>
+        <span class="txt"><span class="nm">Freelancer</span><span class="ds">مشاريع عالمية بمزاد.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://www.fiverr.com/" target="_blank" rel="noopener" data-s="Fiverr خدمات جاهزة بسعر ثابت.">
+        <span class="tile">F</span>
+        <span class="txt"><span class="nm">Fiverr</span><span class="ds">خدمات جاهزة بسعر ثابت.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://www.upwork.com/" target="_blank" rel="noopener" data-s="Upwork مشاريع بالساعة أو بالمشروع.">
+        <span class="tile">U</span>
+        <span class="txt"><span class="nm">Upwork</span><span class="ds">مشاريع بالساعة أو بالمشروع.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://www.peopleperhour.com/" target="_blank" rel="noopener" data-s="PeoplePerHour مشاريع قصيرة للفريلانسر.">
+        <span class="tile">P</span>
+        <span class="txt"><span class="nm">PeoplePerHour</span><span class="ds">مشاريع قصيرة للفريلانسر.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://www.guru.com/" target="_blank" rel="noopener" data-s="Guru مشاريع تقنية وتصميم.">
+        <span class="tile">G</span>
+        <span class="txt"><span class="nm">Guru</span><span class="ds">مشاريع تقنية وتصميم.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://wuzzuf.net/" target="_blank" rel="noopener" data-s="Wuzzuf وظايف مصر، وتقديم مباشر.">
+        <span class="tile">W</span>
+        <span class="txt"><span class="nm">Wuzzuf</span><span class="ds">وظايف مصر، وتقديم مباشر.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://www.bayt.com/" target="_blank" rel="noopener" data-s="Bayt وظايف الخليج والشرق الأوسط.">
+        <span class="tile">B</span>
+        <span class="txt"><span class="nm">Bayt</span><span class="ds">وظايف الخليج والشرق الأوسط.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      </div>
+    </section>
+
+    <section class="group" id="comms" data-group>
+      <div class="ghead"><h2>التواصل</h2><span class="gsub">حساباتك</span><span class="gcount"></span></div>
+      <div class="grid">
+      <a class="item glass " href="https://wa.me/201000025168" target="_blank" rel="noopener" data-s="WhatsApp رقمك 01000025168، منه بتبعت للعملاء بنفسك.">
+        <span class="tile">W</span>
+        <span class="txt"><span class="nm">WhatsApp</span><span class="ds">رقمك 01000025168، منه بتبعت للعملاء بنفسك.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://outlook.live.com/mail/" target="_blank" rel="noopener" data-s="Outlook بريد التقديم: mohamed_sadek07@outlook.com">
+        <span class="tile">O</span>
+        <span class="txt"><span class="nm">Outlook</span><span class="ds">بريد التقديم: mohamed_sadek07@outlook.com</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://mail.google.com/" target="_blank" rel="noopener" data-s="Gmail الإيميل التاني.">
+        <span class="tile">G</span>
+        <span class="txt"><span class="nm">Gmail</span><span class="ds">الإيميل التاني.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://www.instagram.com/M.s.1.l/" target="_blank" rel="noopener" data-s="Instagram حسابك M.s.1.l.">
+        <span class="tile">I</span>
+        <span class="txt"><span class="nm">Instagram</span><span class="ds">حسابك M.s.1.l.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      <a class="item glass " href="https://github.com/nexora-01-eg" target="_blank" rel="noopener" data-s="GitHub nexora-01-eg، كل المواقع والديموهات.">
+        <span class="tile">G</span>
+        <span class="txt"><span class="nm">GitHub</span><span class="ds">nexora-01-eg، كل المواقع والديموهات.</span></span>
+        <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg>
+      </a>
+      </div>
+    </section>
+
+    <section class="group" id="tools" data-group>
+      <div class="ghead"><h2>الأدوات</h2><span class="gsub">اللي بتشتغل بيها</span><span class="gcount"></span></div>
+      <div class="grid">
+
+      </div>
+    </section>
+    <p class="note">اللوحة دي روابط بس. مفيش حاجة بتتبعت لوحدها من هنا: الإيميل والواتساب والبوستات محتاجة أداة أتمتة حقيقية زي n8n تشتغل على حساباتك، واللوحة بتجمع الروابط وتوري المفتوح.</p>
+
+    <section class="group" id="demos" data-group>
+      <div class="ghead"><h2>الديموهات الحية</h2><span class="gsub">كل ديمو بيشتغل من نفسه</span><span class="gcount"></span></div>
+      <div class="chips"><button class="chip on" data-cat="all">الكل <b>108</b></button><button class="chip" data-cat="medical">عيادات وصحة <b>27</b></button><button class="chip" data-cat="saas">منصات SaaS <b>14</b></button><button class="chip" data-cat="retail">متاجر وتجزئة <b>11</b></button><button class="chip" data-cat="services">خدمات <b>11</b></button><button class="chip" data-cat="logistics">لوجستيات <b>7</b></button><button class="chip" data-cat="apps">تطبيقات <b>7</b></button><button class="chip" data-cat="food">مطاعم وأكل <b>6</b></button><button class="chip" data-cat="education">تعليم <b>6</b></button><button class="chip" data-cat="beauty">بيوتي <b>5</b></button><button class="chip" data-cat="fitness">رياضة <b>4</b></button><button class="chip" data-cat="travel">سفر <b>4</b></button><button class="chip" data-cat="realestate">عقارات <b>4</b></button><button class="chip" data-cat="law">قانون <b>2</b></button></div>
+      <div class="dlist" id="dlist">
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR111%20-%20Wren%20Clinic%20Landing/" target="_blank" rel="noopener" data-s="MR111 Wren Clinic Landing لاندنج عيادة رعاية أولية بحجز واستشارة. عيادات وصحة" data-cat="medical">
+          <span class="code">MR111</span>
+          <span class="dtxt"><span class="dnm">Wren Clinic Landing</span><span class="dds">لاندنج عيادة رعاية أولية بحجز واستشارة.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR14%20-%20Auravita%20Patient%20Portal/" target="_blank" rel="noopener" data-s="MR14 Auravita Patient Portal بوابة مريض: ملفك الطبي كله في مكان واحد. عيادات وصحة" data-cat="medical">
+          <span class="code">MR14</span>
+          <span class="dtxt"><span class="dnm">Auravita Patient Portal</span><span class="dds">بوابة مريض: ملفك الطبي كله في مكان واحد.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR18%20-%20Clinic%20Os/" target="_blank" rel="noopener" data-s="MR18 Clinic Os نظام إدارة عيادات: مواعيد وملفات مرضى وفواتير وتأمين. عيادات وصحة" data-cat="medical">
+          <span class="code">MR18</span>
+          <span class="dtxt"><span class="dnm">Clinic Os</span><span class="dds">نظام إدارة عيادات: مواعيد وملفات مرضى وفواتير وتأمين.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR26%20-%20Doctor%20Demos/" target="_blank" rel="noopener" data-s="MR26 Doctor Demos دليل أطباء بالبحث والحجز في دقيقتين. عيادات وصحة" data-cat="medical">
+          <span class="code">MR26</span>
+          <span class="dtxt"><span class="dnm">Doctor Demos</span><span class="dds">دليل أطباء بالبحث والحجز في دقيقتين.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR31%20-%20Enamel%20Dental%20Dashboard/" target="_blank" rel="noopener" data-s="MR31 Enamel Dental Dashboard لوحة إدارة عيادة أسنان على شاشة واحدة. عيادات وصحة" data-cat="medical">
+          <span class="code">MR31</span>
+          <span class="dtxt"><span class="dnm">Enamel Dental Dashboard</span><span class="dds">لوحة إدارة عيادة أسنان على شاشة واحدة.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR32%20-%20Eyadaty%20Solo%20Practice/" target="_blank" rel="noopener" data-s="MR32 Eyadaty Solo Practice موقع عيادة عيون لطبيب منفرد بملف مريض من سنين. عيادات وصحة" data-cat="medical">
+          <span class="code">MR32</span>
+          <span class="dtxt"><span class="dnm">Eyadaty Solo Practice</span><span class="dds">موقع عيادة عيون لطبيب منفرد بملف مريض من سنين.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR38%20-%20Froui%20Clinic%20Saas/" target="_blank" rel="noopener" data-s="MR38 Froui Clinic Saas منصة SaaS لإدارة العيادات: مواعيد وفواتير وتقارير. عيادات وصحة" data-cat="medical">
+          <span class="code">MR38</span>
+          <span class="dtxt"><span class="dnm">Froui Clinic Saas</span><span class="dds">منصة SaaS لإدارة العيادات: مواعيد وفواتير وتقارير.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR4%20-%20Al%20Attar%20Pharmacy%20Dashboard/" target="_blank" rel="noopener" data-s="MR4 Al Attar Pharmacy Dashboard لوحة مخزون الصيدلية وتنبيهات النواقص. عيادات وصحة" data-cat="medical">
+          <span class="code">MR4</span>
+          <span class="dtxt"><span class="dnm">Al Attar Pharmacy Dashboard</span><span class="dds">لوحة مخزون الصيدلية وتنبيهات النواقص.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR40%20-%20Haraka%20Physio%20App/" target="_blank" rel="noopener" data-s="MR40 Haraka Physio App تطبيق علاج طبيعي بتمارين وتتبع تقدم بالأرقام. عيادات وصحة" data-cat="medical">
+          <span class="code">MR40</span>
+          <span class="dtxt"><span class="dnm">Haraka Physio App</span><span class="dds">تطبيق علاج طبيعي بتمارين وتتبع تقدم بالأرقام.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR42%20-%20Ibtisama%20App/" target="_blank" rel="noopener" data-s="MR42 Ibtisama App عيادة أسنان بأسعار معلنة وحجز أونلاين في ٣٠ ثانية. عيادات وصحة" data-cat="medical">
+          <span class="code">MR42</span>
+          <span class="dtxt"><span class="dnm">Ibtisama App</span><span class="dds">عيادة أسنان بأسعار معلنة وحجز أونلاين في ٣٠ ثانية.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR45%20-%20Lamha%20Optician%20App/" target="_blank" rel="noopener" data-s="MR45 Lamha Optician App تطبيق نظارات: اعرف مقاس نظارتك من الموبايل. عيادات وصحة" data-cat="medical">
+          <span class="code">MR45</span>
+          <span class="dtxt"><span class="dnm">Lamha Optician App</span><span class="dds">تطبيق نظارات: اعرف مقاس نظارتك من الموبايل.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR5%20-%20Alief%20Vet%20Clinic/" target="_blank" rel="noopener" data-s="MR5 Alief Vet Clinic موقع عيادة بيطرية بحجز وخدمات. عيادات وصحة" data-cat="medical">
+          <span class="code">MR5</span>
+          <span class="dtxt"><span class="dnm">Alief Vet Clinic</span><span class="dds">موقع عيادة بيطرية بحجز وخدمات.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR55%20-%20Medcore%20Hospital%20Dashboard/" target="_blank" rel="noopener" data-s="MR55 Medcore Hospital Dashboard لوحة مستشفى: أقسام وأسرّة ومؤشرات على شاشة واحدة. عيادات وصحة" data-cat="medical">
+          <span class="code">MR55</span>
+          <span class="dtxt"><span class="dnm">Medcore Hospital Dashboard</span><span class="dds">لوحة مستشفى: أقسام وأسرّة ومؤشرات على شاشة واحدة.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR56%20-%20Medflow%20Booking%20Platform/" target="_blank" rel="noopener" data-s="MR56 Medflow Booking Platform منصة حجز عند الدكتور في ٣٠ ثانية. عيادات وصحة" data-cat="medical">
+          <span class="code">MR56</span>
+          <span class="dtxt"><span class="dnm">Medflow Booking Platform</span><span class="dds">منصة حجز عند الدكتور في ٣٠ ثانية.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR57%20-%20Medical%20Bi%20Platform/" target="_blank" rel="noopener" data-s="MR57 Medical Bi Platform تقارير BI طبية وأرقام المستشفى في لوحة واحدة. عيادات وصحة" data-cat="medical">
+          <span class="code">MR57</span>
+          <span class="dtxt"><span class="dnm">Medical Bi Platform</span><span class="dds">تقارير BI طبية وأرقام المستشفى في لوحة واحدة.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR58%20-%20Medical%20Crm%20Platform/" target="_blank" rel="noopener" data-s="MR58 Medical Crm Platform CRM طبي يتابع رحلة كل مريض. عيادات وصحة" data-cat="medical">
+          <span class="code">MR58</span>
+          <span class="dtxt"><span class="dnm">Medical Crm Platform</span><span class="dds">CRM طبي يتابع رحلة كل مريض.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR6%20-%20Apotheca%20Pharmacy%20Pos/" target="_blank" rel="noopener" data-s="MR6 Apotheca Pharmacy Pos كاشير صيدلية بواجهة تفهم الدوا. عيادات وصحة" data-cat="medical">
+          <span class="code">MR6</span>
+          <span class="dtxt"><span class="dnm">Apotheca Pharmacy Pos</span><span class="dds">كاشير صيدلية بواجهة تفهم الدوا.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR60%20-%20Meridian%20Diagnostics/" target="_blank" rel="noopener" data-s="MR60 Meridian Diagnostics موقع معمل تحاليل بنتيجة في ٤ ساعات. عيادات وصحة" data-cat="medical">
+          <span class="code">MR60</span>
+          <span class="dtxt"><span class="dnm">Meridian Diagnostics</span><span class="dds">موقع معمل تحاليل بنتيجة في ٤ ساعات.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR61%20-%20Meridian%20Health/" target="_blank" rel="noopener" data-s="MR61 Meridian Health مجموعة طبية بملف مريض واحد لكل الفروع. عيادات وصحة" data-cat="medical">
+          <span class="code">MR61</span>
+          <span class="dtxt"><span class="dnm">Meridian Health</span><span class="dds">مجموعة طبية بملف مريض واحد لكل الفروع.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR75%20-%20Nilecare%20Claims%20Portal/" target="_blank" rel="noopener" data-s="MR75 Nilecare Claims Portal بوابة مطالبات تأمين طبي من غير ورق. عيادات وصحة" data-cat="medical">
+          <span class="code">MR75</span>
+          <span class="dtxt"><span class="dnm">Nilecare Claims Portal</span><span class="dds">بوابة مطالبات تأمين طبي من غير ورق.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR81%20-%20Pulse%20Icu%20Monitoring/" target="_blank" rel="noopener" data-s="MR81 Pulse Icu Monitoring شاشة متابعة العناية المركزة لايف. عيادات وصحة" data-cat="medical">
+          <span class="code">MR81</span>
+          <span class="dtxt"><span class="dnm">Pulse Icu Monitoring</span><span class="dds">شاشة متابعة العناية المركزة لايف.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR85%20-%20Rafiq%20Veterinary%20Clinic/" target="_blank" rel="noopener" data-s="MR85 Rafiq Veterinary Clinic عيادة بيطرية بملف لكل حيوان ومتابعة من أول كشف. عيادات وصحة" data-cat="medical">
+          <span class="code">MR85</span>
+          <span class="dtxt"><span class="dnm">Rafiq Veterinary Clinic</span><span class="dds">عيادة بيطرية بملف لكل حيوان ومتابعة من أول كشف.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR93%20-%20Shifaa%20Pharmacy/" target="_blank" rel="noopener" data-s="MR93 Shifaa Pharmacy صيدلية أونلاين بتوصيل الدوا للبيت في ساعة. عيادات وصحة" data-cat="medical">
+          <span class="code">MR93</span>
+          <span class="dtxt"><span class="dnm">Shifaa Pharmacy</span><span class="dds">صيدلية أونلاين بتوصيل الدوا للبيت في ساعة.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-medical/MR99%20-%20Tawazun%20Nutrition%20App/" target="_blank" rel="noopener" data-s="MR99 Tawazun Nutrition App تطبيق تغذية يبني أكل يناسب جسمك ووقتك. عيادات وصحة" data-cat="medical">
+          <span class="code">MR99</span>
+          <span class="dtxt"><span class="dnm">Tawazun Nutrition App</span><span class="dds">تطبيق تغذية يبني أكل يناسب جسمك ووقتك.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR91%20-%20Selim/" target="_blank" rel="noopener" data-s="MR91 Selim سليم: باقات فحص دوري وتحاليل منزلية. عيادات وصحة" data-cat="medical">
+          <span class="code">MR91</span>
+          <span class="dtxt"><span class="dnm">Selim</span><span class="dds">سليم: باقات فحص دوري وتحاليل منزلية.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR33%20-%20Falcon%20Ems%20Dispatch/" target="_blank" rel="noopener" data-s="MR33 Falcon Ems Dispatch فالكون: إسعاف خاص ونقل مرضى وتغطية طبية للفعاليات. عيادات وصحة" data-cat="medical">
+          <span class="code">MR33</span>
+          <span class="dtxt"><span class="dnm">Falcon Ems Dispatch</span><span class="dds">فالكون: إسعاف خاص ونقل مرضى وتغطية طبية للفعاليات.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR65%20-%20Mu3eenak%20Equipment%20Rental/" target="_blank" rel="noopener" data-s="MR65 Mu3eenak Equipment Rental معينك: استشارة طبية بالفيديو مع أطباء في كل التخصصات. عيادات وصحة" data-cat="medical">
+          <span class="code">MR65</span>
+          <span class="dtxt"><span class="dnm">Mu3eenak Equipment Rental</span><span class="dds">معينك: استشارة طبية بالفيديو مع أطباء في كل التخصصات.</span></span>
+          <span class="dcat">عيادات وصحة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR1%20-%20Adl%20Law%20Firm/" target="_blank" rel="noopener" data-s="MR1 Adl Law Firm موقع مكتب محاماة: شركات وعقود ومنازعات وتحكيم تجاري. قانون" data-cat="law">
+          <span class="code">MR1</span>
+          <span class="dtxt"><span class="dnm">Adl Law Firm</span><span class="dds">موقع مكتب محاماة: شركات وعقود ومنازعات وتحكيم تجاري.</span></span>
+          <span class="dcat">قانون</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR49%20-%20Law%20Firm%20Os/" target="_blank" rel="noopener" data-s="MR49 Law Firm Os موقع مكتب محاماة كبير بخدماته وقضاياه منذ ١٩٩٨. قانون" data-cat="law">
+          <span class="code">MR49</span>
+          <span class="dtxt"><span class="dnm">Law Firm Os</span><span class="dds">موقع مكتب محاماة كبير بخدماته وقضاياه منذ ١٩٩٨.</span></span>
+          <span class="dcat">قانون</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR15%20-%20Barber%20Brand%20System/" target="_blank" rel="noopener" data-s="MR15 Barber Brand System دليل هوية كاملة لعلامة حلاقة: شعار وألوان وخطوط وتطبيقات. بيوتي" data-cat="beauty">
+          <span class="code">MR15</span>
+          <span class="dtxt"><span class="dnm">Barber Brand System</span><span class="dds">دليل هوية كاملة لعلامة حلاقة: شعار وألوان وخطوط وتطبيقات.</span></span>
+          <span class="dcat">بيوتي</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR16%20-%20Barber%20Empire/" target="_blank" rel="noopener" data-s="MR16 Barber Empire موقع حلاقة رجالية بثلاث فروع، بأسعار واضحة وحجز أونلاين. بيوتي" data-cat="beauty">
+          <span class="code">MR16</span>
+          <span class="dtxt"><span class="dnm">Barber Empire</span><span class="dds">موقع حلاقة رجالية بثلاث فروع، بأسعار واضحة وحجز أونلاين.</span></span>
+          <span class="dcat">بيوتي</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR29%20-%20El%20Osta%20Barbershop%20App/" target="_blank" rel="noopener" data-s="MR29 El Osta Barbershop App تطبيق حجز حلاق: ميعادك محجوز، وطابور الفرع لايف، ونقاط ولاء. بيوتي" data-cat="beauty">
+          <span class="code">MR29</span>
+          <span class="dtxt"><span class="dnm">El Osta Barbershop App</span><span class="dds">تطبيق حجز حلاق: ميعادك محجوز، وطابور الفرع لايف، ونقاط ولاء.</span></span>
+          <span class="dcat">بيوتي</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR47%20-%20Lamsa%20Salon%20Dashboard/" target="_blank" rel="noopener" data-s="MR47 Lamsa Salon Dashboard لوحة إدارة صالون: مواعيد اليوم وإيراد الأسبوع وأداء الفريق. بيوتي" data-cat="beauty">
+          <span class="code">MR47</span>
+          <span class="dtxt"><span class="dnm">Lamsa Salon Dashboard</span><span class="dds">لوحة إدارة صالون: مواعيد اليوم وإيراد الأسبوع وأداء الفريق.</span></span>
+          <span class="dcat">بيوتي</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR89%20-%20Saloni%20Salon%20Manager/" target="_blank" rel="noopener" data-s="MR89 Saloni Salon Manager نظام صالون كامل: مواعيد وإيراد وعمولات ومتابعة العميلات. بيوتي" data-cat="beauty">
+          <span class="code">MR89</span>
+          <span class="dtxt"><span class="dnm">Saloni Salon Manager</span><span class="dds">نظام صالون كامل: مواعيد وإيراد وعمولات ومتابعة العميلات.</span></span>
+          <span class="dcat">بيوتي</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/demos/MR113%20-%20Rawq%20Coffee%20House/" target="_blank" rel="noopener" data-s="MR113 Rawq Coffee House رَوق: مفهوم تجريبي لمقهى قهوة مختصة بمنيو عربي وأسعار توضيحية. مطاعم وأكل" data-cat="food">
+          <span class="code">MR113</span>
+          <span class="dtxt"><span class="dnm">Rawq Coffee House</span><span class="dds">رَوق: مفهوم تجريبي لمقهى قهوة مختصة بمنيو عربي وأسعار توضيحية.</span></span>
+          <span class="dcat">مطاعم وأكل</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-food/MR44%20-%20Kitchen%20Board/" target="_blank" rel="noopener" data-s="MR44 Kitchen Board كيتشن بورد: شاشة مطبخ (KDS) بتعرض الطلبات على الشيف. مطاعم وأكل" data-cat="food">
+          <span class="code">MR44</span>
+          <span class="dtxt"><span class="dnm">Kitchen Board</span><span class="dds">كيتشن بورد: شاشة مطبخ (KDS) بتعرض الطلبات على الشيف.</span></span>
+          <span class="dcat">مطاعم وأكل</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-food/MR59%20-%20Menu%20Pizza%20Slice/" target="_blank" rel="noopener" data-s="MR59 Menu Pizza Slice بيتزا سلايس: بيتزا إيطالية بعجينة مخمرة ٤٨ ساعة. مطاعم وأكل" data-cat="food">
+          <span class="code">MR59</span>
+          <span class="dtxt"><span class="dnm">Menu Pizza Slice</span><span class="dds">بيتزا سلايس: بيتزا إيطالية بعجينة مخمرة ٤٨ ساعة.</span></span>
+          <span class="dcat">مطاعم وأكل</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-food/MR82%20-%20Qors%20Bakery%20App/" target="_blank" rel="noopener" data-s="MR82 Qors Bakery App قرص: مخبوزات وخبز بلدي وكيك يومي. مطاعم وأكل" data-cat="food">
+          <span class="code">MR82</span>
+          <span class="dtxt"><span class="dnm">Qors Bakery App</span><span class="dds">قرص: مخبوزات وخبز بلدي وكيك يومي.</span></span>
+          <span class="dcat">مطاعم وأكل</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-food/MR97%20-%20Tabaq%20Restaurant%20App/" target="_blank" rel="noopener" data-s="MR97 Tabaq Restaurant App طبق: أكل بيتي مصري — مشويات وطواجن وكشري. مطاعم وأكل" data-cat="food">
+          <span class="code">MR97</span>
+          <span class="dtxt"><span class="dnm">Tabaq Restaurant App</span><span class="dds">طبق: أكل بيتي مصري — مشويات وطواجن وكشري.</span></span>
+          <span class="dcat">مطاعم وأكل</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/demos/MR114%20-%20Sufra%20QR%20Menu/" target="_blank" rel="noopener" data-s="MR114 Sufra QR Menu سُفرة: منيو مطعم عربي للموبايل مع تصفية أصناف وسلة وملخص قابل للنسخ. مطاعم وأكل" data-cat="food">
+          <span class="code">MR114</span>
+          <span class="dtxt"><span class="dnm">Sufra QR Menu</span><span class="dds">سُفرة: منيو مطعم عربي للموبايل مع تصفية أصناف وسلة وملخص قابل للنسخ.</span></span>
+          <span class="dcat">مطاعم وأكل</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR27%20-%20Dorosi%20Tutor%20Manager/" target="_blank" rel="noopener" data-s="MR27 Dorosi Tutor Manager إدارة مجموعات الدروس والحضور والأقساط للمدرّس الخاص. تعليم" data-cat="education">
+          <span class="code">MR27</span>
+          <span class="dtxt"><span class="dnm">Dorosi Tutor Manager</span><span class="dds">إدارة مجموعات الدروس والحضور والأقساط للمدرّس الخاص.</span></span>
+          <span class="dcat">تعليم</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR28%20-%20Dros/" target="_blank" rel="noopener" data-s="MR28 Dros نظام سنتر: حضور ومدفوعات وامتحانات وتقرير أسبوعي لولي الأمر. تعليم" data-cat="education">
+          <span class="code">MR28</span>
+          <span class="dtxt"><span class="dnm">Dros</span><span class="dds">نظام سنتر: حضور ومدفوعات وامتحانات وتقرير أسبوعي لولي الأمر.</span></span>
+          <span class="dcat">تعليم</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR50%20-%20Loghaty%20Language%20Institute/" target="_blank" rel="noopener" data-s="MR50 Loghaty Language Institute موقع معهد لغات بمستويات CEFR واختبار تحديد مستوى مجاني. تعليم" data-cat="education">
+          <span class="code">MR50</span>
+          <span class="dtxt"><span class="dnm">Loghaty Language Institute</span><span class="dds">موقع معهد لغات بمستويات CEFR واختبار تحديد مستوى مجاني.</span></span>
+          <span class="dcat">تعليم</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR52%20-%20Manhaj%20Elearning%20Platform/" target="_blank" rel="noopener" data-s="MR52 Manhaj Elearning Platform منصة كورسات أونلاين بمسارات مرتبة واختبارات وشهادة. تعليم" data-cat="education">
+          <span class="code">MR52</span>
+          <span class="dtxt"><span class="dnm">Manhaj Elearning Platform</span><span class="dds">منصة كورسات أونلاين بمسارات مرتبة واختبارات وشهادة.</span></span>
+          <span class="dcat">تعليم</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR70%20-%20Nagham%20Academy/" target="_blank" rel="noopener" data-s="MR70 Nagham Academy أكاديمية نغم: دروس بيانو وجيتار وعود وغناء. تعليم" data-cat="education">
+          <span class="code">MR70</span>
+          <span class="dtxt"><span class="dnm">Nagham Academy</span><span class="dds">أكاديمية نغم: دروس بيانو وجيتار وعود وغناء.</span></span>
+          <span class="dcat">تعليم</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR76%20-%20Nuboogh%20Tutor%20App/" target="_blank" rel="noopener" data-s="MR76 Nuboogh Tutor App نبوغ: تطبيق دروس خصوصية يدوّر على مدرّس حسب المادة. تعليم" data-cat="education">
+          <span class="code">MR76</span>
+          <span class="dtxt"><span class="dnm">Nuboogh Tutor App</span><span class="dds">نبوغ: تطبيق دروس خصوصية يدوّر على مدرّس حسب المادة.</span></span>
+          <span class="dcat">تعليم</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR43%20-%20Iron%20Coach%20Gym%20Manager/" target="_blank" rel="noopener" data-s="MR43 Iron Coach Gym Manager إدارة اشتراكات الجيم والتجديدات والحضور بالباركود. رياضة" data-cat="fitness">
+          <span class="code">MR43</span>
+          <span class="dtxt"><span class="dnm">Iron Coach Gym Manager</span><span class="dds">إدارة اشتراكات الجيم والتجديدات والحضور بالباركود.</span></span>
+          <span class="dcat">رياضة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR67%20-%20Nabd%20Fitness/" target="_blank" rel="noopener" data-s="MR67 Nabd Fitness نبض: جيم وحصص جماعية في مصر الجديدة. رياضة" data-cat="fitness">
+          <span class="code">MR67</span>
+          <span class="dtxt"><span class="dnm">Nabd Fitness</span><span class="dds">نبض: جيم وحصص جماعية في مصر الجديدة.</span></span>
+          <span class="dcat">رياضة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR68%20-%20Nabd%20Gym%20Dashboard/" target="_blank" rel="noopener" data-s="MR68 Nabd Gym Dashboard لوحة إدارة جيم: أعضاء نشطين واشتراكات. رياضة" data-cat="fitness">
+          <span class="code">MR68</span>
+          <span class="dtxt"><span class="dnm">Nabd Gym Dashboard</span><span class="dds">لوحة إدارة جيم: أعضاء نشطين واشتراكات.</span></span>
+          <span class="dcat">رياضة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-education-fitness/MR69%20-%20Nadi%20Fit/" target="_blank" rel="noopener" data-s="MR69 Nadi Fit نادي فِت: استوديو حصص جماعية في المعادي. رياضة" data-cat="fitness">
+          <span class="code">MR69</span>
+          <span class="dtxt"><span class="dnm">Nadi Fit</span><span class="dds">نادي فِت: استوديو حصص جماعية في المعادي.</span></span>
+          <span class="dcat">رياضة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR30%20-%20Elegance%20Boutique/" target="_blank" rel="noopener" data-s="MR30 Elegance Boutique بوتيك عبايات وسواريه بأسعار معلنة ومقاسات واستبدال ١٤ يوم. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR30</span>
+          <span class="dtxt"><span class="dnm">Elegance Boutique</span><span class="dds">بوتيك عبايات وسواريه بأسعار معلنة ومقاسات واستبدال ١٤ يوم.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR83%20-%20Qumasha%20Boutique%20App/" target="_blank" rel="noopener" data-s="MR83 Qumasha Boutique App تطبيق بوتيك يعرض المقاسات المتاحة لكل قطعة ويطلب من الموبايل. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR83</span>
+          <span class="dtxt"><span class="dnm">Qumasha Boutique App</span><span class="dds">تطبيق بوتيك يعرض المقاسات المتاحة لكل قطعة ويطلب من الموبايل.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR12%20-%20Attar%20Al%20Sharq/" target="_blank" rel="noopener" data-s="MR12 Attar Al Sharq متجر عطور شرقية بأسعار معلنة وتوصيل لكل المحافظات. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR12</span>
+          <span class="dtxt"><span class="dnm">Attar Al Sharq</span><span class="dds">متجر عطور شرقية بأسعار معلنة وتوصيل لكل المحافظات.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR13%20-%20AURA/" target="_blank" rel="noopener" data-s="MR13 AURA متجر إضاءة ذكية تتوصل بالواي فاي وتتحكم فيها من الموبايل. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR13</span>
+          <span class="dtxt"><span class="dnm">AURA</span><span class="dds">متجر إضاءة ذكية تتوصل بالواي فاي وتتحكم فيها من الموبايل.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR100%20-%20Tijara%20Global/" target="_blank" rel="noopener" data-s="MR100 Tijara Global موقع استيراد وتصدير: توريد من الصين وتركيا وتخليص جمركي. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR100</span>
+          <span class="dtxt"><span class="dnm">Tijara Global</span><span class="dds">موقع استيراد وتصدير: توريد من الصين وتركيا وتخليص جمركي.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR106%20-%20Warsha/" target="_blank" rel="noopener" data-s="MR106 Warsha ورشة تصنيع معادن: قص ليزر وثني ولحام وتشطيب. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR106</span>
+          <span class="dtxt"><span class="dnm">Warsha</span><span class="dds">ورشة تصنيع معادن: قص ليزر وثني ولحام وتشطيب.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR94%20-%20Showroom%20Elite/" target="_blank" rel="noopener" data-s="MR94 Showroom Elite Showroom Elite: معرض سيارات فاخرة مستعملة. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR94</span>
+          <span class="dtxt"><span class="dnm">Showroom Elite</span><span class="dds">Showroom Elite: معرض سيارات فاخرة مستعملة.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR11%20-%20Athasy%20Furniture%20Store/" target="_blank" rel="noopener" data-s="MR11 Athasy Furniture Store أثاثي: كنبات وطاولات وغرف نوم من ورش مصرية. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR11</span>
+          <span class="dtxt"><span class="dnm">Athasy Furniture Store</span><span class="dds">أثاثي: كنبات وطاولات وغرف نوم من ورش مصرية.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR39%20-%20Grocery%20Pos/" target="_blank" rel="noopener" data-s="MR39 Grocery Pos جروسي بوز: نقطة بيع سريعة للسوبرماركت بالباركود. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR39</span>
+          <span class="dtxt"><span class="dnm">Grocery Pos</span><span class="dds">جروسي بوز: نقطة بيع سريعة للسوبرماركت بالباركود.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR9%20-%20Arabeytak%20Car%20Marketplace/" target="_blank" rel="noopener" data-s="MR9 Arabeytak Car Marketplace عربيتك: سوق سيارات مستعملة بفحص ١٢٠ نقطة. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR9</span>
+          <span class="dtxt"><span class="dnm">Arabeytak Car Marketplace</span><span class="dds">عربيتك: سوق سيارات مستعملة بفحص ١٢٠ نقطة.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR96%20-%20Supermart/" target="_blank" rel="noopener" data-s="MR96 Supermart سوبرمارت: بقالة وألبان وخضار بأسعار السوق. متاجر وتجزئة" data-cat="retail">
+          <span class="code">MR96</span>
+          <span class="dtxt"><span class="dnm">Supermart</span><span class="dds">سوبرمارت: بقالة وألبان وخضار بأسعار السوق.</span></span>
+          <span class="dcat">متاجر وتجزئة</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR109%20-%20Wasalha%20Logistics%20Dashboard/" target="_blank" rel="noopener" data-s="MR109 Wasalha Logistics Dashboard وصلها: نظام واحد لإدارة الشحنات. لوجستيات" data-cat="logistics">
+          <span class="code">MR109</span>
+          <span class="dtxt"><span class="dnm">Wasalha Logistics Dashboard</span><span class="dds">وصلها: نظام واحد لإدارة الشحنات.</span></span>
+          <span class="dcat">لوجستيات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR22%20-%20Daqeeqa%20Quickcommerce%20App/" target="_blank" rel="noopener" data-s="MR22 Daqeeqa Quickcommerce App دقيقة: توصيل بقالة وصيدلية وطلباتك اليومية في ٣٠ دقيقة. لوجستيات" data-cat="logistics">
+          <span class="code">MR22</span>
+          <span class="dtxt"><span class="dnm">Daqeeqa Quickcommerce App</span><span class="dds">دقيقة: توصيل بقالة وصيدلية وطلباتك اليومية في ٣٠ دقيقة.</span></span>
+          <span class="dcat">لوجستيات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR24%20-%20Delivery%20Os%20Presentation/" target="_blank" rel="noopener" data-s="MR24 Delivery Os Presentation عرض تقديمي لنظام تشغيل شركات التوصيل. لوجستيات" data-cat="logistics">
+          <span class="code">MR24</span>
+          <span class="dtxt"><span class="dnm">Delivery Os Presentation</span><span class="dds">عرض تقديمي لنظام تشغيل شركات التوصيل.</span></span>
+          <span class="dcat">لوجستيات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR25%20-%20Delivery%20System/" target="_blank" rel="noopener" data-s="MR25 Delivery System لوحة إدارة لعمليات التوصيل وتوزيع الطلبات. لوجستيات" data-cat="logistics">
+          <span class="code">MR25</span>
+          <span class="dtxt"><span class="dnm">Delivery System</span><span class="dds">لوحة إدارة لعمليات التوصيل وتوزيع الطلبات.</span></span>
+          <span class="dcat">لوجستيات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR71%20-%20Naklety%20Moving%20Logistics/" target="_blank" rel="noopener" data-s="MR71 Naklety Moving Logistics نقلتي: نقل أثاث وتغليف داخل القاهرة وبين المحافظات. لوجستيات" data-cat="logistics">
+          <span class="code">MR71</span>
+          <span class="dtxt"><span class="dnm">Naklety Moving Logistics</span><span class="dds">نقلتي: نقل أثاث وتغليف داخل القاهرة وبين المحافظات.</span></span>
+          <span class="dcat">لوجستيات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR72%20-%20Naqel%20Logistics/" target="_blank" rel="noopener" data-s="MR72 Naqel Logistics ناقل: شحن بري وتوزيع ومخازن. لوجستيات" data-cat="logistics">
+          <span class="code">MR72</span>
+          <span class="dtxt"><span class="dnm">Naqel Logistics</span><span class="dds">ناقل: شحن بري وتوزيع ومخازن.</span></span>
+          <span class="dcat">لوجستيات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR73%20-%20Naql%20Express/" target="_blank" rel="noopener" data-s="MR73 Naql Express نقل إكسبرس: شحن سريع للطرود والمستندات. لوجستيات" data-cat="logistics">
+          <span class="code">MR73</span>
+          <span class="dtxt"><span class="dnm">Naql Express</span><span class="dds">نقل إكسبرس: شحن سريع للطرود والمستندات.</span></span>
+          <span class="dcat">لوجستيات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR77%20-%20Nuzul%20Hotel/" target="_blank" rel="noopener" data-s="MR77 Nuzul Hotel بيت ضيافة بوتيك في أسوان على كورنيش النيل. سفر" data-cat="travel">
+          <span class="code">MR77</span>
+          <span class="dtxt"><span class="dnm">Nuzul Hotel</span><span class="dds">بيت ضيافة بوتيك في أسوان على كورنيش النيل.</span></span>
+          <span class="dcat">سفر</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR86%20-%20Rehlaty%20Travel%20Agency/" target="_blank" rel="noopener" data-s="MR86 Rehlaty Travel Agency وكالة سفر برحلات مصر وإسطنبول وجورجيا بأسعار بالجنيه. سفر" data-cat="travel">
+          <span class="code">MR86</span>
+          <span class="dtxt"><span class="dnm">Rehlaty Travel Agency</span><span class="dds">وكالة سفر برحلات مصر وإسطنبول وجورجيا بأسعار بالجنيه.</span></span>
+          <span class="dcat">سفر</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR102%20-%20Travel%20Agency%20Os/" target="_blank" rel="noopener" data-s="MR102 Travel Agency Os نظام إدارة وكالات السفر: حجوزات وتأشيرات وتقارير أرباح. سفر" data-cat="travel">
+          <span class="code">MR102</span>
+          <span class="dtxt"><span class="dnm">Travel Agency Os</span><span class="dds">نظام إدارة وكالات السفر: حجوزات وتأشيرات وتقارير أرباح.</span></span>
+          <span class="dcat">سفر</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR53%20-%20Mashwar%20Travel/" target="_blank" rel="noopener" data-s="MR53 Mashwar Travel وكالة مشوار: برامج سياحية جاهزة بأسعار معلنة. سفر" data-cat="travel">
+          <span class="code">MR53</span>
+          <span class="dtxt"><span class="dnm">Mashwar Travel</span><span class="dds">وكالة مشوار: برامج سياحية جاهزة بأسعار معلنة.</span></span>
+          <span class="dcat">سفر</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR46%20-%20Lamsa%20Interior%20Design/" target="_blank" rel="noopener" data-s="MR46 Lamsa Interior Design موقع تصميم داخلي وتنفيذ بأسعار بالمتر ومخططات 3D. عقارات" data-cat="realestate">
+          <span class="code">MR46</span>
+          <span class="dtxt"><span class="dnm">Lamsa Interior Design</span><span class="dds">موقع تصميم داخلي وتنفيذ بأسعار بالمتر ومخططات 3D.</span></span>
+          <span class="dcat">عقارات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR7%20-%20Aqari/" target="_blank" rel="noopener" data-s="MR7 Aqari عقاري: منصة عقارات في مصر. عقارات" data-cat="realestate">
+          <span class="code">MR7</span>
+          <span class="dtxt"><span class="dnm">Aqari</span><span class="dds">عقاري: منصة عقارات في مصر.</span></span>
+          <span class="dcat">عقارات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR8%20-%20Aqari%20Real%20Estate/" target="_blank" rel="noopener" data-s="MR8 Aqari Real Estate Aqari Estates: فيلات وشقق مختارة في القاهرة الجديدة. عقارات" data-cat="realestate">
+          <span class="code">MR8</span>
+          <span class="dtxt"><span class="dnm">Aqari Real Estate</span><span class="dds">Aqari Estates: فيلات وشقق مختارة في القاهرة الجديدة.</span></span>
+          <span class="dcat">عقارات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR88%20-%20Sakan%20Real%20Estate/" target="_blank" rel="noopener" data-s="MR88 Sakan Real Estate سكن: إيجار شقق ومكاتب في القاهرة والجيزة. عقارات" data-cat="realestate">
+          <span class="code">MR88</span>
+          <span class="dtxt"><span class="dnm">Sakan Real Estate</span><span class="dds">سكن: إيجار شقق ومكاتب في القاهرة والجيزة.</span></span>
+          <span class="dcat">عقارات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR101%20-%20Tijarti/" target="_blank" rel="noopener" data-s="MR101 Tijarti منصة تجارة اجتماعية: متجر وكتالوج وأوردرات على واتساب. منصات SaaS" data-cat="saas">
+          <span class="code">MR101</span>
+          <span class="dtxt"><span class="dnm">Tijarti</span><span class="dds">منصة تجارة اجتماعية: متجر وكتالوج وأوردرات على واتساب.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR103%20-%20Vexoria/" target="_blank" rel="noopener" data-s="MR103 Vexoria منصة تشغيل نماذج الذكاء الاصطناعي على الحافة. منصات SaaS" data-cat="saas">
+          <span class="code">MR103</span>
+          <span class="dtxt"><span class="dnm">Vexoria</span><span class="dds">منصة تشغيل نماذج الذكاء الاصطناعي على الحافة.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR105%20-%20Vortix%20Landing/" target="_blank" rel="noopener" data-s="MR105 Vortix Landing لوحة متابعة ليدز الإعلانات وتوزيعها على فريق المبيعات. منصات SaaS" data-cat="saas">
+          <span class="code">MR105</span>
+          <span class="dtxt"><span class="dnm">Vortix Landing</span><span class="dds">لوحة متابعة ليدز الإعلانات وتوزيعها على فريق المبيعات.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR20%20-%20Content%20Machine/" target="_blank" rel="noopener" data-s="MR20 Content Machine خطة محتوى شهرية كاملة لعلامتك: أفكار وهوكس وكابشن. منصات SaaS" data-cat="saas">
+          <span class="code">MR20</span>
+          <span class="dtxt"><span class="dnm">Content Machine</span><span class="dds">خطة محتوى شهرية كاملة لعلامتك: أفكار وهوكس وكابشن.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR21%20-%20Craft%20Brand%20Os%20AR/" target="_blank" rel="noopener" data-s="MR21 Craft Brand Os AR نظام إدارة أصول الهوية البصرية للفرق والوكالات. منصات SaaS" data-cat="saas">
+          <span class="code">MR21</span>
+          <span class="dtxt"><span class="dnm">Craft Brand Os AR</span><span class="dds">نظام إدارة أصول الهوية البصرية للفرق والوكالات.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR3%20-%20Ai%20Automation%20Space%20Presentation/" target="_blank" rel="noopener" data-s="MR3 Ai Automation Space Presentation عرض تقديمي تفاعلي عن أتمتة العمليات بالذكاء الاصطناعي. منصات SaaS" data-cat="saas">
+          <span class="code">MR3</span>
+          <span class="dtxt"><span class="dnm">Ai Automation Space Presentation</span><span class="dds">عرض تقديمي تفاعلي عن أتمتة العمليات بالذكاء الاصطناعي.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR34%20-%20Fatoora%20Pro%20Demo/" target="_blank" rel="noopener" data-s="MR34 Fatoora Pro Demo فواتير إلكترونية متوافقة مع مصلحة الضرائب وتقارير تحصيل. منصات SaaS" data-cat="saas">
+          <span class="code">MR34</span>
+          <span class="dtxt"><span class="dnm">Fatoora Pro Demo</span><span class="dds">فواتير إلكترونية متوافقة مع مصلحة الضرائب وتقارير تحصيل.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR35%20-%20Fatoorati%20Invoice%20Tool/" target="_blank" rel="noopener" data-s="MR35 Fatoorati Invoice Tool أداة فاتورة إلكترونية بضريبة القيمة المضافة في دقيقة. منصات SaaS" data-cat="saas">
+          <span class="code">MR35</span>
+          <span class="dtxt"><span class="dnm">Fatoorati Invoice Tool</span><span class="dds">أداة فاتورة إلكترونية بضريبة القيمة المضافة في دقيقة.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR66%20-%20Muzad/" target="_blank" rel="noopener" data-s="MR66 Muzad مزاد: منصة مزادات إلكترونية بضمان مبلغ. منصات SaaS" data-cat="saas">
+          <span class="code">MR66</span>
+          <span class="dtxt"><span class="dnm">Muzad</span><span class="dds">مزاد: منصة مزادات إلكترونية بضمان مبلغ.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR80%20-%20Product%20Expansion%20Engine/" target="_blank" rel="noopener" data-s="MR80 Product Expansion Engine أداة بتقولك المنتج ده ينجح في أي سوق جديد. منصات SaaS" data-cat="saas">
+          <span class="code">MR80</span>
+          <span class="dtxt"><span class="dnm">Product Expansion Engine</span><span class="dds">أداة بتقولك المنتج ده ينجح في أي سوق جديد.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR87%20-%20Saas%20Master%20Pro%20%E2%80%94%20Mohamed%20Sadek/" target="_blank" rel="noopener" data-s="MR87 Saas Master Pro — Mohamed Sadek SaaS Master Pro: منصة عربية للعملاء والفواتير والمشاريع. منصات SaaS" data-cat="saas">
+          <span class="code">MR87</span>
+          <span class="dtxt"><span class="dnm">Saas Master Pro — Mohamed Sadek</span><span class="dds">SaaS Master Pro: منصة عربية للعملاء والفواتير والمشاريع.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR92%20-%20ShadowX/" target="_blank" rel="noopener" data-s="MR92 ShadowX ShadowX: كشف تسريب بيانات الموظفين. منصات SaaS" data-cat="saas">
+          <span class="code">MR92</span>
+          <span class="dtxt"><span class="dnm">ShadowX</span><span class="dds">ShadowX: كشف تسريب بيانات الموظفين.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR62%20-%20Mobile%20Repair%20Os/" target="_blank" rel="noopener" data-s="MR62 Mobile Repair Os نظام ورشة صيانة موبايلات: استلام جهاز وتتبع الإصلاح. منصات SaaS" data-cat="saas">
+          <span class="code">MR62</span>
+          <span class="dtxt"><span class="dnm">Mobile Repair Os</span><span class="dds">نظام ورشة صيانة موبايلات: استلام جهاز وتتبع الإصلاح.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR79%20-%20Print%20Shop%20Os/" target="_blank" rel="noopener" data-s="MR79 Print Shop Os نظام إدارة طلبات مطبعة من الاستلام للتسليم. منصات SaaS" data-cat="saas">
+          <span class="code">MR79</span>
+          <span class="dtxt"><span class="dnm">Print Shop Os</span><span class="dds">نظام إدارة طلبات مطبعة من الاستلام للتسليم.</span></span>
+          <span class="dcat">منصات SaaS</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR107%20-%20Warsha%20App/" target="_blank" rel="noopener" data-s="MR107 Warsha App تطبيق حجز صيانة السيارة واستلامها من باب البيت. خدمات" data-cat="services">
+          <span class="code">MR107</span>
+          <span class="dtxt"><span class="dnm">Warsha App</span><span class="dds">تطبيق حجز صيانة السيارة واستلامها من باب البيت.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR48%20-%20Lava%20Station/" target="_blank" rel="noopener" data-s="MR48 Lava Station محطة وقود وخدمات سيارات مع غسيل ونقاط ولاء. خدمات" data-cat="services">
+          <span class="code">MR48</span>
+          <span class="dtxt"><span class="dnm">Lava Station</span><span class="dds">محطة وقود وخدمات سيارات مع غسيل ونقاط ولاء.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR41%20-%20Hubspace/" target="_blank" rel="noopener" data-s="MR41 Hubspace مساحة عمل مشتركة في المعادي: مكاتب وقاعات اجتماعات بالساعة. خدمات" data-cat="services">
+          <span class="code">MR41</span>
+          <span class="dtxt"><span class="dnm">Hubspace</span><span class="dds">مساحة عمل مشتركة في المعادي: مكاتب وقاعات اجتماعات بالساعة.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-beauty/MR37%20-%20Freim%20Photography%20Studio/" target="_blank" rel="noopener" data-s="MR37 Freim Photography Studio استوديو تصوير أفراح وبورتريه ومنتجات بباقات واضحة. خدمات" data-cat="services">
+          <span class="code">MR37</span>
+          <span class="dtxt"><span class="dnm">Freim Photography Studio</span><span class="dds">استوديو تصوير أفراح وبورتريه ومنتجات بباقات واضحة.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR63%20-%20Monasabatna%20Events/" target="_blank" rel="noopener" data-s="MR63 Monasabatna Events مناسباتنا: تنظيم أفراح وخطوبة ومؤتمرات. خدمات" data-cat="services">
+          <span class="code">MR63</span>
+          <span class="dtxt"><span class="dnm">Monasabatna Events</span><span class="dds">مناسباتنا: تنظيم أفراح وخطوبة ومؤتمرات.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR17%20-%20Car%20Rental%20Os/" target="_blank" rel="noopener" data-s="MR17 Car Rental Os كار رنتال: تأجير سيارات يومي وشهري في القاهرة والإسكندرية. خدمات" data-cat="services">
+          <span class="code">MR17</span>
+          <span class="dtxt"><span class="dnm">Car Rental Os</span><span class="dds">كار رنتال: تأجير سيارات يومي وشهري في القاهرة والإسكندرية.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR54%20-%20Matbaa%20Pro/" target="_blank" rel="noopener" data-s="MR54 Matbaa Pro مطبعة برو: طباعة أوفست ورقمية. خدمات" data-cat="services">
+          <span class="code">MR54</span>
+          <span class="dtxt"><span class="dnm">Matbaa Pro</span><span class="dds">مطبعة برو: طباعة أوفست ورقمية.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR64%20-%20Motor%20Garage%20App/" target="_blank" rel="noopener" data-s="MR64 Motor Garage App موتور جاراج: ميكانيكا وكهرباء وتكييف وسمكرة. خدمات" data-cat="services">
+          <span class="code">MR64</span>
+          <span class="dtxt"><span class="dnm">Motor Garage App</span><span class="dds">موتور جاراج: ميكانيكا وكهرباء وتكييف وسمكرة.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR90%20-%20Sanay3i%20Home%20Services%20App/" target="_blank" rel="noopener" data-s="MR90 Sanay3i Home Services App صنايعي: سباكة وكهرباء وتكييف ونجارة في البيت. خدمات" data-cat="services">
+          <span class="code">MR90</span>
+          <span class="dtxt"><span class="dnm">Sanay3i Home Services App</span><span class="dds">صنايعي: سباكة وكهرباء وتكييف ونجارة في البيت.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-logistics-retail/MR98%20-%20Tashteeb%20Contractor%20App/" target="_blank" rel="noopener" data-s="MR98 Tashteeb Contractor App تشطيب: مقاولات وتشطيبات شقق ومحلات. خدمات" data-cat="services">
+          <span class="code">MR98</span>
+          <span class="dtxt"><span class="dnm">Tashteeb Contractor App</span><span class="dds">تشطيب: مقاولات وتشطيبات شقق ومحلات.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/demos/MR112%20-%20Shamsa%20Solar%20Solutions/" target="_blank" rel="noopener" data-s="MR112 Shamsa Solar Solutions شمسة: صفحة تعريفية تجريبية لحلول الطاقة الشمسية للمنازل والأعمال والمزارع. خدمات" data-cat="services">
+          <span class="code">MR112</span>
+          <span class="dtxt"><span class="dnm">Shamsa Solar Solutions</span><span class="dds">شمسة: صفحة تعريفية تجريبية لحلول الطاقة الشمسية للمنازل والأعمال والمزارع.</span></span>
+          <span class="dcat">خدمات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR51%20-%20Luxe%20Todo%20Interactive%20Demo/" target="_blank" rel="noopener" data-s="MR51 Luxe Todo Interactive Demo تطبيق مهام تفاعلي يركّز على ثلاث مهام في اليوم. تطبيقات" data-cat="apps">
+          <span class="code">MR51</span>
+          <span class="dtxt"><span class="dnm">Luxe Todo Interactive Demo</span><span class="dds">تطبيق مهام تفاعلي يركّز على ثلاث مهام في اليوم.</span></span>
+          <span class="dcat">تطبيقات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR78%20-%20Premium%20Todo%20App%20Ui/" target="_blank" rel="noopener" data-s="MR78 Premium Todo App Ui لوحة مهام بثلاث حالات واختصارات كيبورد كاملة. تطبيقات" data-cat="apps">
+          <span class="code">MR78</span>
+          <span class="dtxt"><span class="dnm">Premium Todo App Ui</span><span class="dds">لوحة مهام بثلاث حالات واختصارات كيبورد كاملة.</span></span>
+          <span class="dcat">تطبيقات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR110%20-%20Wird%20Islamic%20Companion%20App/" target="_blank" rel="noopener" data-s="MR110 Wird Islamic Companion App مواقيت الصلاة والأذكار وختمة القرآن في تطبيق واحد. تطبيقات" data-cat="apps">
+          <span class="code">MR110</span>
+          <span class="dtxt"><span class="dnm">Wird Islamic Companion App</span><span class="dds">مواقيت الصلاة والأذكار وختمة القرآن في تطبيق واحد.</span></span>
+          <span class="dcat">تطبيقات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR2%20-%20Ahmed%20Sadek%20CV/" target="_blank" rel="noopener" data-s="MR2 Ahmed Sadek CV سيرة ذاتية تفاعلية لمصمم جرافيك وموشن جرافيك. تطبيقات" data-cat="apps">
+          <span class="code">MR2</span>
+          <span class="dtxt"><span class="dnm">Ahmed Sadek CV</span><span class="dds">سيرة ذاتية تفاعلية لمصمم جرافيك وموشن جرافيك.</span></span>
+          <span class="dcat">تطبيقات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR23%20-%20Dawa%20Wedding%20Invitation/" target="_blank" rel="noopener" data-s="MR23 Dawa Wedding Invitation دعوة زفاف إلكترونية بالبرنامج والموقع وتأكيد الحضور. تطبيقات" data-cat="apps">
+          <span class="code">MR23</span>
+          <span class="dtxt"><span class="dnm">Dawa Wedding Invitation</span><span class="dds">دعوة زفاف إلكترونية بالبرنامج والموقع وتأكيد الحضور.</span></span>
+          <span class="dcat">تطبيقات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR84%20-%20Rafiq%20App/" target="_blank" rel="noopener" data-s="MR84 Rafiq App رفيق: تطبيق واحد يجمع مهامك وفواتيرك ومواعيدك. تطبيقات" data-cat="apps">
+          <span class="code">MR84</span>
+          <span class="dtxt"><span class="dnm">Rafiq App</span><span class="dds">رفيق: تطبيق واحد يجمع مهامك وفواتيرك ومواعيدك.</span></span>
+          <span class="dcat">تطبيقات</span>
+        </a>
+        <a class="drow" href="https://nexora-01-eg.github.io/mr-demos-misc/MR95%20-%20Social%20Media%20Covers/" target="_blank" rel="noopener" data-s="MR95 Social Media Covers أغلفة وبوستات سوشيال ميديا عربية جاهزة. تطبيقات" data-cat="apps">
+          <span class="code">MR95</span>
+          <span class="dtxt"><span class="dnm">Social Media Covers</span><span class="dds">أغلفة وبوستات سوشيال ميديا عربية جاهزة.</span></span>
+          <span class="dcat">تطبيقات</span>
+        </a>
+      </div>
+      <button class="more" id="more" type="button">اعرض الباقي</button>
+    </section>
+    <p class="empty" id="empty">مفيش حاجة بالاسم ده. جرّب كلمة تانية.</p>
+
+  <footer>
+    <span>آخر تحديث: 30 ديسمبر 2026</span>
+    <span><a href="https://nexora-01-eg.github.io/work/" target="_blank" rel="noopener">nexora-01-eg.github.io</a></span>
+  </footer>
+</main>
+<script>
+(function(){
+  var q=document.getElementById('q'), count=document.getElementById('count');
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var rows=[].slice.call(document.querySelectorAll('.drow'));
+  var groups=[].slice.call(document.querySelectorAll('[data-group]'));
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var more=document.getElementById('more'), dlist=document.getElementById('dlist'), empty=document.getElementById('empty');
+  var activeCat='all', expanded=false, LIMIT=14;
+  function norm(s){return (s||'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[ًٌٍَُِّْ]/g,'');}
+  function applyDemos(){
+    var term=norm(q.value.trim()), shown=0, matched=0;
+    rows.forEach(function(r){
+      var okCat = activeCat==='all' || r.getAttribute('data-cat')===activeCat;
+      var okTxt = !term || norm(r.getAttribute('data-s')).indexOf(term)>-1;
+      var ok = okCat && okTxt;
+      r.classList.toggle('hide', !ok);
+      if(ok){ matched++; if(expanded||term||activeCat!=='all'||matched<=LIMIT){ r.style.display=''; shown++; } else { r.style.display='none'; } }
+      else { r.style.display='none'; }
+    });
+    var hiddenByLimit = matched-shown;
+    more.classList.toggle('hide', !(hiddenByLimit>0));
+    more.textContent='اعرض الباقي ('+hiddenByLimit+')';
+    return matched;
+  }
+  function apply(){
+    var term=norm(q.value.trim()), total=0;
+    items.forEach(function(el){
+      var ok=!term||norm(el.getAttribute('data-s')).indexOf(term)>-1;
+      el.classList.toggle('hide',!ok); if(ok) total++;
+    });
+    var dm=applyDemos();
+    var demoGroup=document.getElementById('demos');
+    if(dm===0){demoGroup.classList.add('hide');}else{demoGroup.classList.remove('hide');}
+    empty.classList.toggle('on', total+dm===0);
+    groups.forEach(function(g){
+      if(g.id==='demos'){return;}
+      var any=g.querySelector('.item:not(.hide)');
+      g.classList.toggle('hide',!any);
+      var c=g.querySelector('.gcount'); if(c) c.textContent=any?g.querySelectorAll('.item:not(.hide)').length+' لينك':'';
+    });
+    var dc=document.querySelector('#demos .gcount'); if(dc) dc.textContent=dm+' ديمو';
+    count.textContent = term ? (total+dm)+' نتيجة' : '';
+  }
+  q.addEventListener('input',apply);
+  document.addEventListener('keydown',function(e){
+    if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus();}
+    if(e.key==='Escape'){q.value='';apply();q.blur();}
+  });
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    chips.forEach(function(x){x.classList.remove('on');});
+    c.classList.add('on'); activeCat=c.getAttribute('data-cat'); expanded=false; apply();
+  });});
+  more.addEventListener('click',function(){expanded=true;apply();});
+  // demo rows need explicit display reset when expanding
+  apply();
+})();
+</script>
+</body>
+</html>
